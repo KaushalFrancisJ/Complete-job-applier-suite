@@ -1,0 +1,93 @@
+\documentclass{resume}
+
+\usepackage[left=0.4 in,top=0.4in,right=0.4 in,bottom=0.4in]{geometry}
+\usepackage{tabularx}
+
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}} 
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\name{Kaushal Francis J}
+\address{+91 9342963935 \\ Chennai, Tamil Nadu}
+\address{
+\href{mailto:jkfrancis2003@gmail.com}{jkfrancis2003@gmail.com} \\
+\href{https://linkedin.com/in/kaushalfrancisj}{linkedin.com/in/kaushalfrancisj} \\
+\href{https://github.com/kaushalfrancisj}{github.com/kaushalfrancisj}}
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+%	SKILLS
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{SKILLS}
+\begin{tabular}{ @{} >{\bfseries}l @{\hspace{6ex}} l }
+AI \& GenAI        & RAG Systems, LLM APIs (Gemini, Groq, Bedrock Titan), Embeddings \\
+                   & Vector Search, Prompt \& Context Engineering, FAISS, PgVector, LLM-as-Judge Evaluation \\
+Development        & Python, JavaScript, TypeScript (Node.js), SQL, C++ \\
+Backend \& APIs    & REST APIs, FastAPI, Express.js, System Integration \\
+Databases          & PostgreSQL, MySQL, MongoDB, Redis, Vector Databases \\
+Tools \& Platforms & Git, Docker, AWS (Lambda, SQS), Postman, Sentence Transformers \\
+Frontend           & React, Next.js, Streamlit \\
+\end{tabular}
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	WORK EXPERIENCE
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{EXPERIENCE}
+
+\textbf{Software Engineer $\rightarrow$ Senior Associate} (Promoted 2026) \hfill April 2025 - Present\\
+Payday Suite - 4i apps solutions \hfill \textit{Chennai, Tamil Nadu}
+\begin{itemize}
+    \itemsep -3pt {}
+
+    \item Improved \textbf{RAG chatbot response accuracy by 40\%} by incorporating contextual metadata (module, title, content type) into embeddings and refining similarity scoring in production.
+
+    \item Built a \textbf{document ingestion and chunking pipeline} processing structured enterprise docs into PgVector using AWS Bedrock Titan embeddings (1024-dim), with metadata-aware indexing for improved retrieval precision.
+
+    \item Designed and integrated an \textbf{event-driven processing pipeline} using AWS SQS and Lambda, enabling asynchronous execution and improving system reliability for large-scale payroll operations.
+
+    \item Built a \textbf{modular multi-pipeline execution framework} for payroll processing with rule-based anomaly detection and extensibility for future ML model integration.
+
+    \item Developed a \textbf{dynamic form engine} enabling configurable form rendering from nested DB schemas without redeployment, and contributed to \textbf{tenant-based feature access} within the AI service layer.
+
+    \item Owned the \textbf{Costing module} across frontend and backend using Next.js, Node.js, Express.js, and MySQL, including API design, DB schema design, and post-release bug fixes.
+
+\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	PROJECTS
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{PROJECTS}
+\vspace{-1.25em}
+
+\item \href{https://kaushalfrancisj-research-rag-chatbot-frontendapp-5az4zw.streamlit.app/}{\textbf{RAG Pipeline with LLM Evaluation}} \hfill \href{https://github.com/KaushalFrancisJ/Research-RAG-Chatbot}{github}
+\hfill \textit{Python · Groq API · FAISS · Sentence Transformers · Streamlit}
+\begin{itemize}
+    \item Built an end-to-end \textbf{RAG pipeline} — PDF ingestion, document-structure-aware chunking (fixed-size, recursive, semantic), FAISS vector retrieval, and LLM response generation via Groq API.
+    \item Designed \textbf{metadata-aware ingestion pipeline} with sentence-transformer embeddings and FAISS indexing, including token distribution analysis across chunking strategies.
+    \item Implemented a \textbf{custom LLM-as-judge evaluator} with Groq API — scoring Faithfulness and Answer Relevancy (1--5) with structured JSON output, without relying on RAGAS or external eval libraries.
+\end{itemize}
+
+\item \href{https://habitflow-ap.netlify.app}{\textbf{Habit Formation Application (HabitFlow)}} \hfill \href{https://github.com/KaushalFrancisJ/Habit-Formation-Application}{github}
+\hfill \textit{Node.js · TypeScript · Express.js · MySQL · Redis · Docker}
+\begin{itemize}
+    \item Built a production-oriented habit tracking API with timezone-aware streak calculation, configurable grace periods, and weekly/daily recurrence logic.
+    \item Implemented layered architecture (controller $\rightarrow$ service $\rightarrow$ repository) with JWT session management, in-memory TTL cache, and optional Redis streak caching with graceful DB fallback.
+    \item Enforced security best practices — bcrypt password hashing with full history reuse prevention, composite rate limiting, and Zod validation across all endpoints.
+\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Education}
+{\bf B. Tech, Computer Science (Cyber Physical Systems)}, Vellore Institute of Technology, Chennai \hfill {2021--2025}
+\end{rSection}
+
+\end{document}

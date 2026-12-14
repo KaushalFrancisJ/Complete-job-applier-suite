@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Applier Ops Dashboard — Kaushal Francis J</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+            },
+            dark: {
+              bg: '#0B0F19',
+              card: '#111827',
+              border: '#1F2937',
+              hover: '#1e293b',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <!-- Pre-embedded fallback data -->
+  <script src="data.js"></script>
+  <style>
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #0b0f19; }
+    ::-webkit-scrollbar-thumb { background: #1f2937; border-radius: 3px; }
+    ::-webkit-scrollbar-thumb:hover { background: #374151; }
+    .glass {
+      background: rgba(17, 24, 39, 0.75);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+  </style>
+</head>
+<body class="bg-[#0B0F19] text-slate-100 min-h-screen antialiased flex flex-col font-sans">
+
+  <!-- TOP NAVIGATION / HEADER -->
+  <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-[#0B0F19]/90 backdrop-blur-md px-6 py-3.5">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-4">
+      
+      <!-- Brand & Profile Info -->
+      <div class="flex items-center gap-3.5">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 to-cyan-500 flex items-center justify-center shadow-lg shadow-indigo-500/20">
+          <i data-lucide="crosshair" class="w-5 h-5 text-white"></i>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="text-base font-bold text-white tracking-tight">Job Applier Ops Dashboard</h1>
+            <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              Live Sync
+            </span>
+          </div>
+          <p class="text-xs text-slate-400 flex items-center gap-2">
+            <span>Candidate: <strong class="text-slate-200">Kaushal Francis J</strong></span>
+            <span>•</span>
+            <span>Target CTC: <strong class="text-emerald-400">≥ 10.0 LPA</strong></span>
+            <span>•</span>
+            <span>Locations: <strong class="text-slate-300">Chennai / Blr / Remote</strong></span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Action buttons & Last Synced -->
+      <div class="flex items-center gap-3">
+        <span id="last-sync-time" class="text-xs text-slate-400 flex items-center gap-1">
+          <i data-lucide="clock" class="w-3.5 h-3.5 text-slate-500"></i>
+          <span>Synced: Just now</span>
+        </span>
+        <button id="btn-refresh" class="flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition">
+          <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i>
+          <span>Refresh</span>
+        </button>
+        <button id="btn-toggle-charts" class="flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg bg-indigo-600/20 hover:bg-indigo-600/30 text-indigo-300 border border-indigo-500/30 transition">
+          <i data-lucide="bar-chart-3" class="w-3.5 h-3.5"></i>
+          <span>Toggle Charts</span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- MAIN CONTAINER -->
+  <main class="max-w-7xl mx-auto px-6 py-6 w-full flex-1 space-y-6">
+
+    <!-- KPI CARDS GRID -->
+    <section class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3.5" id="kpi-grid">
+      <!-- 1. Applied Today -->
+      <div class="glass rounded-xl p-4 border border-emerald-500/20 hover:border-emerald-500/40 transition">
+        <div class="flex items-center justify-between text-slate-400 mb-1.5">
+          <span class="text-xs font-semibold tracking-wider uppercase text-emerald-400">Applied Today</span>
+          <div class="p-1.5 rounded-lg bg-emerald-500/10 text-emerald-400">
+            <i data-lucide="zap" class="w-4 h-4"></i>
+          </div>
+        </div>
+        <div class="flex items-baseline gap-2">
+          <span class="text-2xl font-extrabold text-white" id="kpi-applied-today">--</span>
+          <span class="text-xs text-emerald-400 font-medium">roles today</span>
+        </div>
+        <p class="text-[11px] text-slate-400 mt-1 truncate" id="kpi-applied-today-sub">--</p>
+      </div>
+
+      <!-- 2. Total Applied -->
+      <div class="glass rounded-xl p-4 border border-indigo-500/20 hover:border-indigo-500/40 transition">
+        <div class="flex items-center justify-between text-slate-400 mb-1.5">
+          <span class="text-xs font-semibold tracking-wider uppercase text-indigo-300">Total Applied</span>
+          <div class="p-1.5 rounded-lg bg-indigo-500/10 text-indigo-400">
+            <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+          </div>
+        </div>
+        <div class="flex items-baseline gap-2">
+          <span class="text-2xl font-extrabold text-white" id="kpi-total-applied">--</span>
+          <span class="text-xs text-slate-400 font-medium">all-time</span>
+        </div>
+        <p class="text-[11px] text-slate-400 mt-1 truncate" id="kpi-total-applied-sub">--</p>
+      </div>
+
+      <!-- 3. Action Required -->
+      <div class="glass rounded-xl p-4 border border-amber-500/20 hover:border-amber-500/40 transition">
+        <div class="flex items-center justify-between text-slate-400 mb-1.5">
+          <span class="text-xs font-semibold tracking-wider uppercase text-amber-400">Action Required</span>
+          <div class="p-1.5 rounded-lg bg-amber-500/10 text-amber-400">
+            <i data-lucide="alert-triangle" class="w-4 h-4"></i>
+          </div>
+        </div>
+        <div class="flex items-baseline gap-2">
+          <span class="text-2xl font-extrabold text-white" id="kpi-action-required">--</span>
+          <span class="text-xs text-amber-400 font-medium">ready to submit</span>
+        </div>
+        <p class="text-[11px] text-slate-400 mt-1 truncate" id="kpi-action-req-sub">--</p>
+      </div>
+
+      <!-- 4. LinkedIn Shortlists -->
+      <div class="glass rounded-xl p-4 border border-sky-500/20 hover:border-sky-500/40 transition">
+        <div class="flex items-center justify-between text-slate-400 mb-1.5">
+          <span class="text-xs font-semibold tracking-wider uppercase text-sky-400">LinkedIn Shortlist</span>
+          <div class="p-1.5 rounded-lg bg-sky-500/10 text-sky-400">
+            <i data-lucide="linkedin" class="w-4 h-4"></i>
+          </div>
+        </div>
+        <div class="flex items-baseline gap-2">
+          <span class="text-2xl font-extrabold text-white" id="kpi-linkedin-shortlists">--</span>
+          <span class="text-xs text-sky-400 font-medium">high-match</span>
+        </div>
+        <p class="text-[11px] text-slate-400 mt-1 truncate" id="kpi-linkedin-sub">--</p>
+      </div>
+
+      <!-- 5. Quota Recovery Queue -->
+      <div class="glass rounded-xl p-4 border border-purple-500/20 hover:border-purple-500/40 transition">
+        <div class="flex items-center justify-between text-slate-400 mb-1.5">
+          <span class="text-xs font-semibold tracking-wider uppercase text-purple-400">Quota Queue</span>
+          <div class="p-1.5 rounded-lg bg-purple-500/10 text-purple-400">
+            <i data-lucide="pause-circle" class="w-4 h-4"></i>
+          </div>
+        </div>
+        <div class="flex items-baseline gap-2">
+          <span class="text-2xl font-extrabold text-white" id="kpi-quota-queue">--</span>
+          <span class="text-xs text-purple-400 font-medium">queued</span>
+        </div>
+        <p class="text-[11px] text-slate-400 mt-1 truncate" id="kpi-quota-sub">--</p>
+      </div>
+
+      <!-- 6. Total Processed / Filtered -->
+      <div class="glass rounded-xl p-4 border border-slate-700/40 hover:border-slate-700 transition">
+        <div class="flex items-center justify-between text-slate-400 mb-1.5">
+          <span class="text-xs font-semibold tracking-wider uppercase text-slate-400">Total Scanned</span>
+          <div class="p-1.5 rounded-lg bg-slate-800 text-slate-400">
+            <i data-lucide="database" class="w-4 h-4"></i>
+          </div>
+        </div>
+        <div class="flex items-baseline gap-2">
+          <span class="text-2xl font-extrabold text-white" id="kpi-total-processed">--</span>
+          <span class="text-xs text-slate-500 font-medium">indexed</span>
+        </div>
+        <p class="text-[11px] text-slate-400 mt-1 truncate" id="kpi-filtered-sub">--</p>
+      </div>
+    </section>
+
+    <!-- VISUAL ANALYTICS / CHARTS (COLLAPSIBLE) -->
+    <section id="charts-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+      <!-- Chart 1: Platform Distribution -->
+      <div class="glass rounded-xl p-4 border border-slate-800">
+        <div class="flex items-center justify-between mb-2">
+          <h2 class="text-xs font-bold text-slate-300 uppercase tracking-wider">Platform Breakdown</h2>
+          <i data-lucide="layers" class="w-4 h-4 text-slate-500"></i>
+        </div>
+        <div class="h-44 relative">
+          <canvas id="chart-platform"></canvas>
+        </div>
+      </div>
+
+      <!-- Chart 2: Status Funnel -->
+      <div class="glass rounded-xl p-4 border border-slate-800">
+        <div class="flex items-center justify-between mb-2">
+          <h2 class="text-xs font-bold text-slate-300 uppercase tracking-wider">Status Distribution</h2>
+          <i data-lucide="pie-chart" class="w-4 h-4 text-slate-500"></i>
+        </div>
+        <div class="h-44 relative">
+          <canvas id="chart-status"></canvas>
+        </div>
+      </div>
+
+      <!-- Chart 3: Match Score Distribution -->
+      <div class="glass rounded-xl p-4 border border-slate-800">
+        <div class="flex items-center justify-between mb-2">
+          <h2 class="text-xs font-bold text-slate-300 uppercase tracking-wider">Match Score Tiers</h2>
+          <i data-lucide="gauge" class="w-4 h-4 text-slate-500"></i>
+        </div>
+        <div class="h-44 relative">
+          <canvas id="chart-scores"></canvas>
+        </div>
+      </div>
+
+      <!-- Chart 4: Daily Velocity -->
+      <div class="glass rounded-xl p-4 border border-slate-800">
+        <div class="flex items-center justify-between mb-2">
+          <h2 class="text-xs font-bold text-slate-300 uppercase tracking-wider">Applications Over Time</h2>
+          <i data-lucide="trending-up" class="w-4 h-4 text-slate-500"></i>
+        </div>
+        <div class="h-44 relative">
+          <canvas id="chart-timeline"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILTER BAR & CONTROLS -->
+    <section class="glass rounded-xl p-4 border border-slate-800 space-y-3">
+      <!-- Top Row: Status Tabs -->
+      <div class="flex items-center gap-2 overflow-x-auto pb-1" id="status-tabs">
+        <button data-tab="ALL" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition bg-brand-600 text-white">
+          All Roles (<span id="count-all">0</span>)
+        </button>
+        <button data-tab="TODAY" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition bg-slate-800 text-slate-300 hover:bg-slate-700">
+          ⚡ Applied Today (<span id="count-today">0</span>)
+        </button>
+        <button data-tab="PROCESSED_TODAY" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition bg-slate-800 text-slate-300 hover:bg-slate-700">
+          🔍 Processed Today (<span id="count-processed-today">0</span>)
+        </button>
+        <button data-tab="ACTION_REQUIRED" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition bg-slate-800 text-slate-300 hover:bg-slate-700">
+          ⚠️ Action Required (<span id="count-action-req">0</span>)
+        </button>
+        <button data-tab="APPLIED" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition bg-slate-800 text-slate-300 hover:bg-slate-700">
+          ✅ All Applied (<span id="count-applied">0</span>)
+        </button>
+        <button data-tab="QUOTA_EXHAUSTED" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition bg-slate-800 text-slate-300 hover:bg-slate-700">
+          ⏸️ Quota Queue (<span id="count-quota">0</span>)
+        </button>
+        <button data-tab="FILTERED_OUT" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition bg-slate-800 text-slate-300 hover:bg-slate-700">
+          🚫 Filtered Out (<span id="count-filtered">0</span>)
+        </button>
+        <button data-tab="EXPIRED" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition bg-slate-800 text-slate-300 hover:bg-slate-700">
+          ⏱️ Expired (<span id="count-expired">0</span>)
+        </button>
+        <button data-tab="REJECTED" class="tab-btn px-3 py-1.5 rounded-lg text-xs font-semibold whitespace-nowrap transition bg-slate-800 text-slate-300 hover:bg-slate-700">
+          ❌ Rejected (<span id="count-rejected">0</span>)
+        </button>
+      </div>
+
+      <!-- Bottom Row: Search & Dropdown Filters -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-2.5 pt-2 border-t border-slate-800/80">
+        <!-- Search -->
+        <div class="lg:col-span-5 relative">
+          <i data-lucide="search" class="w-4 h-4 absolute left-3 top-2.5 text-slate-500"></i>
+          <input type="text" id="search-input" placeholder="Search by role title, company, or keyword..."
+            class="w-full pl-9 pr-3 py-1.5 bg-slate-900/90 text-xs text-slate-200 rounded-lg border border-slate-700/80 focus:outline-none focus:border-indigo-500 transition placeholder:text-slate-500">
+        </div>
+
+        <!-- Platform filter -->
+        <div class="lg:col-span-2">
+          <select id="filter-platform" class="w-full px-2.5 py-1.5 bg-slate-900/90 text-xs text-slate-200 rounded-lg border border-slate-700/80 focus:outline-none focus:border-indigo-500 transition">
+            <option value="ALL">All Platforms</option>
+            <option value="linkedin">LinkedIn</option>
+            <option value="hirist">Hirist</option>
+            <option value="workatastartup">Work at a Startup (YC)</option>
+            <option value="cutshort">Cutshort</option>
+            <option value="instahyre">Instahyre</option>
+            <option value="wellfound">Wellfound</option>
+            <option value="naukri">Naukri</option>
+          </select>
+        </div>
+
+        <!-- Location filter -->
+        <div class="lg:col-span-2">
+          <select id="filter-location" class="w-full px-2.5 py-1.5 bg-slate-900/90 text-xs text-slate-200 rounded-lg border border-slate-700/80 focus:outline-none focus:border-indigo-500 transition">
+            <option value="ALL">All Locations</option>
+            <option value="chennai">Chennai Only</option>
+            <option value="bangalore">Bangalore / Bengaluru</option>
+            <option value="remote">Remote</option>
+          </select>
+        </div>
+
+        <!-- Sort by -->
+        <div class="lg:col-span-2">
+          <select id="sort-by" class="w-full px-2.5 py-1.5 bg-slate-900/90 text-xs text-slate-200 rounded-lg border border-slate-700/80 focus:outline-none focus:border-indigo-500 transition">
+            <option value="date-desc">Newest First</option>
+            <option value="score-desc">Highest Match Score</option>
+            <option value="company-asc">Company (A-Z)</option>
+          </select>
+        </div>
+
+        <!-- View Mode Toggle -->
+        <div class="lg:col-span-1 flex items-center justify-end gap-1">
+          <button id="view-table-btn" class="p-1.5 rounded-lg bg-indigo-600 text-white transition hover:bg-indigo-500" title="Table View">
+            <i data-lucide="list" class="w-4 h-4"></i>
+          </button>
+          <button id="view-card-btn" class="p-1.5 rounded-lg bg-slate-800 text-slate-400 transition hover:bg-slate-700" title="Card View">
+            <i data-lucide="layout-grid" class="w-4 h-4"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- LISTINGS CONTAINER -->
+    <section>
+      <!-- Results Counter -->
+      <div class="flex items-center justify-between text-xs text-slate-400 px-1 mb-2.5">
+        <div>
+          Showing <span id="displayed-count" class="font-bold text-white">0</span> of <span id="total-pool-count" class="font-bold text-white">0</span> jobs
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-slate-800/80 text-[11px] text-slate-400">
+            <span class="w-2 h-2 rounded-full bg-emerald-400"></span> ≥75% High
+          </span>
+          <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-slate-800/80 text-[11px] text-slate-400">
+            <span class="w-2 h-2 rounded-full bg-indigo-400"></span> 65-74% Mid
+          </span>
+          <span class="inline-flex items-center gap-1.5 px-2 py-0.5 rounded bg-slate-800/80 text-[11px] text-slate-400">
+            <span class="w-2 h-2 rounded-full bg-slate-500"></span> &lt;65% Low
+          </span>
+        </div>
+      </div>
+
+      <!-- TABLE VIEW -->
+      <div id="table-container" class="glass rounded-xl border border-slate-800 overflow-hidden shadow-xl">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs">
+            <thead class="bg-slate-900/90 text-slate-400 font-semibold border-b border-slate-800 uppercase tracking-wider text-[11px]">
+              <tr>
+                <th class="py-3 px-4">Status</th>
+                <th class="py-3 px-4">Company & Role</th>
+                <th class="py-3 px-4">Platform</th>
+                <th class="py-3 px-4">Location</th>
+                <th class="py-3 px-4">Match Score</th>
+                <th class="py-3 px-4">Applied / Detected</th>
+                <th class="py-3 px-4 text-right">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="jobs-table-body" class="divide-y divide-slate-800/60">
+              <!-- Dynamically populated rows -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- CARD GRID VIEW (HIDDEN BY DEFAULT) -->
+      <div id="grid-container" class="hidden grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
+        <!-- Dynamically populated cards -->
+      </div>
+
+      <!-- EMPTY STATE -->
+      <div id="empty-state" class="hidden glass rounded-xl border border-slate-800 p-12 text-center space-y-3">
+        <div class="w-12 h-12 rounded-full bg-slate-800 flex items-center justify-center mx-auto text-slate-500">
+          <i data-lucide="inbox" class="w-6 h-6"></i>
+        </div>
+        <h3 class="text-sm font-semibold text-slate-300">No jobs match your filter</h3>
+        <p class="text-xs text-slate-500 max-w-sm mx-auto">Try clearing search filters or switching tabs to view other application stages.</p>
+        <button id="btn-clear-filters" class="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-xs font-medium text-slate-300 rounded-lg transition">
+          Reset All Filters
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- DETAIL MODAL / DRAWER -->
+  <div id="job-modal" class="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm hidden flex items-center justify-center p-4">
+    <div class="bg-slate-900 border border-slate-800 rounded-2xl w-full max-w-2xl max-h-[90vh] flex flex-col shadow-2xl overflow-hidden animate-in fade-in zoom-in-95 duration-150">
+      
+      <!-- Modal Header -->
+      <div class="px-6 py-4 border-b border-slate-800 flex items-start justify-between gap-4 bg-slate-900/80">
+        <div>
+          <div class="flex items-center gap-2 mb-1">
+            <span id="modal-platform-badge" class="px-2 py-0.5 rounded text-[11px] font-semibold"></span>
+            <span id="modal-status-badge" class="px-2 py-0.5 rounded text-[11px] font-semibold"></span>
+            <span id="modal-match-badge" class="px-2 py-0.5 rounded text-[11px] font-bold"></span>
+          </div>
+          <h2 id="modal-title" class="text-lg font-bold text-white tracking-tight"></h2>
+          <p id="modal-company-location" class="text-xs text-slate-400 mt-0.5"></p>
+        </div>
+        <button id="modal-close-btn" class="p-1.5 text-slate-400 hover:text-white rounded-lg hover:bg-slate-800 transition">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Modal Body (Scrollable) -->
+      <div class="p-6 space-y-4 overflow-y-auto text-xs flex-1">
+        
+        <!-- Metadata pills -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 p-3 rounded-xl bg-slate-950/60 border border-slate-800/80 text-slate-300">
+          <div>
+            <span class="text-[10px] uppercase text-slate-500 font-semibold block">Salary / CTC</span>
+            <span id="modal-salary" class="font-medium text-emerald-400 text-xs"></span>
+          </div>
+          <div>
+            <span class="text-[10px] uppercase text-slate-500 font-semibold block">Location</span>
+            <span id="modal-location" class="font-medium text-slate-200 text-xs"></span>
+          </div>
+          <div>
+            <span class="text-[10px] uppercase text-slate-500 font-semibold block">Applied / Recorded</span>
+            <span id="modal-applied-at" class="font-medium text-slate-300 text-xs"></span>
+          </div>
+          <div>
+            <span class="text-[10px] uppercase text-slate-500 font-semibold block">Match Rating</span>
+            <span id="modal-score-pct" class="font-bold text-indigo-400 text-xs"></span>
+          </div>
+        </div>
+
+        <!-- Bespoke Tailored Pitch Box -->
+        <div class="space-y-1.5" id="modal-pitch-container">
+          <div class="flex items-center justify-between">
+            <span class="text-xs font-bold text-indigo-300 uppercase tracking-wider flex items-center gap-1.5">
+              <i data-lucide="sparkles" class="w-3.5 h-3.5 text-indigo-400"></i>
+              Bespoke Pitch Generated
+            </span>
+            <button id="modal-copy-pitch-btn" class="px-2.5 py-1 rounded bg-indigo-600 hover:bg-indigo-500 text-white font-medium text-[11px] flex items-center gap-1 transition shadow">
+              <i data-lucide="copy" class="w-3 h-3"></i>
+              <span>Copy Pitch</span>
+            </button>
+          </div>
+          <div id="modal-pitch" class="p-3.5 rounded-xl bg-slate-950 border border-indigo-950 text-slate-200 leading-relaxed font-mono text-[11px] select-all whitespace-pre-wrap"></div>
+        </div>
+
+        <!-- Action / Screening Notes -->
+        <div class="space-y-1.5">
+          <span class="text-xs font-bold text-slate-400 uppercase tracking-wider flex items-center gap-1.5">
+            <i data-lucide="file-text" class="w-3.5 h-3.5 text-slate-500"></i>
+            Operational Notes / Reasons
+          </span>
+          <div id="modal-notes" class="p-3 rounded-xl bg-slate-950/80 border border-slate-800 text-slate-300 text-xs leading-relaxed"></div>
+        </div>
+
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="px-6 py-3.5 border-t border-slate-800 flex items-center justify-between bg-slate-900/90">
+        <a id="modal-url-btn" href="#" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-xs transition shadow-lg shadow-indigo-600/20">
+          <span>Open Job Posting</span>
+          <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+        </a>
+        <button id="modal-mark-applied-btn" class="px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-semibold text-xs flex items-center gap-1.5 transition">
+          <i data-lucide="check" class="w-3.5 h-3.5"></i>
+          <span>Mark as Applied</span>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- SCRIPT LOGIC -->
+  <script>
+    // Global state
+    let allJobs = [];
+    let currentTab = 'ALL';
+    let currentView = 'table';
+    let charts = {};
+
+    // Platforms metadata
+    const PLATFORMS_META = {
+      linkedin: { label: 'LinkedIn', color: 'bg-sky-500/10 text-sky-400 border-sky-500/20' },
+      hirist: { label: 'Hirist', color: 'bg-emerald-500/10 text-emerald-400 border-emerald-500/20' },
+      workatastartup: { label: 'YC WAAS', color: 'bg-amber-500/10 text-amber-400 border-amber-500/20' },
+      cutshort: { label: 'Cutshort', color: 'bg-blue-500/10 text-blue-400 border-blue-500/20' },
+      instahyre: { label: 'Instahyre', color: 'bg-purple-500/10 text-purple-400 border-purple-500/20' },
+      wellfound: { label: 'Wellfound', color: 'bg-rose-500/10 text-rose-400 border-rose-500/20' },
+      naukri: { label: 'Naukri', color: 'bg-orange-500/10 text-orange-400 border-orange-500/20' },
+    };
+
+    // Status metadata
+    const STATUS_META = {
+      APPLIED: { label: 'Applied', color: 'bg-emerald-500/15 text-emerald-400 border border-emerald-500/30' },
+      ACTION_REQUIRED: { label: 'Action Required', color: 'bg-amber-500/15 text-amber-400 border border-amber-500/30' },
+      QUOTA_EXHAUSTED: { label: 'Quota Queue', color: 'bg-purple-500/15 text-purple-400 border border-purple-500/30' },
+      FILTERED_OUT: { label: 'Filtered', color: 'bg-slate-700/30 text-slate-400 border border-slate-700/40' },
+      EXPIRED: { label: 'Expired', color: 'bg-rose-900/20 text-rose-400 border border-rose-900/30' },
+      REJECTED: { label: 'Rejected', color: 'bg-rose-500/20 text-rose-400 border border-rose-500/30' },
+      FAILED: { label: 'Failed', color: 'bg-red-500/20 text-red-400 border border-red-500/30' },
+    };
+
+    // Initialize
+    document.addEventListener('DOMContentLoaded', async () => {
+      await loadData();
+      setupEventListeners();
+      lucide.createIcons();
+    });
+
+    // Load data from API or embedded data
+    async function loadData() {
+      try {
+        // Try live API first
+        const resp = await fetch('/api/state');
+        if (resp.ok) {
+          const raw = await resp.json();
+          allJobs = Object.values(raw);
+          document.getElementById('last-sync-time').innerHTML = `<i data-lucide="check-circle" class="w-3.5 h-3.5 text-emerald-400"></i> Live API Synced`;
+        } else {
+          throw new Error('API unavailable');
+        }
+      } catch (e) {
+        // Fallback to data.js (supports both INITIAL_APPLICATIONS_DATA and APPLICATIONS_DATA, object or array)
+        const rawData = window.INITIAL_APPLICATIONS_DATA || window.APPLICATIONS_DATA;
+        if (rawData) {
+          allJobs = Array.isArray(rawData) ? rawData : Object.values(rawData);
+          document.getElementById('last-sync-time').innerHTML = `<i data-lucide="hard-drive" class="w-3.5 h-3.5 text-slate-400"></i> Loaded from data.js`;
+        }
+      }
+
+      computeKPIs();
+      renderCharts();
+      renderListings();
+      lucide.createIcons();
+    }
+
+    // Helper to get local date string YYYY-MM-DD
+    function getLocalDateString() {
+      const d = new Date();
+      const year = d.getFullYear();
+      const month = String(d.getMonth() + 1).padStart(2, '0');
+      const day = String(d.getDate()).padStart(2, '0');
+      return `${year}-${month}-${day}`;
+    }
+
+    // Compute and populate KPIs
+    function computeKPIs() {
+      const todayStr = getLocalDateString();
+      const todayJobs = allJobs.filter(j => (j.applied_at || '').startsWith(todayStr));
+      const appliedToday = todayJobs.filter(j => j.status === 'APPLIED');
+      const allApplied = allJobs.filter(j => j.status === 'APPLIED');
+      const actionReq = allJobs.filter(j => j.status === 'ACTION_REQUIRED');
+      const quotaQueue = allJobs.filter(j => j.status === 'QUOTA_EXHAUSTED');
+      const filtered = allJobs.filter(j => j.status === 'FILTERED_OUT');
+      const expired = allJobs.filter(j => j.status === 'EXPIRED');
+      const rejected = allJobs.filter(j => j.status === 'REJECTED');
+
+      // Dynamic platform breakdown for jobs applied today
+      const todayPlatforms = {};
+      appliedToday.forEach(j => {
+        const plat = PLATFORMS_META[j.platform]?.label || j.platform || 'Other';
+        todayPlatforms[plat] = (todayPlatforms[plat] || 0) + 1;
+      });
+      const todayBreakdown = Object.entries(todayPlatforms)
+        .map(([plat, count]) => `${count} ${plat}`)
+        .join(', ');
+
+      // LinkedIn Shortlist
+      const linkedinTotal = allJobs.filter(j => j.platform === 'linkedin');
+      const linkedinApplied = linkedinTotal.filter(j => j.status === 'APPLIED');
+      const linkedinPending = linkedinTotal.filter(j => j.status === 'ACTION_REQUIRED');
+
+      // Dynamic Quota platforms
+      const quotaPlatforms = {};
+      quotaQueue.forEach(j => {
+        const plat = PLATFORMS_META[j.platform]?.label || j.platform || 'Other';
+        quotaPlatforms[plat] = (quotaPlatforms[plat] || 0) + 1;
+      });
+      const quotaBreakdown = Object.entries(quotaPlatforms)
+        .map(([plat, count]) => `${count} ${plat}`)
+        .join(', ');
+
+      // Total Applied distinct platforms
+      const appliedPlatCount = new Set(allApplied.map(j => j.platform)).size;
+
+      // Populate KPI elements
+      document.getElementById('kpi-applied-today').textContent = appliedToday.length;
+      document.getElementById('kpi-applied-today-sub').textContent = todayBreakdown || '0 applied today';
+      document.getElementById('kpi-total-applied').textContent = allApplied.length;
+      const elAppliedSub = document.getElementById('kpi-total-applied-sub');
+      if (elAppliedSub) elAppliedSub.textContent = `Across ${appliedPlatCount} platforms`;
+
+      document.getElementById('kpi-action-required').textContent = actionReq.length;
+      const elActionSub = document.getElementById('kpi-action-req-sub');
+      if (elActionSub) elActionSub.textContent = actionReq.length > 0 ? `${actionReq.length} pre-drafted pitches` : 'All caught up';
+
+      document.getElementById('kpi-linkedin-shortlists').textContent = linkedinApplied.length + linkedinPending.length;
+      document.getElementById('kpi-linkedin-sub').textContent = `${linkedinApplied.length} applied · ${linkedinPending.length} pending`;
+
+      document.getElementById('kpi-quota-queue').textContent = quotaQueue.length;
+      const elQuotaSub = document.getElementById('kpi-quota-sub');
+      if (elQuotaSub) elQuotaSub.textContent = quotaBreakdown ? `${quotaBreakdown} queued` : '0 queued';
+
+      document.getElementById('kpi-total-processed').textContent = allJobs.length;
+      document.getElementById('kpi-filtered-sub').textContent = `${filtered.length} filtered out · ${todayJobs.length} scanned today`;
+
+      // Update Tab Badges
+      document.getElementById('count-all').textContent = allJobs.length;
+      document.getElementById('count-today').textContent = appliedToday.length;
+      const elProcToday = document.getElementById('count-processed-today');
+      if (elProcToday) elProcToday.textContent = todayJobs.length;
+      document.getElementById('count-action-req').textContent = actionReq.length;
+      document.getElementById('count-applied').textContent = allApplied.length;
+      document.getElementById('count-quota').textContent = quotaQueue.length;
+      document.getElementById('count-filtered').textContent = filtered.length;
+      const elExpired = document.getElementById('count-expired');
+      if (elExpired) elExpired.textContent = expired.length;
+      const elRejected = document.getElementById('count-rejected');
+      if (elRejected) elRejected.textContent = rejected.length;
+    }
+
+    // Render interactive charts
+    function renderCharts() {
+      // 1. Platform Chart
+      const pCounts = {};
+      allJobs.forEach(j => {
+        const p = j.platform || 'other';
+        pCounts[p] = (pCounts[p] || 0) + 1;
+      });
+
+      const pLabels = Object.keys(pCounts).map(k => (PLATFORMS_META[k]?.label || k));
+      const pValues = Object.values(pCounts);
+
+      if (charts.platform) charts.platform.destroy();
+      charts.platform = new Chart(document.getElementById('chart-platform'), {
+        type: 'doughnut',
+        data: {
+          labels: pLabels,
+          datasets: [{
+            data: pValues,
+            backgroundColor: ['#0284c7', '#10b981', '#f59e0b', '#3b82f6', '#8b5cf6', '#f43f5e', '#f97316'],
+            borderWidth: 0,
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          cutout: '70%',
+        }
+      });
+
+      // 2. Status Funnel
+      const sCounts = { APPLIED: 0, ACTION_REQUIRED: 0, QUOTA_EXHAUSTED: 0, FILTERED_OUT: 0, EXPIRED: 0 };
+      allJobs.forEach(j => {
+        if (sCounts[j.status] !== undefined) sCounts[j.status]++;
+        else sCounts[j.status] = 1;
+      });
+
+      if (charts.status) charts.status.destroy();
+      charts.status = new Chart(document.getElementById('chart-status'), {
+        type: 'doughnut',
+        data: {
+          labels: ['Applied', 'Action Required', 'Quota Queue', 'Filtered', 'Expired'],
+          datasets: [{
+            data: [sCounts.APPLIED || 0, sCounts.ACTION_REQUIRED || 0, sCounts.QUOTA_EXHAUSTED || 0, sCounts.FILTERED_OUT || 0, sCounts.EXPIRED || 0],
+            backgroundColor: ['#10b981', '#f59e0b', '#8b5cf6', '#475569', '#f43f5e'],
+            borderWidth: 0,
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          cutout: '70%',
+        }
+      });
+
+      // 3. Match Score Distribution
+      const scoreBuckets = { '≥80%': 0, '70-79%': 0, '60-69%': 0, '<60%': 0 };
+      allJobs.forEach(j => {
+        const s = j.match_score || 0;
+        if (s >= 80) scoreBuckets['≥80%']++;
+        else if (s >= 70) scoreBuckets['70-79%']++;
+        else if (s >= 60) scoreBuckets['60-69%']++;
+        else scoreBuckets['<60%']++;
+      });
+
+      if (charts.scores) charts.scores.destroy();
+      charts.scores = new Chart(document.getElementById('chart-scores'), {
+        type: 'bar',
+        data: {
+          labels: Object.keys(scoreBuckets),
+          datasets: [{
+            data: Object.values(scoreBuckets),
+            backgroundColor: ['#10b981', '#6366f1', '#f59e0b', '#64748b'],
+            borderRadius: 6,
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { grid: { display: false }, ticks: { color: '#94a3b8', font: { size: 10 } } },
+            y: { grid: { color: '#1e293b' }, ticks: { color: '#94a3b8', font: { size: 10 } } }
+          }
+        }
+      });
+
+      // 4. Daily Velocity
+      const dates = {};
+      allJobs.filter(j => j.status === 'APPLIED').forEach(j => {
+        const d = (j.applied_at || '').slice(0, 10);
+        if (d) dates[d] = (dates[d] || 0) + 1;
+      });
+
+      const sortedDates = Object.keys(dates).sort();
+      const velocityValues = sortedDates.map(d => dates[d]);
+
+      if (charts.timeline) charts.timeline.destroy();
+      charts.timeline = new Chart(document.getElementById('chart-timeline'), {
+        type: 'bar',
+        data: {
+          labels: sortedDates.map(d => d.slice(5)), // MM-DD
+          datasets: [{
+            label: 'Applied',
+            data: velocityValues,
+            backgroundColor: '#10b981',
+            borderRadius: 6,
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: { legend: { display: false } },
+          scales: {
+            x: { grid: { display: false }, ticks: { color: '#94a3b8', font: { size: 10 } } },
+            y: { grid: { color: '#1e293b' }, ticks: { color: '#94a3b8', font: { size: 10 } } }
+          }
+        }
+      });
+    }
+
+    // Filter and sort jobs
+    function getFilteredJobs() {
+      const todayStr = getLocalDateString();
+      const search = document.getElementById('search-input').value.toLowerCase().trim();
+      const platform = document.getElementById('filter-platform').value;
+      const location = document.getElementById('filter-location').value;
+      const sort = document.getElementById('sort-by').value;
+
+      return allJobs.filter(j => {
+        // Tab Filter
+        if (currentTab === 'TODAY') {
+          if (j.status !== 'APPLIED' || !(j.applied_at || '').startsWith(todayStr)) return false;
+        }
+        if (currentTab === 'PROCESSED_TODAY' && !(j.applied_at || '').startsWith(todayStr)) return false;
+        if (currentTab === 'ACTION_REQUIRED' && j.status !== 'ACTION_REQUIRED') return false;
+        if (currentTab === 'APPLIED' && j.status !== 'APPLIED') return false;
+        if (currentTab === 'QUOTA_EXHAUSTED' && j.status !== 'QUOTA_EXHAUSTED') return false;
+        if (currentTab === 'FILTERED_OUT' && j.status !== 'FILTERED_OUT') return false;
+        if (currentTab === 'EXPIRED' && j.status !== 'EXPIRED') return false;
+        if (currentTab === 'REJECTED' && j.status !== 'REJECTED') return false;
+
+        // Platform Filter
+        if (platform !== 'ALL' && j.platform !== platform) return false;
+
+        // Location Filter
+        if (location !== 'ALL') {
+          const loc = (j.location || '').toLowerCase();
+          if (location === 'chennai' && !loc.includes('chennai')) return false;
+          if (location === 'bangalore' && !loc.includes('bangalore') && !loc.includes('bengaluru')) return false;
+          if (location === 'remote' && !loc.includes('remote')) return false;
+        }
+
+        // Search Filter
+        if (search) {
+          const text = `${j.title} ${j.company} ${j.pitch_note} ${j.action_notes} ${j.location}`.toLowerCase();
+          if (!text.includes(search)) return false;
+        }
+
+        return true;
+      }).sort((a, b) => {
+        if (sort === 'date-desc') {
+          return (b.applied_at || '').localeCompare(a.applied_at || '');
+        } else if (sort === 'score-desc') {
+          return (b.match_score || 0) - (a.match_score || 0);
+        } else if (sort === 'company-asc') {
+          return (a.company || '').localeCompare(b.company || '');
+        }
+        return 0;
+      });
+    }
+
+    // Render listings
+    function renderListings() {
+      const filtered = getFilteredJobs();
+      document.getElementById('displayed-count').textContent = filtered.length;
+      document.getElementById('total-pool-count').textContent = allJobs.length;
+
+      const emptyState = document.getElementById('empty-state');
+      const tableContainer = document.getElementById('table-container');
+      const gridContainer = document.getElementById('grid-container');
+
+      if (filtered.length === 0) {
+        emptyState.classList.remove('hidden');
+        tableContainer.classList.add('hidden');
+        gridContainer.classList.add('hidden');
+        return;
+      }
+
+      emptyState.classList.add('hidden');
+      if (currentView === 'table') {
+        tableContainer.classList.remove('hidden');
+        gridContainer.classList.add('hidden');
+        renderTableRows(filtered);
+      } else {
+        tableContainer.classList.add('hidden');
+        gridContainer.classList.remove('hidden');
+        renderCards(filtered);
+      }
+
+      lucide.createIcons();
+    }
+
+    // Render Table Rows
+    function renderTableRows(jobs) {
+      const tbody = document.getElementById('jobs-table-body');
+      tbody.innerHTML = jobs.map(j => {
+        const pMeta = PLATFORMS_META[j.platform] || { label: j.platform || 'Web', color: 'bg-slate-800 text-slate-300' };
+        const sMeta = STATUS_META[j.status] || { label: j.status, color: 'bg-slate-800 text-slate-300' };
+        const score = Math.round(j.match_score || 0);
+        const scoreColor = score >= 75 ? 'text-emerald-400' : score >= 65 ? 'text-indigo-400' : 'text-slate-400';
+        const dateStr = (j.applied_at || '').replace('T', ' ').slice(0, 16);
+
+        return `
+          <tr class="hover:bg-slate-800/40 transition cursor-pointer group" onclick="openJobModal('${j.job_id}')">
+            <td class="py-3 px-4 whitespace-nowrap">
+              <span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-semibold ${sMeta.color}">
+                ${sMeta.label}
+              </span>
+            </td>
+            <td class="py-3 px-4">
+              <div class="font-bold text-slate-100 group-hover:text-indigo-300 transition">${escapeHtml(j.title || 'Untitled')}</div>
+              <div class="text-[11px] text-slate-400 font-medium">${escapeHtml(j.company || 'Unknown Company')}</div>
+            </td>
+            <td class="py-3 px-4 whitespace-nowrap">
+              <span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-medium border ${pMeta.color}">
+                ${pMeta.label}
+              </span>
+            </td>
+            <td class="py-3 px-4 whitespace-nowrap text-slate-300 text-xs">${escapeHtml(j.location || 'India')}</td>
+            <td class="py-3 px-4 whitespace-nowrap">
+              <div class="flex items-center gap-2">
+                <span class="font-bold text-xs ${scoreColor}">${score}%</span>
+                <div class="w-12 h-1.5 rounded-full bg-slate-800 overflow-hidden">
+                  <div class="h-full ${score >= 75 ? 'bg-emerald-400' : score >= 65 ? 'bg-indigo-400' : 'bg-slate-500'}" style="width: ${score}%"></div>
+                </div>
+              </div>
+            </td>
+            <td class="py-3 px-4 whitespace-nowrap text-[11px] text-slate-400">${dateStr || '—'}</td>
+            <td class="py-3 px-4 whitespace-nowrap text-right" onclick="event.stopPropagation()">
+              <div class="flex items-center justify-end gap-1.5">
+                ${j.status !== 'APPLIED' ? `
+                  <button onclick="markJobApplied('${j.job_id}')" class="p-1.5 rounded-lg bg-emerald-600/20 hover:bg-emerald-600/40 text-emerald-300 border border-emerald-500/30 transition" title="Mark as Applied">
+                    <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                  </button>
+                ` : ''}
+                ${j.pitch_note ? `
+                  <button onclick="copyPitch('${j.job_id}')" class="p-1.5 rounded-lg bg-slate-800 hover:bg-indigo-600/30 text-indigo-300 transition" title="Copy Tailored Pitch">
+                    <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                  </button>
+                ` : ''}
+                <a href="${j.url}" target="_blank" rel="noopener noreferrer" class="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 transition" title="Open Job Posting">
+                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                </a>
+                <button onclick="openJobModal('${j.job_id}')" class="p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 transition" title="View Full Details">
+                  <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
+                </button>
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    // Render Card Grid
+    function renderCards(jobs) {
+      const grid = document.getElementById('grid-container');
+      grid.innerHTML = jobs.map(j => {
+        const pMeta = PLATFORMS_META[j.platform] || { label: j.platform || 'Web', color: 'bg-slate-800 text-slate-300' };
+        const sMeta = STATUS_META[j.status] || { label: j.status, color: 'bg-slate-800 text-slate-300' };
+        const score = Math.round(j.match_score || 0);
+
+        return `
+          <div class="glass rounded-xl p-4 border border-slate-800 hover:border-indigo-500/40 transition flex flex-col justify-between cursor-pointer group" onclick="openJobModal('${j.job_id}')">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-semibold ${sMeta.color}">
+                  ${sMeta.label}
+                </span>
+                <span class="inline-flex items-center px-2 py-0.5 rounded text-[10px] font-medium border ${pMeta.color}">
+                  ${pMeta.label}
+                </span>
+              </div>
+              <h3 class="text-sm font-bold text-slate-100 group-hover:text-indigo-300 transition line-clamp-1">${escapeHtml(j.title || 'Untitled')}</h3>
+              <p class="text-xs text-slate-400 font-medium mb-2">${escapeHtml(j.company || 'Unknown Company')}</p>
+              
+              <div class="flex items-center justify-between text-xs text-slate-400 pt-2 border-t border-slate-800/80">
+                <span>📍 ${escapeHtml(j.location || 'India')}</span>
+                <span class="font-bold ${score >= 75 ? 'text-emerald-400' : 'text-indigo-400'}">${score}% Match</span>
+              </div>
+            </div>
+
+            <div class="flex items-center justify-between gap-2 pt-3 mt-3 border-t border-slate-800/80" onclick="event.stopPropagation()">
+              <span class="text-[11px] text-slate-500 truncate">${(j.applied_at || '').slice(0, 10)}</span>
+              <div class="flex items-center gap-1.5">
+                ${j.status !== 'APPLIED' ? `
+                  <button onclick="markJobApplied('${j.job_id}')" class="px-2 py-1 rounded bg-emerald-600/20 hover:bg-emerald-600/40 text-emerald-300 border border-emerald-500/30 font-medium text-[11px] flex items-center gap-1 transition" title="Mark as Applied">
+                    <i data-lucide="check" class="w-3 h-3"></i> Apply
+                  </button>
+                ` : ''}
+                ${j.pitch_note ? `
+                  <button onclick="copyPitch('${j.job_id}')" class="px-2 py-1 rounded bg-slate-800 hover:bg-indigo-600/30 text-indigo-300 font-medium text-[11px] flex items-center gap-1 transition">
+                    <i data-lucide="copy" class="w-3 h-3"></i> Copy
+                  </button>
+                ` : ''}
+                <a href="${j.url}" target="_blank" rel="noopener noreferrer" class="p-1 rounded bg-slate-800 hover:bg-slate-700 text-slate-300 transition">
+                  <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    // Modal Details Handler
+    function openJobModal(jobId) {
+      const job = allJobs.find(j => j.job_id === jobId);
+      if (!job) return;
+
+      const pMeta = PLATFORMS_META[job.platform] || { label: job.platform || 'Web', color: 'bg-slate-800 text-slate-300' };
+      const sMeta = STATUS_META[job.status] || { label: job.status, color: 'bg-slate-800 text-slate-300' };
+
+      document.getElementById('modal-title').textContent = job.title || 'Untitled';
+      document.getElementById('modal-company-location').textContent = `${job.company || 'Unknown Company'} • ${job.location || 'India'}`;
+      document.getElementById('modal-salary').textContent = job.salary || 'Competitive (≥10 LPA)';
+      document.getElementById('modal-location').textContent = job.location || 'India';
+      document.getElementById('modal-applied-at').textContent = (job.applied_at || '').replace('T', ' ').slice(0, 19) || '—';
+      document.getElementById('modal-score-pct').textContent = `${Math.round(job.match_score || 0)}%`;
+
+      // Badges
+      const pBadge = document.getElementById('modal-platform-badge');
+      pBadge.textContent = pMeta.label;
+      pBadge.className = `px-2 py-0.5 rounded text-[11px] font-semibold border ${pMeta.color}`;
+
+      const sBadge = document.getElementById('modal-status-badge');
+      sBadge.textContent = sMeta.label;
+      sBadge.className = `px-2 py-0.5 rounded text-[11px] font-semibold ${sMeta.color}`;
+
+      // Pitch
+      const pitchCont = document.getElementById('modal-pitch-container');
+      if (job.pitch_note) {
+        pitchCont.classList.remove('hidden');
+        document.getElementById('modal-pitch').textContent = job.pitch_note;
+        document.getElementById('modal-copy-pitch-btn').onclick = () => copyPitch(job.job_id);
+      } else {
+        pitchCont.classList.add('hidden');
+      }
+
+      // Notes
+      document.getElementById('modal-notes').textContent = job.action_notes || 'Standard evaluation recorded.';
+
+      // External URL
+      const urlBtn = document.getElementById('modal-url-btn');
+      urlBtn.href = job.url || '#';
+
+      // Mark applied button
+      const markBtn = document.getElementById('modal-mark-applied-btn');
+      if (job.status === 'APPLIED') {
+        markBtn.classList.add('hidden');
+      } else {
+        markBtn.classList.remove('hidden');
+        markBtn.onclick = () => markJobApplied(job.job_id);
+      }
+
+      document.getElementById('job-modal').classList.remove('hidden');
+      lucide.createIcons();
+    }
+
+    function closeJobModal() {
+      document.getElementById('job-modal').classList.add('hidden');
+    }
+
+    // Copy Pitch Note with toast
+    function copyPitch(jobId) {
+      const job = allJobs.find(j => j.job_id === jobId);
+      if (!job || !job.pitch_note) return;
+      navigator.clipboard.writeText(job.pitch_note);
+      showToast(`📋 Pitch copied for ${job.company}!`);
+    }
+
+    // Mark Job as Applied (calls API and updates local view immediately)
+    async function markJobApplied(jobId) {
+      const nowIso = new Date().toISOString();
+      const jobRecord = allJobs.find(x => x.job_id === jobId || (x.url && x.url === jobId));
+      if (jobRecord) {
+        jobRecord.status = 'APPLIED';
+        jobRecord.applied_at = nowIso;
+        jobRecord.action_notes = 'Marked as applied via Web Dashboard.';
+      }
+
+      // Re-render UI immediately for instant feedback
+      computeKPIs();
+      renderCharts();
+      renderListings();
+      closeJobModal();
+
+      try {
+        const resp = await fetch('/api/mark_applied', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ 
+            job_id: jobId,
+            url: jobRecord ? jobRecord.url : ''
+          })
+        });
+        if (resp.ok) {
+          const resData = await resp.json();
+          if (resData.job && jobRecord) {
+            Object.assign(jobRecord, resData.job);
+          }
+          showToast('✅ Job marked as applied and synced to database!');
+        } else {
+          showToast('✅ Status updated locally in dashboard view.');
+        }
+      } catch (e) {
+        showToast('✅ Status updated locally in dashboard view.');
+      }
+
+      // Final pass to ensure all charts & counters reflect backend data
+      computeKPIs();
+      renderCharts();
+      renderListings();
+    }
+
+    // Toast helper
+    function showToast(msg) {
+      const container = document.getElementById('toast-container');
+      const toast = document.createElement('div');
+      toast.className = 'glass px-4 py-2.5 rounded-xl border border-indigo-500/40 text-xs font-semibold text-white shadow-xl animate-in fade-in slide-in-from-bottom-3 duration-200';
+      toast.textContent = msg;
+      container.appendChild(toast);
+      setTimeout(() => {
+        toast.remove();
+      }, 3000);
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // Event listeners
+    function setupEventListeners() {
+      // Status Tabs
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.tab-btn').forEach(b => {
+            b.classList.remove('bg-brand-600', 'text-white');
+            b.classList.add('bg-slate-800', 'text-slate-300');
+          });
+          btn.classList.remove('bg-slate-800', 'text-slate-300');
+          btn.classList.add('bg-brand-600', 'text-white');
+          currentTab = btn.getAttribute('data-tab');
+          renderListings();
+        });
+      });
+
+      // Filter Inputs
+      document.getElementById('search-input').addEventListener('input', renderListings);
+      document.getElementById('filter-platform').addEventListener('change', renderListings);
+      document.getElementById('filter-location').addEventListener('change', renderListings);
+      document.getElementById('sort-by').addEventListener('change', renderListings);
+
+      // View toggles
+      document.getElementById('view-table-btn').addEventListener('click', () => {
+        currentView = 'table';
+        document.getElementById('view-table-btn').className = 'p-1.5 rounded-lg bg-indigo-600 text-white transition';
+        document.getElementById('view-card-btn').className = 'p-1.5 rounded-lg bg-slate-800 text-slate-400 transition';
+        renderListings();
+      });
+
+      document.getElementById('view-card-btn').addEventListener('click', () => {
+        currentView = 'grid';
+        document.getElementById('view-card-btn').className = 'p-1.5 rounded-lg bg-indigo-600 text-white transition';
+        document.getElementById('view-table-btn').className = 'p-1.5 rounded-lg bg-slate-800 text-slate-400 transition';
+        renderListings();
+      });
+
+      // Refresh button
+      document.getElementById('btn-refresh').addEventListener('click', async () => {
+        const btn = document.getElementById('btn-refresh');
+        btn.innerHTML = `<i data-lucide="loader-2" class="w-3.5 h-3.5 animate-spin"></i> Syncing...`;
+        await loadData();
+        btn.innerHTML = `<i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i> Refresh`;
+        lucide.createIcons();
+        showToast('🔄 Dashboard refreshed with latest state!');
+      });
+
+      // Toggle charts
+      document.getElementById('btn-toggle-charts').addEventListener('click', () => {
+        const chartsSection = document.getElementById('charts-container');
+        chartsSection.classList.toggle('hidden');
+      });
+
+      // Clear filters button
+      document.getElementById('btn-clear-filters').addEventListener('click', () => {
+        document.getElementById('search-input').value = '';
+        document.getElementById('filter-platform').value = 'ALL';
+        document.getElementById('filter-location').value = 'ALL';
+        renderListings();
+      });
+
+      // Modal close
+      document.getElementById('modal-close-btn').addEventListener('click', closeJobModal);
+      document.getElementById('job-modal').addEventListener('click', (e) => {
+        if (e.target.id === 'job-modal') closeJobModal();
+      });
+    }
+  </script>
+</body>
+</html>

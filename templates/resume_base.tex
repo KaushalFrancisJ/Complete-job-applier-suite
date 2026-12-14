@@ -1,0 +1,109 @@
+\documentclass{resume}
+
+\usepackage[left=0.38in,top=0.26in,right=0.38in,bottom=0.26in]{geometry}
+\usepackage{tabularx}
+
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\name{Kaushal Francis J}
+\address{+91 9342963935 \\ Chennai, Tamil Nadu}
+\address{
+\href{mailto:jkfrancis2003@gmail.com}{jkfrancis2003@gmail.com} \\
+\href{https://linkedin.com/in/kaushalfrancisj}{linkedin.com/in/kaushalfrancisj} \\
+\href{https://github.com/kaushalfrancisj}{github.com/kaushalfrancisj}}
+
+\begin{document}
+
+%----------------------------------------------------------------------------------------
+%	SKILLS
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{SKILLS}
+\small
+\begin{tabular}{ @{} >{\bfseries}l @{\hspace{3ex}} p{0.77\textwidth} @{} }
+AI \& GenAI        & Multi-Agent Systems (LangGraph, LangChain), RAG Systems, Contextual Embeddings, PgVector, FAISS, LLM APIs (Groq, Gemini, Bedrock Titan), Custom LLM Evaluation, Prompt Engineering \\
+Languages          & Python, JavaScript (ES6+), TypeScript, SQL, C++ \\
+Backend \& APIs    & Node.js, Express.js, FastAPI, RESTful APIs, Microservices, JWT Auth, Zod Validation \\
+Databases \& Cloud & PostgreSQL, MySQL, PgVector, MongoDB, Redis, AWS (Lambda, SQS), Event-Driven Architecture \\
+Frontend \& Tools  & React, Next.js, Streamlit, Docker, Git, Sentence Transformers, MCP \\
+\end{tabular}
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	WORK EXPERIENCE
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{EXPERIENCE}
+\small
+\textbf{Senior Associate (Promoted from Software Engineer)} \hfill April 2025 - Present\\
+Payday Suite - 4i apps solutions \hfill \textit{Chennai, Tamil Nadu}
+\begin{itemize}
+    \itemsep -4pt {} \vspace{-0.4em}
+
+    \item Improved \textbf{RAG chatbot response accuracy by 40\%} in production by incorporating contextual metadata (module, title, content type) into embeddings and refining similarity scoring algorithms.
+
+    \item Engineered an enterprise \textbf{document ingestion and chunking pipeline} processing structured documents into PgVector using AWS Bedrock Titan embeddings (1024-dim) with metadata-aware indexing for high-precision retrieval.
+
+    \item Built a \textbf{custom LLM-as-a-judge evaluation harness} scoring Faithfulness and Answer Relevancy (1--5 rating in structured JSON) via Groq API, establishing automated validation without RAGAS overhead.
+
+    \item Designed and integrated an \textbf{event-driven processing pipeline} using AWS SQS and Lambda, enabling asynchronous execution and increasing system reliability for enterprise processing.
+
+    \item Developed a \textbf{configurable dynamic form engine and API layer} for nested DB schemas without redeployment, contributing tenant-based feature access control within the AI service layer.
+
+    \item Owned \textbf{fullstack module architecture} end-to-end using Next.js, Node.js, Express.js, and MySQL, leading REST API design, database schema migrations, and production releases.
+
+\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	PROJECTS
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{PROJECTS}
+\small
+\vspace{-1.25em}
+
+\item \textbf{Multi-Agent Job Search \& Application Suite}
+\hfill \textit{Python · LangGraph · LangChain · Playwright · Node.js · LaTeX}
+\begin{itemize}
+    \itemsep -4pt {} \vspace{-0.4em}
+    \item Architected a \textbf{LangGraph multi-agent orchestrator} coordinating discovery, pre-filtering, semantic role evaluation, Hiring Manager audit, and auto-apply vs. manual-apply routing across portals and company ATS pages.
+    \item Built a custom \textbf{LangChain BaseChatModel} adapter with structured Pydantic outputs and an automated \textbf{LaTeX resume tailoring pipeline} enforcing strict fact-checking and 1-page PDF compilation with a local dashboard.
+\end{itemize}
+
+\item \href{https://github.com/KaushalFrancisJ/Coding-agent-nvidia}{\textbf{NVIDIA NIM Desktop Coding Agent}} \hfill \href{https://github.com/KaushalFrancisJ/Coding-agent-nvidia}{github}
+\hfill \textit{Python · Flet · AsyncOpenAI · MCP · LLM Streaming}
+\begin{itemize}
+    \itemsep -4pt {} \vspace{-0.4em}
+    \item Developed a desktop AI coding assistant in Flet and Python with full-duplex async token streaming, Nvidia NIM APIs, and Model Context Protocol (MCP) tool integration.
+    \item Built a fault-tolerant streaming layer buffering non-deterministic JSON chunks for zero-latency UI updates during multi-step agentic reasoning.
+\end{itemize}
+
+\item \href{https://kaushalfrancisj-research-rag-chatbot-frontendapp-5az4zw.streamlit.app/}{\textbf{RAG Pipeline with Custom LLM Evaluation}} \hfill \href{https://github.com/KaushalFrancisJ/Research-RAG-Chatbot}{github}
+\hfill \textit{Python · Groq API · FAISS · Sentence Transformers · Streamlit}
+\begin{itemize}
+    \itemsep -4pt {} \vspace{-0.4em}
+    \item Architected an end-to-end \textbf{RAG pipeline} — PDF ingestion, structure-aware chunking (fixed, recursive, semantic), FAISS retrieval, and Groq API generation.
+    \item Implemented a \textbf{custom LLM-as-a-judge evaluator} scoring Faithfulness and Answer Relevancy in JSON, analyzing accuracy trade-offs across chunking strategies.
+\end{itemize}
+
+\item \href{https://habitflow-ap.netlify.app}{\textbf{Production Habit Formation API (HabitFlow)}} \hfill \href{https://github.com/KaushalFrancisJ/Habit-Formation-Application}{github}
+\hfill \textit{Node.js · TypeScript · Express.js · MySQL · Redis · Docker}
+\begin{itemize}
+    \itemsep -4pt {} \vspace{-0.4em}
+    \item Built a habit tracking API with timezone-aware streaks, layered architecture (controller $\rightarrow$ service $\rightarrow$ repository), JWT sessions, and Redis caching with DB fallback.
+    \item Enforced security with bcrypt password hashing (history reuse prevention), composite rate limiting, and Zod validation across all endpoints.
+\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+%	EDUCATION
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{Education}
+{\bf B. Tech, Computer Science (Cyber Physical Systems)}, Vellore Institute of Technology, Chennai \hfill {2021--2025}
+\end{rSection}
+
+\end{document}

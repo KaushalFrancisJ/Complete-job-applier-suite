@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+state/
+resumes/
+reports/
+dashboard/data.js
+templates/*.aux
+templates/*.log
+templates/*.out
+career-ops/node_modules/
+career-ops/data/
+job-applier-custom/browser_profile/
+job-applier-custom/state/
+job-applier-custom/reports/

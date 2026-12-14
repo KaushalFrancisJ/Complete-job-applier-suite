@@ -1,0 +1,19 @@
+[project]
+name = "complete-job-applier-suite"
+version = "0.1.0"
+description = "Unified LangGraph job discovery, evaluation, hiring-manager audit, LaTeX resume tailoring, and auto-apply suite"
+requires-python = ">=3.12"
+dependencies = [
+    "langgraph>=0.2.0",
+    "langchain-core>=0.3.0",
+    "pydantic>=2.7.0",
+    "playwright>=1.48.0",
+    "pypdf>=5.0.0",
+    "httpx>=0.27.0",
+    "tzdata>=2024.1",
+]
+
+[project.optional-dependencies]
+groq = ["langchain-groq>=0.2.0"]
+gemini = ["langchain-google-genai>=2.0.0"]
+dev = ["pytest>=8.0.0"]

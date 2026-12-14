@@ -1,0 +1,126 @@
+{
+  "candidate": {
+    "name": "Kaushal Francis J",
+    "email": "jkfrancis2003@gmail.com",
+    "phone": "+91 9342963935",
+    "current_location": "Chennai, Tamil Nadu",
+    "hometown": "Chennai",
+    "current_role": "Senior Associate",
+    "current_company": "Payday Suite - 4i apps solutions",
+    "current_ctc_lpa": 4.75,
+    "expected_ctc_lpa": 11.0,
+    "notice_period": "1 Month",
+    "relocate_flexible": true,
+    "academics": {
+      "twelfth_percentage": "91.6%",
+      "degree_cgpa": "7.47",
+      "degree": "B.Tech in CSE (Cyber Physical Systems)",
+      "university": "Vellore Institute of Technology, Chennai"
+    },
+    "experience_years": {
+      "python": 2,
+      "ai_ml": 2,
+      "genai": 1.5,
+      "rag": 1.5,
+      "total": 1.5
+    },
+    "linkedin": "https://linkedin.com/in/kaushalfrancisj",
+    "github": "https://github.com/kaushalfrancisj",
+    "base_cv_md": "job-applier-custom/cv.md",
+    "base_resume_tex": "templates/resume_base.tex",
+    "base_resume_pdf": "templates/resume_base.pdf"
+  },
+  "preferences": {
+    "expected_ctc_lpa": 11.0,
+    "allow_undisclosed_ctc": true,
+    "currency": "INR",
+    "locations": {
+      "primary": ["Chennai", "Bangalore", "Bengaluru"],
+      "allow_any_india": true,
+      "allow_remote_india": true,
+      "strict_india_only": true,
+      "disallowed_countries": [
+        "United States", "USA", "San Francisco", "New York",
+        "UK", "United Kingdom", "London", "Canada", "Europe", "Germany"
+      ]
+    },
+    "target_roles": [
+      "AI Engineer",
+      "Generative AI Engineer",
+      "Fullstack AI Engineer",
+      "Fullstack Engineer",
+      "Backend Engineer",
+      "Software Engineer",
+      "LLM Application Engineer",
+      "Python Developer"
+    ],
+    "exclude_keywords": [
+      "research scientist",
+      "deep learning researcher",
+      "phd in machine learning",
+      "computer vision researcher",
+      "cuda kernel",
+      "pretraining from scratch",
+      "nlp research scientist"
+    ],
+    "exclude_roles": [
+      "voice", "audio", "speech", "telecom", "telephony",
+      "security", "infosec", "cyber", "soc",
+      "frontend", "front-end", "front end", "ui/ux",
+      "devops", "sre", "reliability", "infrastructure",
+      "qa", "tester", "testing", "quality assurance", "sdet",
+      "data analyst", "business analyst", "hardware", "embedded", "firmware"
+    ]
+  },
+  "routing": {
+    "auto_apply_platforms": ["wellfound", "workatastartup", "instahyre", "cutshort", "hirist"],
+    "manual_apply_platforms": ["linkedin", "career_page", "greenhouse", "lever", "ashby", "workday", "smartrecruiters", "bamboohr", "teamtailor"]
+  },
+  "watcher": {
+    "active_hours": {
+      "start": "09:00",
+      "end": "19:00",
+      "timezone": "Asia/Kolkata"
+    },
+    "interval_minutes": 10,
+    "jitter_minutes": 2,
+    "max_daily_applications_per_platform": 25,
+    "discovery": {
+      "target_unexplored_per_platform": 12,
+      "max_pages_per_platform": 4,
+      "enable_career_ops_scanners": true,
+      "career_ops_scan_timeout_sec": 120
+    },
+    "platforms_enabled": ["wellfound", "workatastartup", "instahyre", "cutshort", "hirist", "linkedin", "career_page"],
+    "priority_platform": "wellfound"
+  },
+  "browser": {
+    "headless": false,
+    "user_data_dir": "./job-applier-custom/browser_profile",
+    "slow_mo_ms": 100
+  },
+  "llm": {
+    "primary": "agy",
+    "agy_effort": "low",
+    "agy_timeout_seconds": 60,
+    "fallback_provider": "none",
+    "fallback_model": ""
+  },
+  "latex": {
+    "compiler": "pdflatex",
+    "strict_one_page": true,
+    "strict_fact_check": true,
+    "output_dir": "resumes"
+  },
+  "notifications": {
+    "email_enabled": true,
+    "recipient_email": "jkfrancis2003@gmail.com",
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender_email": "jkfrancis2003@gmail.com",
+    "smtp_app_password": "",
+    "alert_on_cloudflare": true,
+    "alert_on_action_required": true,
+    "desktop_alert_enabled": true
+  }
+}
