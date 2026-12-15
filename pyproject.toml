@@ -16,4 +16,5 @@ dependencies = [
 [project.optional-dependencies]
 groq = ["langchain-groq>=0.2.0"]
 gemini = ["langchain-google-genai>=2.0.0"]
+observability = ["arize-phoenix>=23.0.0", "openinference-instrumentation-langchain>=0.1.93"]
 dev = ["pytest>=8.0.0"]

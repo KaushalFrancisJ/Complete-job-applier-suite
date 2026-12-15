@@ -13,6 +13,7 @@ from src.applier import UnifiedAutoApplier
 from src.discovery.unified_discovery import DiscoveredJob, UnifiedDiscoveryEngine
 from src.graph.workflow import build_job_graph
 from src.legacy_bridge import legacy_src_context
+from src.observability import trace_span
 from src.state.state_manager import JobRecord, StateManager
 
 logger = logging.getLogger(__name__)
@@ -72,67 +73,95 @@ class UnifiedJobSuiteEngine:
                 logger.warning("Could not start Playwright driver (%s); continuing without browser.", exc)
 
         try:
-            jobs = self.discovery.discover_all(
-                driver=driver,
-                state_mgr=self.state_mgr,
-                dry_run=dry_run,
-                platform_filter=platform_filter,
-            )
-            logger.info("Discovered %d new jobs.", len(jobs))
+            with trace_span(
+                "run_sweep",
+                {"dry_run": dry_run, "platform_filter": platform_filter or "all", "max_jobs": max_jobs},
+            ) as sweep_span:
+                with trace_span("discover_all", {"dry_run": dry_run, "platform_filter": platform_filter or "all"}) as disc_span:
+                    jobs = self.discovery.discover_all(
+                        driver=driver,
+                        state_mgr=self.state_mgr,
+                        dry_run=dry_run,
+                        platform_filter=platform_filter,
+                    )
+                    if disc_span is not None:
+                        disc_span.set_attribute("discovered_count", len(jobs))
+                logger.info("Discovered %d new jobs.", len(jobs))
 
-            applier = UnifiedAutoApplier(self.config, self.state_mgr, driver=driver)
-            graph = build_job_graph(self.config, self.cv_text, applier_fn=applier.apply)
+                applier = UnifiedAutoApplier(self.config, self.state_mgr, driver=driver)
+                graph = build_job_graph(self.config, self.cv_text, applier_fn=applier.apply)
 
-            processed = 0
-            for job in jobs[:max_jobs]:
-                init_state = {
-                    "job_id": job.id,
-                    "platform": job.platform,
-                    "title": job.title,
-                    "company": job.company,
-                    "url": job.url,
-                    "location": job.location,
-                    "salary_lpa": job.salary_lpa,
-                    "jd_text": job.jd_text,
-                    "raw_ref": job.raw_ref,
-                    "dry_run": dry_run,
-                }
-                final_state = graph.invoke(init_state)
-                eval_data = final_state.get("evaluation", {})
-                record = JobRecord(
-                    id=job.id,
-                    platform=job.platform,
-                    title=job.title,
-                    company=job.company,
-                    url=job.url,
-                    location=job.location,
-                    salary_lpa=job.salary_lpa,
-                    jd_text=job.jd_text[:4000],
-                    status=final_state.get("status", "FILTERED_OUT"),
-                    route=final_state.get("route", "skip"),
-                    match_score=int(eval_data.get("match_score", 0)),
-                    archetype=str(eval_data.get("archetype", "")),
-                    reasoning=str(eval_data.get("reasoning", "") or final_state.get("filter_reason", "")),
-                    pitch_note=str(final_state.get("pitch_note", "")),
-                    hiring_manager_audit=final_state.get("hiring_manager_audit", {}),
-                    outreach_message=str(final_state.get("outreach_message", "")),
-                    tailored_tex_path=str(final_state.get("tailored_tex_path", "")),
-                    tailored_pdf_path=str(final_state.get("tailored_pdf_path", "")),
-                    notes=str(final_state.get("notes", "")),
-                )
-                self.state_mgr.upsert(record)
-                self.state_mgr.save(trigger_hooks=False)
-                processed += 1
+                processed = 0
+                for job in jobs[:max_jobs]:
+                    init_state = {
+                        "job_id": job.id,
+                        "platform": job.platform,
+                        "title": job.title,
+                        "company": job.company,
+                        "url": job.url,
+                        "location": job.location,
+                        "salary_lpa": job.salary_lpa,
+                        "jd_text": job.jd_text,
+                        "raw_ref": job.raw_ref,
+                        "dry_run": dry_run,
+                    }
+                    with trace_span(
+                        f"process_job:{job.platform}",
+                        {
+                            "job.id": job.id,
+                            "job.platform": job.platform,
+                            "job.title": job.title,
+                            "job.company": job.company,
+                            "job.url": job.url,
+                        },
+                    ) as job_span:
+                        final_state = graph.invoke(init_state)
+                        eval_data = final_state.get("evaluation", {})
+                        final_status = final_state.get("status", "FILTERED_OUT")
+                        final_route = final_state.get("route", "skip")
+                        final_notes = str(final_state.get("notes", ""))
+                        if job_span is not None:
+                            job_span.set_attribute("job.status", final_status)
+                            job_span.set_attribute("job.route", final_route)
+                            job_span.set_attribute("job.match_score", int(eval_data.get("match_score", 0)))
+                            if final_notes:
+                                job_span.set_attribute("job.notes", final_notes[:500])
+                        record = JobRecord(
+                            id=job.id,
+                            platform=job.platform,
+                            title=job.title,
+                            company=job.company,
+                            url=job.url,
+                            location=job.location,
+                            salary_lpa=job.salary_lpa,
+                            jd_text=job.jd_text[:4000],
+                            status=final_status,
+                            route=final_route,
+                            match_score=int(eval_data.get("match_score", 0)),
+                            archetype=str(eval_data.get("archetype", "")),
+                            reasoning=str(eval_data.get("reasoning", "") or final_state.get("filter_reason", "")),
+                            pitch_note=str(final_state.get("pitch_note", "")),
+                            hiring_manager_audit=final_state.get("hiring_manager_audit", {}),
+                            outreach_message=str(final_state.get("outreach_message", "")),
+                            tailored_tex_path=str(final_state.get("tailored_tex_path", "")),
+                            tailored_pdf_path=str(final_state.get("tailored_pdf_path", "")),
+                            notes=final_notes,
+                        )
+                        self.state_mgr.upsert(record)
+                        self.state_mgr.save(trigger_hooks=False)
+                        processed += 1
 
-            self._write_daily_report()
-            self.state_mgr.save(trigger_hooks=True)
-            counts = self.state_mgr.summary_counts()
-            logger.info("Sweep finished (%d processed). Counts: %s", processed, counts)
-            return counts
+                self._write_daily_report()
+                self.state_mgr.save(trigger_hooks=True)
+                counts = self.state_mgr.summary_counts()
+                if sweep_span is not None:
+                    sweep_span.set_attribute("processed_count", processed)
+                logger.info("Sweep finished (%d processed). Counts: %s", processed, counts)
+                return counts
         finally:
             if driver is not None:
                 try:
-                    driver.stop()
+                    driver.close()
                 except Exception:
                     pass
 

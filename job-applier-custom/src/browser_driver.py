@@ -68,6 +68,7 @@ class PlaywrightDriver:
                     user_data_dir=str(self.user_data_dir),
                     channel="chrome",
                     headless=self.headless,
+                    chromium_sandbox=True,
                     slow_mo=100,
                     ignore_default_args=[
                         "--password-store=basic",
@@ -1231,25 +1232,7 @@ class PlaywrightDriver:
                     except Exception as e:
                         logger.warning(f"[Hirist Live] Resume upload skipped: {e}")
 
-            # Look for confirm / send button in modal
-            confirm_btn = None
-            for sub_sel in [
-                "button:has-text('Send')",
-                "button:has-text('Submit')",
-                "button:has-text('Confirm')",
-                "button[type='submit']",
-            ]:
-                loc = page.locator(sub_sel).first
-                if loc.count() > 0 and loc.is_visible():
-                    confirm_btn = loc
-                    break
-
-            if confirm_btn:
-                print("🚀 Submitting Hirist application...")
-                confirm_btn.click()
-                page.wait_for_timeout(3500)
-
-            # Check if redirected to a screening questionnaire (e.g. /screening?)
+            # Check if redirected to a screening questionnaire (e.g. /screening?) before clicking confirm/submit
             if "/screening" in page.url or page.locator("text='Submit a Form', text='Mandatory Question'").count() > 0:
                 logger.info(f"[Hirist Live] Mandatory screening questionnaire detected for {url}. Attempting dynamic resolution...")
                 print(f"🤖 Dynamic screening questionnaire detected for {url}. Auto-resolving fields & essays via AgyBridge...")
@@ -1259,6 +1242,24 @@ class PlaywrightDriver:
                     print(f"⚠️ Mandatory screening questions could not be auto-resolved for: {url}")
                     page.close()
                     return False, "ACTION_REQUIRED: Mandatory screening questionnaire required"
+
+            # Look for confirm / send button in modal
+            confirm_btn = None
+            for sub_sel in [
+                "button:has-text('Send')",
+                "button:has-text('Submit')",
+                "button:has-text('Confirm')",
+                "button[type='submit']",
+            ]:
+                loc = page.locator(sub_sel).first
+                if loc.count() > 0 and loc.is_visible() and loc.is_enabled():
+                    confirm_btn = loc
+                    break
+
+            if confirm_btn:
+                print("🚀 Submitting Hirist application...")
+                confirm_btn.click()
+                page.wait_for_timeout(3500)
 
             # Strict verification of successful application
             page.wait_for_timeout(2000)
@@ -1440,6 +1441,7 @@ class PlaywrightDriver:
                 if val:
                     inp.scroll_into_view_if_needed()
                     inp.fill(val)
+                    inp.press("Tab")
                     page.wait_for_timeout(200)
             except Exception as e:
                 logger.warning(f"[Hirist Screening] Input #{idx} fill error: {e}")

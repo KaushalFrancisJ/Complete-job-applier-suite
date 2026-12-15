@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 
 from src.engine import UnifiedJobSuiteEngine
+from src.observability import init_phoenix_tracing
 from src.watcher import UnifiedWatcherDaemon
 
 logging.basicConfig(
@@ -32,6 +33,7 @@ def main() -> int:
         run_server()
         return 0
 
+    init_phoenix_tracing()
     engine = UnifiedJobSuiteEngine(config_path=Path("config.json"))
     if args.watch:
         daemon = UnifiedWatcherDaemon(engine)

@@ -248,7 +248,19 @@ def _tailor_latex_resume_node(state: JobPipelineState, config: Dict[str, Any], c
     strict_one = bool(latex_cfg.get("strict_one_page", True))
     for attempt in range(2):
         tex_str = render_tailored_tex(tailored_obj, base_tex_path)
-        res = compile_latex_to_pdf(tex_str, out_dir, stem, cls_path, strict_one_page=strict_one)
+        try:
+            res = compile_latex_to_pdf(tex_str, out_dir, stem, cls_path, strict_one_page=strict_one)
+        except Exception as exc:
+            logger.warning("pdflatex compile error (%s); falling back to base PDF.", exc)
+            tex_fallback = out_dir / f"{stem}.tex"
+            tex_fallback.parent.mkdir(parents=True, exist_ok=True)
+            tex_fallback.write_text(tex_str, encoding="utf-8")
+            return {
+                "tailored_tex_path": str(tex_fallback),
+                "tailored_pdf_path": str(base_pdf_path),
+                "status": "MANUAL_QUEUE",
+                "notes": f"Manual-apply queue (saved tailored .tex; pdflatex failed: {exc}).",
+            }
         if res.success and res.pdf_path:
             return {
                 "tailored_tex_path": str(res.tex_path),
