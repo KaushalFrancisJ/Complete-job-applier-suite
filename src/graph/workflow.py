@@ -81,9 +81,14 @@ def _deterministic_prefilter(state: JobPipelineState, config: Dict[str, Any]) ->
     if salary is not None and salary > 0 and salary < expected_ctc:
         return {"filtered_out": True, "filter_reason": f"Salary {salary} LPA < {expected_ctc} LPA", "route": "skip", "status": "FILTERED_OUT"}
 
-    # 4. Seniority / YOE check (>= 4 years required in title)
+    # 4. Seniority / YOE check (>= 4 years required in title or JD)
     if any(tok in title_l for tok in ("staff ", "principal ", "director ", "vp ", "head of ", "lead ")):
         return {"filtered_out": True, "filter_reason": f"Senior/Lead title: {state.get('title')}", "route": "skip", "status": "FILTERED_OUT"}
+
+    for m in re.finditer(r"\b(\d{1,2})\s*(?:\+|to|-|–)\s*(?:\d{1,2}\s*)?(?:years?|yrs?)\b", jd_l):
+        min_yoe = int(m.group(1))
+        if min_yoe >= 4 and min_yoe <= 20:
+            return {"filtered_out": True, "filter_reason": f"Requires {min_yoe}+ YOE (targeting <=3 YOE)", "route": "skip", "status": "FILTERED_OUT"}
 
     return {"filtered_out": False, "filter_reason": ""}
 

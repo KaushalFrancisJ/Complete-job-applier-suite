@@ -21,8 +21,8 @@
       "python": 2,
       "ai_ml": 2,
       "genai": 1.5,
-      "rag": 1.5,
-      "total": 1.5
+      "rag": 1.75,
+      "total": 1.75
     },
     "linkedin": "https://linkedin.com/in/kaushalfrancisj",
     "github": "https://github.com/kaushalfrancisj",
@@ -78,7 +78,7 @@
   },
   "watcher": {
     "active_hours": {
-      "start": "09:00",
+      "start": "07:00",
       "end": "19:00",
       "timezone": "Asia/Kolkata"
     },
@@ -111,6 +111,11 @@
     "strict_one_page": true,
     "strict_fact_check": true,
     "output_dir": "resumes"
+  },
+  "git_sync": {
+    "enabled": true,
+    "remote": "origin",
+    "branch": "main"
   },
   "notifications": {
     "email_enabled": true,

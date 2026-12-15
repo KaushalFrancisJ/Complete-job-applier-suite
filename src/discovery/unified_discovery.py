@@ -201,7 +201,7 @@ class UnifiedDiscoveryEngine:
                     url=rj.url,
                     location=getattr(rj, "location", "") or "",
                     salary_lpa=getattr(rj, "salary_lpa", None),
-                    jd_text=getattr(rj, "jd_text", "") or "",
+                    jd_text=getattr(rj, "description", "") or getattr(rj, "jd_text", "") or "",
                     raw_ref=rj,
                 )
             )

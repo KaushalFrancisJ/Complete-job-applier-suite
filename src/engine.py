@@ -50,7 +50,7 @@ class UnifiedJobSuiteEngine:
             from src.browser_driver import PlaywrightDriver  # type: ignore
 
             browser_cfg = self.config.get("browser", {})
-            user_data_dir = str((ROOT_DIR / browser_cfg.get("user_data_dir", "./job-applier-custom/browser_profile")).resolve())
+            user_data_dir = (ROOT_DIR / browser_cfg.get("user_data_dir", "./job-applier-custom/browser_profile")).resolve()
             driver = PlaywrightDriver(
                 user_data_dir=user_data_dir,
                 headless=bool(browser_cfg.get("headless", False)),
@@ -121,10 +121,11 @@ class UnifiedJobSuiteEngine:
                     notes=str(final_state.get("notes", "")),
                 )
                 self.state_mgr.upsert(record)
+                self.state_mgr.save(trigger_hooks=False)
                 processed += 1
 
-            self.state_mgr.save()
             self._write_daily_report()
+            self.state_mgr.save(trigger_hooks=True)
             counts = self.state_mgr.summary_counts()
             logger.info("Sweep finished (%d processed). Counts: %s", processed, counts)
             return counts

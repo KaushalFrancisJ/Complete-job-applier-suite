@@ -2,10 +2,7 @@
 __pycache__/
 *.pyc
 .env
-state/
 resumes/
-reports/
-dashboard/data.js
 templates/*.aux
 templates/*.log
 templates/*.out

@@ -1,0 +1,210 @@
+"""Persistent JSON state manager with unified ID/URL deduplication, dashboard sync, and post-save git hook."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import logging
+import subprocess
+import threading
+import time
+from dataclasses import asdict, dataclass, field
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Callable, Dict, List, Optional
+
+logger = logging.getLogger(__name__)
+ROOT_DIR = Path(__file__).resolve().parents[2]
+
+
+def generate_job_id(platform: str, title: str, company: str, url: str = "") -> str:
+    """Canonical deterministic job ID shared across discovery, LangGraph, and state manager."""
+    canonical_url = (url or "").split("?")[0].rstrip("/").lower()
+    raw = f"{platform.strip().lower()}:{title.strip().lower()}:{company.strip().lower()}:{canonical_url}"
+    return hashlib.sha256(raw.encode("utf-8")).hexdigest()[:16]
+
+
+@dataclass
+class JobRecord:
+    """Unified job application record for both auto-applied and manual-apply jobs."""
+
+    id: str
+    platform: str
+    title: str
+    company: str
+    url: str
+    location: str = ""
+    salary_lpa: Optional[float] = None
+    jd_text: str = ""
+    status: str = "DISCOVERED"  # APPLIED, MANUAL_QUEUE, QUOTA_EXHAUSTED, FILTERED_OUT, EXPIRED, DRY_RUN
+    route: str = "auto"  # "auto" | "manual"
+    match_score: int = 0
+    archetype: str = ""
+    reasoning: str = ""
+    pitch_note: str = ""
+    hiring_manager_audit: Dict[str, Any] = field(default_factory=dict)
+    outreach_message: str = ""
+    tailored_tex_path: str = ""
+    tailored_pdf_path: str = ""
+    notes: str = ""
+    discovered_at: str = field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
+    updated_at: str = field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
+
+
+_GIT_SYNC_LOCK = threading.Lock()
+_LAST_GIT_SYNC_TS = 0.0
+
+
+def git_sync_on_dashboard_update(min_interval_sec: int = 0) -> None:
+    """Post-save hook: commits & pushes state/applications.json, dashboard/data.js, and reports/ to origin."""
+    global _LAST_GIT_SYNC_TS
+    cfg_path = ROOT_DIR / "config.json"
+    if not cfg_path.exists():
+        return
+    try:
+        git_cfg = json.loads(cfg_path.read_text(encoding="utf-8")).get("git_sync", {})
+    except Exception:
+        return
+    if not git_cfg.get("enabled", False):
+        return
+
+    now = time.monotonic()
+    if now - _LAST_GIT_SYNC_TS < min_interval_sec:
+        return
+
+    def _run() -> None:
+        global _LAST_GIT_SYNC_TS
+        if not _GIT_SYNC_LOCK.acquire(blocking=False):
+            return
+        try:
+            _LAST_GIT_SYNC_TS = time.monotonic()
+            remote = str(git_cfg.get("remote", "origin"))
+            branch = str(git_cfg.get("branch", "main"))
+            paths = ["state/applications.json", "dashboard/data.js", "reports"]
+            subprocess.run(["git", "add", *paths], cwd=str(ROOT_DIR), check=False, capture_output=True)
+            diff = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=str(ROOT_DIR), check=False)
+            if diff.returncode == 0:
+                return
+            ts = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+            subprocess.run(
+                ["git", "commit", "-m", f"chore: sync dashboard state ({ts})"],
+                cwd=str(ROOT_DIR),
+                check=False,
+                capture_output=True,
+            )
+            push = subprocess.run(
+                ["git", "push", remote, branch],
+                cwd=str(ROOT_DIR),
+                check=False,
+                capture_output=True,
+                text=True,
+                timeout=30,
+            )
+            if push.returncode == 0:
+                logger.info("Dashboard hook synced state to %s/%s.", remote, branch)
+            else:
+                logger.warning("Dashboard hook git push failed: %s", (push.stderr or "").strip())
+        except Exception as exc:
+            logger.warning("Dashboard hook git sync error: %s", exc)
+        finally:
+            _GIT_SYNC_LOCK.release()
+
+    threading.Thread(target=_run, daemon=True).start()
+
+
+class StateManager:
+    """Manages state/applications.json, syncs dashboard/data.js, and fires post-save hooks."""
+
+    def __init__(
+        self,
+        state_path: Path = Path("state/applications.json"),
+        dashboard_data_path: Path = Path("dashboard/data.js"),
+        on_save_hooks: Optional[List[Callable[[], None]]] = None,
+    ) -> None:
+        self.state_path = state_path
+        self.dashboard_data_path = dashboard_data_path
+        self.on_save_hooks: List[Callable[[], None]] = (
+            list(on_save_hooks) if on_save_hooks is not None else [git_sync_on_dashboard_update]
+        )
+        self.records: Dict[str, JobRecord] = {}
+        self._known_urls: set[str] = set()
+        self.load()
+
+    def register_save_hook(self, hook: Callable[[], None]) -> None:
+        self.on_save_hooks.append(hook)
+
+    def load(self) -> None:
+        self.state_path.parent.mkdir(parents=True, exist_ok=True)
+        if not self.state_path.exists():
+            self.records = {}
+            self._known_urls = set()
+            return
+        try:
+            raw = json.loads(self.state_path.read_text(encoding="utf-8"))
+            items = raw.get("applications", raw) if isinstance(raw, dict) else raw
+            if isinstance(items, dict):
+                items = list(items.values())
+            for item in items:
+                rec = JobRecord(**{k: v for k, v in item.items() if k in JobRecord.__dataclass_fields__})
+                self.records[rec.id] = rec
+                if rec.url:
+                    self._known_urls.add(rec.url.split("?")[0].rstrip("/").lower())
+        except Exception:
+            self.records = {}
+            self._known_urls = set()
+
+    def is_known(self, job_id: str, url: str = "") -> bool:
+        if job_id in self.records:
+            return True
+        if url:
+            norm = url.split("?")[0].rstrip("/").lower()
+            if norm in self._known_urls:
+                return True
+        return False
+
+    def upsert(self, record: JobRecord) -> None:
+        record.updated_at = datetime.now(timezone.utc).isoformat()
+        self.records[record.id] = record
+        if record.url:
+            self._known_urls.add(record.url.split("?")[0].rstrip("/").lower())
+
+    def save(self, trigger_hooks: bool = True) -> None:
+        self.state_path.parent.mkdir(parents=True, exist_ok=True)
+        payload = {
+            "updated_at": datetime.now(timezone.utc).isoformat(),
+            "applications": [asdict(r) for r in self.records.values()],
+        }
+        self.state_path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+
+        self.dashboard_data_path.parent.mkdir(parents=True, exist_ok=True)
+        self.dashboard_data_path.write_text(
+            f"window.JOB_SUITE_DATA = {json.dumps(payload, indent=2)};\n",
+            encoding="utf-8",
+        )
+
+        if trigger_hooks:
+            for hook in self.on_save_hooks:
+                try:
+                    hook()
+                except Exception as exc:
+                    logger.warning("StateManager save hook error: %s", exc)
+
+    def mark_applied(self, job_id: str, notes: str = "") -> Optional[JobRecord]:
+        rec = self.records.get(job_id)
+        if not rec:
+            return None
+        rec.status = "APPLIED"
+        if notes:
+            rec.notes = notes
+        self.upsert(rec)
+        self.save()
+        return rec
+
+    def get_by_status(self, status: str) -> List[JobRecord]:
+        return [r for r in self.records.values() if r.status == status]
+
+    def summary_counts(self) -> Dict[str, int]:
+        counts: Dict[str, int] = {}
+        for r in self.records.values():
+            counts[r.status] = counts.get(r.status, 0) + 1
+        return counts

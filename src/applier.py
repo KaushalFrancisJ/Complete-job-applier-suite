@@ -3,8 +3,7 @@
 from __future__ import annotations
 
 import logging
-import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Dict
 
@@ -14,17 +13,10 @@ from src.state.state_manager import StateManager
 logger = logging.getLogger(__name__)
 
 ROOT_DIR = Path(__file__).resolve().parents[1]
-JOB_APPLIER_DIR = ROOT_DIR / "job-applier-custom"
-
-
-def _ensure_legacy_path() -> None:
-    p = str(JOB_APPLIER_DIR)
-    if p not in sys.path:
-        sys.path.insert(0, p)
 
 
 class UnifiedAutoApplier:
-    """Wraps job-applier-custom PlaywrightDriver & platform handlers with daily limits & LaTeX base PDF."""
+    """Wraps job-applier-custom platform handlers with daily limits, WAAS rolling quota, & LaTeX base PDF."""
 
     def __init__(self, config: Dict[str, Any], state_mgr: StateManager, driver: Any = None) -> None:
         self.config = config
@@ -33,30 +25,27 @@ class UnifiedAutoApplier:
         self.max_daily = int(
             config.get("watcher", {}).get("max_daily_applications_per_platform", 25)
         )
-        self.base_pdf_path = str(
-            (ROOT_DIR / config.get("candidate", {}).get("base_resume_pdf", "templates/resume_base.pdf")).resolve()
-        )
-        self._quota_mgr = None
+        self.base_pdf_path = (
+            ROOT_DIR / config.get("candidate", {}).get("base_resume_pdf", "templates/resume_base.pdf")
+        ).resolve()
         self._platforms: Dict[str, Any] = {}
 
     def _init_legacy(self) -> None:
         if self._platforms:
             return
         with legacy_src_context():
-            from src.quota_manager import PlatformQuotaManager  # type: ignore
             from src.platforms.wellfound import WellfoundPlatform  # type: ignore
             from src.platforms.workatastartup import WorkAtAStartupPlatform  # type: ignore
             from src.platforms.instahyre import InstahyrePlatform  # type: ignore
             from src.platforms.cutshort import CutshortPlatform  # type: ignore
             from src.platforms.hirist import HiristPlatform  # type: ignore
 
-            self._quota_mgr = PlatformQuotaManager(state_dir=str(JOB_APPLIER_DIR / "state"))
             self._platforms = {
-                "wellfound": WellfoundPlatform(),
-                "workatastartup": WorkAtAStartupPlatform(),
-                "instahyre": InstahyrePlatform(),
-                "cutshort": CutshortPlatform(),
-                "hirist": HiristPlatform(),
+                "wellfound": WellfoundPlatform(config=self.config, driver=self.driver),
+                "workatastartup": WorkAtAStartupPlatform(config=self.config, driver=self.driver),
+                "instahyre": InstahyrePlatform(config=self.config, driver=self.driver),
+                "cutshort": CutshortPlatform(config=self.config, driver=self.driver),
+                "hirist": HiristPlatform(config=self.config, driver=self.driver),
             }
 
     def _today_count(self, platform: str) -> int:
@@ -68,6 +57,21 @@ class UnifiedAutoApplier:
             and r.status == "APPLIED"
             and r.updated_at.startswith(today)
         )
+
+    def _waas_slots_available(self) -> int:
+        cutoff = datetime.now(timezone.utc) - timedelta(days=7)
+        used = 0
+        for r in self.state_mgr.records.values():
+            if r.platform.lower() == "workatastartup" and r.status == "APPLIED":
+                try:
+                    dt = datetime.fromisoformat(r.updated_at)
+                    if dt.tzinfo is None:
+                        dt = dt.replace(tzinfo=timezone.utc)
+                    if dt >= cutoff:
+                        used += 1
+                except Exception:
+                    pass
+        return max(0, 5 - used)
 
     def apply(self, state: Dict[str, Any]) -> Dict[str, Any]:
         self._init_legacy()
@@ -82,12 +86,11 @@ class UnifiedAutoApplier:
                 "notes": f"Daily limit ({self.max_daily}) reached for {plat}.",
             }
 
-        if plat == "workatastartup" and self._quota_mgr is not None:
-            if not self._quota_mgr.can_apply("workatastartup"):
-                return {
-                    "status": "QUOTA_EXHAUSTED",
-                    "notes": "WAAS 5-per-7-days rolling quota exhausted.",
-                }
+        if plat == "workatastartup" and self._waas_slots_available() <= 0:
+            return {
+                "status": "QUOTA_EXHAUSTED",
+                "notes": "WAAS 5-per-7-days rolling quota exhausted.",
+            }
 
         if self.driver is None:
             return {"status": "ACTION_REQUIRED", "notes": "Playwright driver not initialized."}
@@ -98,24 +101,27 @@ class UnifiedAutoApplier:
                 from src.platforms.base import RawJob  # type: ignore
 
                 raw_job = RawJob(
-                id=state["job_id"],
-                platform=plat,
-                title=state["title"],
-                company=state["company"],
-                url=state["url"],
-                location=state.get("location", ""),
-                salary_lpa=state.get("salary_lpa"),
-                jd_text=state.get("jd_text", ""),
-            )
+                    platform=plat,
+                    job_id=state["job_id"],
+                    title=state["title"],
+                    company=state["company"],
+                    location=state.get("location", ""),
+                    salary=str(state.get("salary_lpa") or "Competitive"),
+                    description=state.get("jd_text", ""),
+                    url=state["url"],
+                )
 
         pitch = state.get("pitch_note", "")
         try:
-            ok, msg = handler.apply_to_job(
+            res = handler.apply_to_job(
                 raw_job,
-                pitch=pitch,
-                driver=self.driver,
+                pitch_note=pitch,
                 resume_path=self.base_pdf_path,
             )
+            if isinstance(res, tuple):
+                ok, msg = bool(res[0]), str(res[1])
+            else:
+                ok, msg = bool(res), ""
         except Exception as exc:
             logger.exception("Auto-apply error on %s (%s): %s", plat, state.get("title"), exc)
             return {"status": "ACTION_REQUIRED", "notes": f"Apply exception: {exc}"}
@@ -129,8 +135,6 @@ class UnifiedAutoApplier:
         if "EXPIRED" in msg_u or "CLOSED" in msg_u:
             return {"status": "EXPIRED", "notes": msg}
         if ok:
-            if plat == "workatastartup" and self._quota_mgr is not None:
-                self._quota_mgr.record_application("workatastartup")
             return {"status": "APPLIED", "notes": msg or f"Auto-applied via {plat}."}
 
         return {"status": "ACTION_REQUIRED", "notes": msg or "Auto-apply did not complete."}
