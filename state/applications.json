@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:58:42.305449+00:00",
+  "updated_at": "2026-12-16T13:12:35.201714+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -13650,6 +13650,52 @@
       "notes": "",
       "discovered_at": "2026-12-16T12:58:42.274100+00:00",
       "updated_at": "2026-12-16T12:58:42.274100+00:00"
+    },
+    {
+      "id": "ce9c2dff0a00b5b0",
+      "platform": "linkedin",
+      "title": "Gen AI Engineer",
+      "company": "ThreatXIntel",
+      "url": "https://www.linkedin.com/jobs/view/4502132388/",
+      "location": "Chennai (On-site)",
+      "salary_lpa": null,
+      "jd_text": "Company Description\n\nThreatXIntel is a growing Cybersecurity, IT Staffing, and Consulting company delivering end-to-end technology and security solutions.\n\n\n\n\nWe are hiring for our corporate client. ThreatXIntel is the official hiring partner for this requirement.\n\n\n\n\nExperience: 4\u20138 Years\n\nLocation: Chennai, Tamil Nadu\n\nWork Model: Full-Time | Work From Office (5 Days a Week)\n\n\n\n\nRole Overview\n\nWe are looking for an experienced Generative AI Engineer with strong hands-on expertise in building, developing, and deploying Generative AI and Large Language Model (LLM) applications.\n\nThe ideal candidate should have practical experience in LLM integration, Retrieval-Augmented Generation (RAG), multimodal AI, prompt engineering, and production-grade GenAI pipelines.\n\nKey Responsibilities\n\nDesign, develop, and deploy end-to-end Generative AI applications and pipelines.\nWork with generative models such as GPT, LLaMA, Claude, Mistral, and Stable Diffusion.\nBuild and implement RAG-based solutions for enterprise applications.\nIntegrate LLMs and multimodal AI models using LangChain, LlamaIndex, Hugging Face, and OpenAI APIs.\nDevelop prompt engineering strategies, embeddings, and vector database integrations.\nOptimize model performance, inference, response latency, and deployment costs.\nDevelop and deploy AI solutions using Python, PyTorch, and TensorFlow.\nWork with multimodal AI applications involving text, image, audio, and video.\nLeverage Azure AI Foundry, Azure AI Search, and other cloud-based AI services.\nBuild scalable APIs and deploy applications using Docker, Kubernetes, and CI/CD pipelines.\nFollow MLOps best practices for model deployment, monitoring, and continuous improvement.\nCollaborate with data science, product, and engineering teams to deliver production-ready AI solutions.\n\nRequired Technical Skills\n\nStrong Python programming skills.\nHands-on experience with Generative AI and LLMs.\nExperience with GPT, LLaMA, Claude, Mistral, or similar models.\nStrong understanding of RAG architecture and implementation.\nExperience with LangChain, LlamaIndex, and Hugging Face Transformers.\nKnowledge of prompt engineering, embeddings, and vector databases (FAISS, Pinecone, Weaviate, Milvus).\nExperience with PyTorch or TensorFlow.\nExposure to Stable Diffusion, DALL\u00b7E, or other image generation models.\nUnderstanding of multimodal AI systems.\nExposure to Azure AI Foundry and Azure AI Search.\nFamiliarity with AWS, Azure, or GCP.\nExperience with REST APIs, Docker, Kubernetes, CI/CD, and MLOps.\n\nPreferred Qualifications\n\nExperience building and deploying enterprise-grade GenAI applications.\nExperience with Azure-based AI services and cloud deployments.\nKnowledge of model fine-tuning, inference optimization, and AI evaluation techniques.\n\nWork Requirements\n\nFull-time employment.\nWork From Office \u2013 5 days a week.\nWork Location: Chennai.\n\nInterested candidates can apply through LinkedIn.\n\n\u2026 more",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 4+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T13:12:35.139136+00:00",
+      "updated_at": "2026-12-16T13:12:35.139136+00:00"
+    },
+    {
+      "id": "46e597173d927d05",
+      "platform": "linkedin",
+      "title": "Machine Learning Engineer",
+      "company": "ThreatXIntel",
+      "url": "https://www.linkedin.com/jobs/view/4502126648/",
+      "location": "Chennai (On-site)",
+      "salary_lpa": null,
+      "jd_text": "We are looking for professionals with strong hands-on experience in Python, Machine Learning algorithms, statistical modelling, feature engineering, and model deployment. The ideal candidate should have experience developing, optimizing, and deploying scalable ML models for real-world business applications.\n\nJob Details\n\nPosition: Machine Learning Engineer\nExperience: 4\u201310 Years\nEmployment Type: Full-Time\nWork Mode: Onsite \u2013 Work From Office (5 Days a Week)\nLocation: Chennai, Tamil Nadu\nJoining Preference: Immediate Joiners / Short Notice\n\nKey Responsibilities\n\nDesign, develop, train, and deploy Machine Learning models.\nPerform data preprocessing, feature engineering, and hyperparameter tuning.\nBuild supervised and unsupervised learning models.\nDevelop classification, regression, clustering, forecasting, and recommendation solutions.\nImplement anomaly detection and predictive analytics models.\nEvaluate and optimize model performance, accuracy, and scalability.\nBuild reusable ML pipelines for training, testing, and evaluation.\nDeploy ML models using FastAPI, Flask, and REST APIs.\nWork on Deep Learning, NLP, and Computer Vision use cases.\nCollaborate with Data Scientists, Data Engineers, and AI teams.\n\nRequired Technical Skills\n\nPython, SQL, Pandas, NumPy, Scikit-learn\nMachine Learning Algorithms and Statistical Modelling\nFeature Engineering and Model Optimization\nSupervised & Unsupervised Learning\nXGBoost, LightGBM, Random Forest\nTensorFlow, PyTorch, Keras\nModel Evaluation and Hyperparameter Tuning\nFastAPI, Flask, REST APIs\nMLflow, Model Tracking and Versioning\n\nInterested candidates: Apply directly through LinkedIn.\n\nKnow someone who fits this opportunity? Feel free to share this opening with them.\n\n#Hiring #MachineLearningEngineer #MachineLearningJobs #PythonJobs #AIJobs #DataScience #DeepLearning #ChennaiJobs #TamilNaduJobs #THREATXINTEL\n\n\u2026 more",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 4+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T13:12:35.171293+00:00",
+      "updated_at": "2026-12-16T13:12:35.171293+00:00"
     }
   ]
 }
