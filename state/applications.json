@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T08:58:51.311242+00:00",
+  "updated_at": "2026-12-16T09:10:40.433429+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -11102,7 +11102,7 @@
       "location": "bengaluru, India, Hybrid",
       "salary_lpa": null,
       "jd_text": "",
-      "status": "MANUAL_QUEUE",
+      "status": "APPLIED",
       "route": "manual",
       "match_score": 90,
       "archetype": "AI & Backend Engineer",
@@ -11129,9 +11129,9 @@
       "outreach_message": "Hi [Name], I'm Kaushal, a Senior Associate building production RAG pipelines (40% accuracy gain), PgVector ingestion, and Python GenAI agents. Excited by Bosch's AI & Backend Engineer (IPR) role\u2014would love to connect and share how my document-AI experience fits.",
       "tailored_tex_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Bosch_AI_Backend_Software_Engi_b34927.tex",
       "tailored_pdf_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Bosch_AI_Backend_Software_Engi_b34927.pdf",
-      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "notes": "Marked applied via dashboard",
       "discovered_at": "2026-12-16T05:53:03.213878+00:00",
-      "updated_at": "2026-12-16T05:53:03.213878+00:00"
+      "updated_at": "2026-12-16T09:10:40.433276+00:00"
     },
     {
       "id": "1f9e71c7b17a5184",
