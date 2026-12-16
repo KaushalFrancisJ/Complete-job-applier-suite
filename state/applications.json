@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:45:44.017005+00:00",
+  "updated_at": "2026-12-16T10:17:59.990597+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -11352,7 +11352,7 @@
       "location": "bengaluru, India",
       "salary_lpa": null,
       "jd_text": "",
-      "status": "MANUAL_QUEUE",
+      "status": "APPLIED",
       "route": "manual",
       "match_score": 82,
       "archetype": "GenAI Engineer",
@@ -11378,9 +11378,9 @@
       "outreach_message": "Hi [Name], I'm Kaushal, a Senior Associate building production RAG (AWS Bedrock, PgVector, +40% accuracy) and LLM-as-a-judge eval systems. I'd love to connect and learn more about the Gen AI Specialist role at Bosch Bengaluru!",
       "tailored_tex_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Bosch_Gen_AI_Specialist_6148cc.tex",
       "tailored_pdf_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Bosch_Gen_AI_Specialist_6148cc.pdf",
-      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "notes": "Marked applied via dashboard",
       "discovered_at": "2026-12-16T05:57:48.305156+00:00",
-      "updated_at": "2026-12-16T05:57:48.305156+00:00"
+      "updated_at": "2026-12-16T10:17:59.990437+00:00"
     },
     {
       "id": "70f808cdde2ed6d6",
