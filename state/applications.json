@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:41:38.292042+00:00",
+  "updated_at": "2026-12-16T07:57:35.423633+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -12552,6 +12552,29 @@
       "notes": "",
       "discovered_at": "2026-12-16T07:41:38.261692+00:00",
       "updated_at": "2026-12-16T07:41:38.261692+00:00"
+    },
+    {
+      "id": "f60c2a03ac1609c4",
+      "platform": "wellfound",
+      "title": "Software Engineer, C++",
+      "company": "Early Stage Startup",
+      "url": "https://wellfound.com/jobs/4420339-software-engineer-c",
+      "location": "Remote (India)",
+      "salary_lpa": null,
+      "jd_text": "Software Engineer, C++ at Early Stage Startup on Wellfound. Compensation: Competitive. Location: Remote (India).",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 25,
+      "archetype": "C++ Software Engineer",
+      "reasoning": "The role specifically requires C++ expertise, whereas the candidate's experience and projects are centered on Python, TypeScript, Next.js, Node.js, and GenAI/RAG systems with no C++ listed.",
+      "pitch_note": "I am a Senior Associate Software Engineer with 1.5 years of experience architecting production backend services, event-driven cloud pipelines on AWS, and fullstack applications. While my recent work focuses on Python, TypeScript, and GenAI systems, I have a strong foundation in software engineering and a track record of rapidly mastering new stacks to deliver production features. I would welcome the opportunity to bring my ownership mindset and systems-thinking approach to your early-stage engineering team.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T07:57:35.395096+00:00",
+      "updated_at": "2026-12-16T07:57:35.395096+00:00"
     }
   ]
 }
