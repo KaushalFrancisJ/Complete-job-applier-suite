@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-16T07:29:25.823061+00:00",
+  "updated_at": "2026-12-16T07:41:38.292042+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -12506,6 +12506,52 @@ window.JOB_SUITE_DATA = {
       "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
       "discovered_at": "2026-12-16T07:29:25.791430+00:00",
       "updated_at": "2026-12-16T07:29:25.791430+00:00"
+    },
+    {
+      "id": "066b160133fae3c2",
+      "platform": "hirist",
+      "title": "ML Platform/MLOps Engineer - Vertex AI",
+      "company": "Netlink",
+      "url": "https://www.hirist.tech/j/netlink-ml-platform-mlops-engineer-vertex-ai-1690035",
+      "location": "Hyderabad/Bangalore/Pune",
+      "salary_lpa": null,
+      "jd_text": "ML Platform/MLOps Engineer - Vertex AI at Netlink. Skills: 3 - 8 yrs, Hyderabad/Bangalore/Pune, MLOps, Machine Learning, Vertex AI, Python, Kubeflow, Posted today",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 35,
+      "archetype": "MLOps / ML Platform Engineer",
+      "reasoning": "The role requires 3-8 years of MLOps experience with GCP Vertex AI and Kubeflow, whereas the candidate has 1.5 YOE focused on Fullstack and GenAI/RAG applications on AWS.",
+      "pitch_note": "I am a Senior Associate Software Engineer with production experience building Python-based AI pipelines, event-driven cloud services on AWS, and automated LLM evaluation systems. While my background centers on GenAI orchestration and fullstack engineering rather than Vertex AI and Kubeflow, I have a strong track record of rapidly mastering new cloud infrastructure and delivering reliable production AI systems. I would welcome the opportunity to bring my Python, cloud architecture, and AI engineering skills to Netlink's ML platform team.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T07:41:38.230124+00:00",
+      "updated_at": "2026-12-16T07:41:38.230124+00:00"
+    },
+    {
+      "id": "68db97c8c50116e9",
+      "platform": "linkedin",
+      "title": "Senior Backend-Heavy Full Stack Engineer (AI Agent Integration) - Chennai / Bangalore (Onsite)",
+      "company": "Amrapali Services",
+      "url": "https://www.linkedin.com/jobs/view/4501124796/",
+      "location": "Chennai (On-site)",
+      "salary_lpa": null,
+      "jd_text": "Career Area\n\nTechnology, Digital and Data\n\nJob Description\n\nYour Work Shapes the World at Caterpillar Inc. \n\nWhen you join Caterpillar, you're joining a global team who cares not just about the work we do \u2013 but also about each other. We are the makers, problem solvers, and future world builders who are creating stronger, more sustainable communities. We don't just talk about progress and innovation here \u2013 we make it happen, with our customers, where we work and live. Together, we are building a better world, so we can all enjoy living in it.\n\nKey Responsibilities\n\n\nDesign, develop, test, and maintain enterprise applications using C#, .NET, and ASP.NET Core.\nDesign and build secure, scalable REST APIs and microservices.\nDevelop modern front-end applications using React or Angular, TypeScript, JavaScript, HTML, and CSS.\nBuild cloud-native solutions using Microsoft Azure, including services such as: Azure Functions Azure App Service Azure Service Bus Event Grid Azure SQL Key Vault Application Insights Microsoft Entra ID\nDevelop and optimize solutions using SQL Server/Azure SQL, including queries, indexing, data modeling, and performance tuning.\nDevelop data-processing and transformation solutions using Python and PySpark.\nBuild and maintain data solutions on Microsoft Fabric, including: Fabric Lakehouse Fabric Notebooks Data Engineering workloads Data pipelines Delta/Parquet data processing OneLake\nWork with large datasets and implement scalable ETL/ELT and data-transformation pipelines using PySpark.\nDevelop event-driven and asynchronous integrations using Azure messaging technologies.\nImplement unit, integration, and automated testing.\nBuild and maintain CI/CD pipelines using Azure DevOps or GitHub Actions.\nParticipate in technical design, architecture discussions, code reviews, and production troubleshooting.\nMentor junior engineers and contribute to improving engineering standards.\n\n\nAI / Modern Engineering Expectations\n\nCandidates should have practical exposure to AI-assisted software engineering and preferably experience in areas such as:\n\n\nGitHub Copilot or similar AI-assisted development tools.\nAzure OpenAI Service / Azure AI Foundry.\nPrompt engineering and LLM integration.\nRAG, embeddings, vector search, tool/function calling, and AI agents.\nBuilding AI-powered features, automation, troubleshooting, or engineering productivity solutions.\nReviewing and taking ownership of AI-generated code, including its security, performance, maintainability, and test coverage.\n\n\nRequired Skills\n\n\n6\u20138 years of software engineering experience.\nStrong hands-on experience with Python and PySpark for data processing and transformation.\nStrong experience designing and developing REST APIs.\nHands-on experience with Microsoft Azure.\nStrong knowledge of SQL Server/Azure SQL.\nHands-on experience with C#, .NET / ASP.NET Core \nExperience or strong working knowledge of Microsoft Fabric, particularly Fabric Lakehouse, Notebooks, Pipelines, and OneLake.\nExperience with React or Angular and modern TypeScript/JavaScript development.\nUnderstanding of microservices and event-driven/distributed architectures.\nExperience with Git, CI/CD, Azure DevOps and/or GitHub Actions.\nStrong knowledge of software engineering principles including SOLID, design patterns, dependency injection, automated testing, security, resiliency, and observability.\nStrong debugging, troubleshooting, and problem-solving capabilities.\nAbility to independently own features from technical design through production deployment and support.\n\n\nPreferred / Added Advantage\n\n\nMicrosoft Azure certification.\nRelevant certification or credential.\nMicrosoft Fabric certification or demonstrated hands-on Fabric experience.\nExperience with Azure OpenAI, Azure AI Foundry, GitHub Copilot, RAG, or agentic AI solutions.\nExperience with Docker, Kubernetes, or AKS.\nExperience with Infrastructure as Code using Terraform or Bicep.\nExperience with Azure API Management or other enterprise API management platform",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 6+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T07:41:38.261692+00:00",
+      "updated_at": "2026-12-16T07:41:38.261692+00:00"
     }
   ]
 };
