@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:33:23.007720+00:00",
+  "updated_at": "2026-12-16T12:45:56.572731+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -13581,6 +13581,52 @@
       "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
       "discovered_at": "2026-12-16T12:33:22.975306+00:00",
       "updated_at": "2026-12-16T12:33:22.975306+00:00"
+    },
+    {
+      "id": "c79f62808cb5bf42",
+      "platform": "linkedin",
+      "title": "Senior Associate Engineer - AI Services",
+      "company": "NTT DATA, Inc.",
+      "url": "https://www.linkedin.com/jobs/view/4501166563/",
+      "location": "Chennai",
+      "salary_lpa": null,
+      "jd_text": "We are seeking a software engineer to build applications for enterprise engineering platforms. The ideal candidate understands object-oriented programming (OOP) concepts and has experience with Java, Angular, REST APIs and Python. Responsibilities span the full development cycle in enterprise engineering platform development and data management domains: analyzing requirements, designing and developing solutions, debugging and analyzing problems, testing components and models, and committing tested modules to a version-controlled repository (GitHub). Experience with AI system integration, GCP, Rest APIs, and enterprise applications, and with prompt engineering is preferred.\n\nNote: Ford GSR 7 position on-site Ford Chennai office, India\n\n\nDevelop software to deliver user stories that contribute to a valuable working software product. \nDevelops automated unit tests with working software, to confirm software functionality conformance to functional and non-functional requirements. \nDevelops automated functional tests to confirm user story acceptance and to detect regression defects. \nHave good understanding of the product\u2019s value/use. \nHas a thorough knowledge of the services handled by the Product Team\nEnsures that quality is built into their software throughout the development lifecycle. \nPerforms exploratory testing to confirm application execution and to identify software deficiencies not covered by automated testing. \nReviews continuous integration build status and fixes build failures. \nImproves continuous integration tooling by automating manual processes within the delivery pipeline and improving quality gates based on past learnings. \nReviews ongoing production software operations and troubleshoots production issues. \nImplements tooling that monitors application performance metrics and automatically notifies team when a failure occurs in production.\nUses agile techniques to deliver small, incremental changes continuously while working with the Product Manager and Product Designer to ensure customer needs are met.\nApplies software craftsman principles like clean code and test-driven development\nActive participant in all team agile ceremonies:\nBacklog Refinement/Iteration Planning \nStand-up\nProvides input to product governance communications\nTriages incidents and provides production support \nEmbedding AI models into existing software architectures, APIs, and enterprise applications.\n5+ years of experience of utilizing Java full stack to design scalable web applications by leveraging microservices architecture and APIGEE / RESTful APIs.\n3+ years of experience of utilizing Angular to create user friendly front-end and enable real-time data updates in the web application user interface.\u2019\n2+ years Google Cloud Platform (GCP) development (Cloud Run, Pub Sub, GCS Bucket) and deployment experience\nStrong analytical and problem-solving skills\nStrong in functional, integration and regression testing manually and automatically \nExperience working complex SQL queries to retrieve and analyze data in relational database\nFamiliarity with GitHub or equivalent source control repositories\nExperience with test-driven development practices\nExperience troubleshooting application and performance issues. \nGood communication and interpersonal skills\nAbility to multi-task and manage changing priorities\nAbility to work independently and take initiative when facing unexpected problems\nBachelor\u2019s Degree is required;\n\u2026 more",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 5+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T12:45:56.513293+00:00",
+      "updated_at": "2026-12-16T12:45:56.513293+00:00"
+    },
+    {
+      "id": "03f8c19bd53fb6c9",
+      "platform": "linkedin",
+      "title": "Data Scientist",
+      "company": "Saaki Argus and Averil Consulting",
+      "url": "https://www.linkedin.com/jobs/view/4503079824/",
+      "location": "Chennai (On-site)",
+      "salary_lpa": null,
+      "jd_text": "Job Title:Data scientist\n\nExperience:5-9years\n\nLocation:Chennai\n\nRole and Responsibilities:\n\n1. We are looking for an experienced Data Scientist with strong expertise in Python and SaaS-based applications.\n\n2. Develop and implement machine learning and data science models.\n\n3. Strong programming experience in Python, including Pandas, NumPy and Scikit-learn.\n\n4. Experience in data analysis, data processing and statistical modelling.\n\n5. Knowledge of SaaS platforms, cloud-based applications and architecture.\n\n6. Experience working with SQL, databases and large datasets.\n\n7. Hands-on experience in building and deploying ML models.\n\n8. Knowledge of AWS, Azure or GCP is an added advantage.\n\n9. Collaborate with cross-functional teams to deliver data-driven solutions.\n\n\n\n\n\u2026 more",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 5+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T12:45:56.543826+00:00",
+      "updated_at": "2026-12-16T12:45:56.543826+00:00"
     }
   ]
 }
