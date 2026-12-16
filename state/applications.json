@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T12:20:56.234013+00:00",
+  "updated_at": "2026-12-16T12:33:23.007720+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -13541,6 +13541,46 @@
       "notes": "",
       "discovered_at": "2026-12-16T12:20:56.202559+00:00",
       "updated_at": "2026-12-16T12:20:56.202559+00:00"
+    },
+    {
+      "id": "8ecb9b65296ab9b4",
+      "platform": "linkedin",
+      "title": "Artificial Intelligence Engineer",
+      "company": "Happzo Technologies",
+      "url": "https://www.linkedin.com/jobs/view/4502110262/",
+      "location": "Chennai (On-site)",
+      "salary_lpa": null,
+      "jd_text": "When you join Verizon\n\nYou want more out of a career. A place to share your ideas freely \u2014 even if they\u2019re daring or different. Where the true you can learn, grow, and thrive. At Verizon, we power and empower how people live, work and play by connecting them to what brings them joy. We do what we love \u2014 driving innovation, creativity, and impact in the world. Our V Team is a community of people who anticipate, lead, and believe that listening is where learning begins. In crisis and in celebration, we come together \u2014 lifting our communities and building trust in how we show up, everywhere & always. Want in? Join the #VTeamLife.\n\nEngr_Cslt- III_AI_Science\n\nThe Data, AI and Analytics Organization is an exciting center of excellence supporting all of Verizon as a part of the Transformation Office.\n\nYou\u2019ll work closely with a team of Business Stakeholders, Data scientists, data engineers, and Software developers to play a key role in developing and delivering the solutions that generate substantial value for the business.\n\n\nWhat you\u2019ll be doing...\nWe use digital data as the fuel to propel us beyond our competition. As a Engr Cslt III - AI Scientist, you\u2019ll contribute to projects that develop and perform complex analyses using Agentic AI solutions and Big Data technologies to solve critical business problems. You\u2019ll be constantly on the lookout for new modeling techniques through agents, evolving technologies, and emerging industry trends so that we can stay ahead of the game. Your work will help us meet our customers\u2019 needs and make it even easier for them to do business with us.\nYou'll be part of a leading-edge advanced analytics team required to build optimized agents to improve supply chain management and drive optimal decisions in some of the world\u2019s most unique supply chain and business operations problems. The advanced analytics team develops Agentic solutions for stock out management, geospatial routings and mathematical models to support Verizon\u2019s supply chain and operations business objectives. Our team leverages tools like agentic solutions, big data, statistical analysis, machine learning, optimization methods, and related analytical techniques. \nAs a team member you will:\nDevelop agentic solutions for better optimized performance of the models after a deep understanding of the business context and objectives of the projects you support.\nDevelop models for agentic framework, optimized solutions and model building\n Actionable insights, optimized data handling solutions and visual dashboards.\nConduct through the development and implementation of actionable analytics products through agentic framework\nEnsure data quality and promote process improvement.\nLearn and understand the business processes of supply chain and operations. Learn the tradeoffs and priorities of the business.\nTranslate supply chain and operations into analytical problems and effectively communicate results and business implications to key stakeholders.\nPartner with team and non-team data scientists to assess project feasibility, select input features, validate project output, and communicate the key results.\nWhat we\u2019re looking for...\nWith an eye towards improving performance and predictability, you like the science of analytics. Developing resolutions to complex problems, using your sharp judgment to develop methods, techniques, and evaluation criteria allows you to deliver solutions that make a huge impact. \nProvides support for model build and layouts for complex, large-scale data sets used for modeling, data mining, and research purposes. Supports the building of large and complex data sets from spurious sources while thinking strategically about uses of data and how data use interacts with data design. \n\n\nYou\u2019ll need to have:\nBachelor\u2019s degree or four or more years of work experience.\n3 to 5 or more years of relevant experience required, demonstrated through one or a combination of work and/or military experience, or specialized training.\nExperience ",
+      "status": "MANUAL_QUEUE",
+      "route": "manual",
+      "match_score": 70,
+      "archetype": "AI / Agentic Engineer",
+      "reasoning": "Strong alignment with the role's core focus on developing Agentic AI solutions and evaluation frameworks, backed by production GenAI/RAG and LangGraph multi-agent experience. However, the candidate's 1.5 YOE and lack of explicit supply chain optimization or classical ML/big data background may be a stretch for a Consultant III AI Scientist title.",
+      "pitch_note": "With hands-on experience architecting production RAG pipelines and a LangGraph-based multi-agent orchestrator, I bring practical expertise in building and evaluating reliable agentic AI systems. At Payday Suite, I improved RAG response accuracy by 40% and built an automated LLM-as-a-judge evaluation harness to validate AI outputs at scale. I am eager to apply my Python, cloud, and agentic orchestration skills to drive impactful supply chain and analytics solutions for your team.",
+      "hiring_manager_audit": {
+        "verdict": "MODERATE_FIT",
+        "audit_score": 3,
+        "key_selling_points": [
+          "Hands-on Agentic AI & multi-agent orchestration experience (LangGraph orchestrator, MCP tool integration, structured Pydantic outputs) directly aligns with building agentic solutions.",
+          "Production AI evaluation & validation rigor: built a custom LLM-as-a-judge harness scoring Faithfulness and Answer Relevancy (1-5 JSON), matching the JD's focus on evaluation criteria and validating project output.",
+          "Scalable data & cloud pipeline engineering: architected event-driven AWS SQS/Lambda pipelines and metadata-aware PgVector ingestion, demonstrating production readiness.",
+          "Rapid career progression (promoted to Senior Associate within 1 year) with end-to-end ownership of full-cycle delivery."
+        ],
+        "gaps_to_address": [
+          "Supply chain, geospatial routing, and operations research/mathematical optimization domain experience is absent; frame data pipelines and agentic routing/decision-making as transferable.",
+          "Big Data technologies, statistical analysis, and classical ML optimization methods are not explicitly highlighted; emphasize quantitative evaluation, similarity scoring refinement, and data quality ownership.",
+          "Stakeholder communication and business tradeoff translation: highlight cross-functional collaboration and translating business requirements into technical/analytical solutions."
+        ],
+        "tailoring_instructions": "1. Professional Summary: Lead with Agentic AI orchestration, production LLM evaluation, and scalable data pipelines, explicitly mentioning translating complex business problems into reliable AI solutions. 2. Experience (Payday Suite): Emphasize 'Automated AI Evaluation' and 'Cloud Architecture & Reliability' to mirror the JD's focus on validation, data quality, and optimization; quantify impact and mention cross-functional stakeholder alignment. 3. Projects: Move 'Multi-Agent Job Search & Application Suite' to the top, highlighting conditional routing, deterministic pre-filtering, and structured decision-making as an agentic framework. 4. Skills/Keywords: Ensure Agentic AI, LangGraph, Evaluation Criteria, Data Pipelines, and Optimization/Scoring are prominent while keeping the LaTeX layout strictly to 1 page.",
+        "outreach_target": "Hiring Manager / AI Engineering Lead at Happzo Technologies",
+        "outreach_message": "Hi [Name], I'm Kaushal, a Senior Associate building production Agentic AI (LangGraph, MCP), RAG pipelines, and LLM-as-a-judge evaluation systems in Chennai. I'd love to connect and learn more about the AI Engineer role at Happzo Technologies!"
+      },
+      "outreach_message": "Hi [Name], I'm Kaushal, a Senior Associate building production Agentic AI (LangGraph, MCP), RAG pipelines, and LLM-as-a-judge evaluation systems in Chennai. I'd love to connect and learn more about the AI Engineer role at Happzo Technologies!",
+      "tailored_tex_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Happzo_Technologies_Artificial_Intelligence__8ecb9b.tex",
+      "tailored_pdf_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Happzo_Technologies_Artificial_Intelligence__8ecb9b.pdf",
+      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "discovered_at": "2026-12-16T12:33:22.975306+00:00",
+      "updated_at": "2026-12-16T12:33:22.975306+00:00"
     }
   ]
 }
