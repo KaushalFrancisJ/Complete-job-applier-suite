@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:45:44.017005+00:00",
+  "updated_at": "2026-12-16T10:01:10.023369+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -12886,6 +12886,52 @@
       "notes": "",
       "discovered_at": "2026-12-16T09:45:43.990414+00:00",
       "updated_at": "2026-12-16T09:45:43.990414+00:00"
+    },
+    {
+      "id": "dcf81f6a4fa6322b",
+      "platform": "linkedin",
+      "title": "Full Stack Developer",
+      "company": "Jacobs",
+      "url": "https://www.linkedin.com/jobs/view/4502648308/",
+      "location": "Greater Chennai Area (Hybrid)",
+      "salary_lpa": null,
+      "jd_text": "At Jacobs, we're challenging today to reinvent tomorrow by solving the world's most critical problems for thriving cities, resilient environments, mission-critical outcomes, operational advancement, scientific discovery and cutting-edge manufacturing, turning abstract ideas into realities that transform the world for good.\n\nYour impact\n\nAs a Full Stack Developer , you will build cloud\u2011based applications used daily by global delivery teams across infrastructure, transport, water, utilities, and more. You will play a key role in shaping reusable digital platforms, modern cloud services, and intuitive user experiences.\n\n\n Build and maintain full\u2011stack web applications in a .NET\u2011centered environment.\n Develop REST services integrating data systems and engineering platforms.\n Build responsive frontends using Blazor, JavaScript, and TypeScript.\n Deploy and operate applications on Azure using GitHub Actions or Azure DevOps.\n Work with Product Owners to translate user needs into technical solutions.\n Write clean, maintainable code with strong documentation.\n Contribute to shared libraries and reusable components across teams.\n\n\n\nHere's what you'll need\n\n\n Strong experience with C#/.NET\n Experience building full\u2011stack web applications\n Experience with Blazor or modern JS frameworks\n Hands\u2011on Azure deployment experience\n CI/CD experience\n Strong REST API design knowledge\n Experience working in Agile product teams\n Hands\u2011on Azure experience (App Services, Storage, Key Vault, Functions)\n Experience with relational databases (SQL Server/PostgreSQL)\n Knowledge of CI/CD (GitHub Actions / Azure DevOps)\n Understanding of API security and secure coding practices\n Ability to debug integrations and work with monitoring/logging tools\n\n\n\nNice to Have\n\n\n Experience with React or Vue\n Comfort collaborating with UX designers\n Familiarity with telemetry/usage analytics\n Contribution to reusable component libraries\n Experience with NoSQL data stores (MongoDB/Redis)\n Exposure to engineering tool integrations\n\n\n\nPlease note that we are open to hiring candidates who are looking for remote job opportunities.\n\nAt\u202fJacobs we value people. Having the right balance of belonging, career and lifestyle enables us to consistently deliver and exceed clients\u2019 expectations.\n\nWorking alongside industry leaders, you will have the opportunity to develop your career working on key projects in an environment which encourages collaboration, knowledge sharing and innovation. To support your professional growth, Jacobs flexible working arrangements, extended leave options and a host of social, health and wellbeing events and initiatives will underpin our commitment to you.\n\nAt Jacobs it\u2019s all about what you do, not where you are, which counts!\n\nWe value collaboration and believe that in-person interactions are crucial for both our culture and client delivery. We empower employees with our hybrid working policy, allowing them to split their work week between Jacobs offices/projects and remote locations enabling them to deliver their best work.\n\nYour application experience is important to us, and we\u2019re keen to adapt to make every interaction even better. If you require further support or reasonable adjustments with regards to the recruitment process (for example, you require the application form in a different format), please contact the team via Careers Support.\n\nAll qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, or disability.\n\u2026 more",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 45,
+      "archetype": "Fullstack .NET/Azure Engineer",
+      "reasoning": "While the Full Stack Developer role aligns with the candidate's general fullstack background, it is centered around C#/.NET, Blazor, and Azure\u2014none of which appear in the candidate's Python/Node.js, Next.js, and AWS-focused experience.",
+      "pitch_note": "I am a Senior Associate Fullstack Engineer with 1.5 years of experience owning end-to-end web applications using TypeScript, Next.js, Node.js, and relational databases. Although my primary cloud and backend background is in AWS and Python/Node.js rather than .NET and Azure, I have a proven track record of rapidly picking up new architectures and delivering production-grade REST services and event-driven systems. I would welcome the opportunity to bring my full-cycle delivery and frontend engineering skills to Jacobs' global digital platforms.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T10:01:09.966116+00:00",
+      "updated_at": "2026-12-16T10:01:09.966116+00:00"
+    },
+    {
+      "id": "4fc5d74326ae07f4",
+      "platform": "linkedin",
+      "title": "10 company alumni work here",
+      "company": "Posted 4 minutes ago\n4 minutes ago",
+      "url": "https://www.linkedin.com/jobs/view/4501154306/",
+      "location": "\u00b7",
+      "salary_lpa": null,
+      "jd_text": "We are seeking a highly skilled Full-stack Developer with a strong emphasis on Microservices architecture using SpringBoot. The ideal candidate will have a proven track record of developing scalable web applications and services, demonstrating expertise in both front-end and back-end technologies. You will be responsible for designing, implementing, and maintaining complex applications while ensuring high performance and responsiveness to requests from the front-end.\n\nResponsibilities:\n\nDesign and develop robust microservices using SpringBoot.\nCollaborate with cross-functional teams to define, design, and ship new features.\nMaintain and improve existing applications, ensuring high availability and performance.\nWrite clean, maintainable, and efficient code following best practices.\nParticipate in code reviews and provide constructive feedback to peers.\nImplement and manage CI/CD pipelines for seamless deployment.\nStay updated with emerging technologies and industry trends to enhance development processes.\nDebug and troubleshoot issues across the stack.\n\nMandatory Skills:\n\nStrong expertise in Microservices architecture and SpringBoot framework.\nProficient in front-end technologies such as HTML, CSS, JavaScript, and frameworks like Angular or React.\nExperience with RESTful APIs and web services.\nSolid understanding of database technologies, both SQL and NoSQL.\nFamiliarity with containerization technologies such as Docker and orchestration tools like Kubernetes.\nExperience with version control systems, preferably Git.\nStrong problem-solving skills and ability to work independently as well as in a team.\n\nPreferred Skills:\n\nExperience with cloud platforms such as AWS, Azure, or Google Cloud.\nKnowledge of Agile methodologies and DevOps practices.\nFamiliarity with monitoring and logging tools.\nExperience in developing microservices with Spring Cloud.\n\nQualifications:\n\nBachelor's degree in Computer Science, Information Technology, or a related field.\n5-10 years of relevant work experience in full-stack development.\nProven experience in developing and deploying microservices-based applications.\nStrong communication skills and ability to work collaboratively in a team environment.\n\nIf you are a passionate Full-stack Developer with a strong background in Microservices and SpringBoot, we encourage you to apply and join our dynamic team at TechM-Chennai-ELCOT.\n\n\u2026 more",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 5+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T10:01:09.995999+00:00",
+      "updated_at": "2026-12-16T10:01:09.995999+00:00"
     }
   ]
 }
