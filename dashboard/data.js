@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-16T10:01:10.023369+00:00",
+  "updated_at": "2026-12-16T10:14:50.158175+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -12932,6 +12932,52 @@ window.JOB_SUITE_DATA = {
       "notes": "",
       "discovered_at": "2026-12-16T10:01:09.995999+00:00",
       "updated_at": "2026-12-16T10:01:09.995999+00:00"
+    },
+    {
+      "id": "842804763139458d",
+      "platform": "linkedin",
+      "title": "Senior AI Engineer \u2013 Multi-Agent Systems & Backend Engineering",
+      "company": "Celebal Technologies",
+      "url": "https://www.linkedin.com/jobs/view/4499952778/",
+      "location": "Chennai (Hybrid)",
+      "salary_lpa": null,
+      "jd_text": "About Sutherland\n\nArtificial Intelligence. Automation. Cloud engineering. Advanced analytics. For business leaders, these are key factors of success. For us, they\u2019re our core expertise.\n\nWe work with iconic brands worldwide. We bring them a unique value proposition through market-leading technology and business process excellence.\n\nWe\u2019ve created over 200 unique inventions under several patents across AI and other critical technologies. Leveraging our advanced products and platforms, we drive digital transformation, optimize critical business operations, reinvent experiences, and pioneer new solutions, all provided through a seamless \u201cas a service\u201d model.\n\nFor each company, we provide new keys for their businesses, the people they work with, and the customers they serve. We tailor proven and rapid formulas, to fit their unique DNA. We bring together human expertise and artificial intelligence to develop digital chemistry. This unlocks new possibilities, transformative outcomes and enduring relationships.\n\nSutherland\n\nUnlocking digital performance. Delivering measurable results.\n\nJob Description\n\nSutherland Global Services is seeking a Machine Learning Developer with 4+ years of experience in building high-performing, scalable, enterprise-grade ML systems. As an ML Developer, you'll work across the full machine learning lifecycle for the AI components of an existing platform: data collection and preparation, model selection and training, deployment, monitoring, and retraining as data drifts. You'll design and integrate NLP and machine translation components, build the data pipelines that feed them, and collaborate across developers, testers, and subject matter experts to translate business needs into production ML solutions. You'll work across both the setup phase and ongoing support, serving as the focal point for any NLP-driven and GenAI-driven features in the platform.\n\nResponsibilities:\n\n\nContribute across the full ML lifecycle including data collection, cleaning, preprocessing, model training, deployment, and post-release monitoring. \nDesign and implement machine learning models using appropriate algorithms for natural language processing, machine translation, and document understanding tasks. \nBuild and maintain the data pipelines that feed the models, including ingestion, transformation, and feature preparation. \nEvaluate model performance using established metrics, monitor for data drift, and retrain or adjust models as production data evolves. \nIntegrate and tune machine translation quality estimation models such as COMET, COMETKiwi, OpenKiwi, or TransQuest to provide segment-level confidence without human reference translations. \nIntegrate adaptive machine translation systems such as ModernMT or equivalent that learn from human post-editor corrections in real time, alongside general neural machine translation providers such as Azure OpenAI, Azure Translator, Google Translate, and DeepL. \nApply automatic post-editing techniques and large language model prompting to correct or improve machine translation output where appropriate. \nDeploy ML models and services into production on Azure and monitor them post-release. \nApply sound software engineering practices including object-oriented design, unit-test-driven development, and clear architecture to ML code. \nStay updated with the latest advancements in machine learning, NLP, machine translation, and GenAI, and contribute to the team's continuous improvement. \nCollaborate with cross-functional teams including developers, testers, and subject matter experts to translate business requirements into scalable and efficient ML solutions. \n\n\nQualifications\n\nQualifications:\n\n\nBachelor's or Master's degree in Computer Science, Artificial Intelligence, Data Science, Computational Linguistics, or a related field. \n4+ years of experience building production machine learning systems end-to-end, from data preparation through deployment and monitoring. \nStrong proficiency in Python and fa",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 4+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T10:14:50.101130+00:00",
+      "updated_at": "2026-12-16T10:14:50.101130+00:00"
+    },
+    {
+      "id": "c259e842a1b3151a",
+      "platform": "linkedin",
+      "title": "MLOps Engineer",
+      "company": "Aptiv",
+      "url": "https://www.linkedin.com/jobs/view/4439075921/",
+      "location": "Chennai",
+      "salary_lpa": null,
+      "jd_text": "Help shape the future of mobility.\n\nImagine a world with zero vehicle accidents, zero vehicle emissions, and wireless vehicle connectivity all around us. Every day, we move closer to making that world a reality. Aptiv\u2019s passionate team of engineers and developers creates advanced safety systems, high-performance electrification solutions and data connectivity solutions so that automakers can bring advanced capabilities to more people around the globe. This is how we enable sustainable mobility and help to prevent accidents caused by human error.\n\nYour Role\n\n\nBuild and operate MLOps platforms on AWS supporting autonomous driving ML workloads\nImplement and maintain highly available, multi\u2011zone training and deployment environments\nOperate distributed, multi\u2011GPU training setups (e.g., Ray clusters)\nAssist in maintaining infrastructure standards for compute, storage, networking, and security\nTroubleshoot and resolve platform\u2011level issues impacting ML productivity\nImplement and maintain ML pipelines using:\nApache Airflow for orchestration\nMLflow for experiment tracking, model versioning, and lifecycle management\nSupport CI/CD pipelines for ML code, models, and infrastructure (GitHub\u2011based)\nEnsure ML workflows are:\nReproducible\nTraceable\nAuditable (aligned with automotive engineering expectations)\n\nYour Background\n\nKey ingredients for succeeding in this role are your:\n\n\n5+ years experience, Strong hands\u2011on experience with AWS for ML workloads\nPractical experience with:\nMulti\u2011GPU / distributed training (Ray or equivalent)\nKubernetes / EKS\nInfrastructure as Code (Terraform)\nAirflow and MLflow\nProficient Python for automation, pipelines, and tooling\nExperience building and operating CI/CD pipelines (GitHub)\n\n\nWhy join us?\n\n\nYou can grow at Aptiv.Aptiv provides an inclusive work environment where all individuals can grow and develop, regardless of gender, ethnicity or beliefs.\nYou can have an impact. Safety is a core Aptiv value; we want a safer world for us and our children, one with: Zero fatalities, Zero injuries, Zero accidents.\nYou have support. We ensure you have the resources and support you need to take care of your family and your physical and mental health with a competitive health insurance package.\n\n\nYour Benefits at Aptiv:\n\n\nHybrid and flexible working hours;\nHigher Education Opportunities (UDACITY, UDEMY, COURSERA are available for your continuous growth and development);\nLife and accident insurance;\nSodexo cards for food and beverages\nWell Being Program that includes regular workshops and networking events;\nEAP Employee Assistance;\nAccess to fitness clubs (T&C apply);\nCreche facility for working parents;\n\n\nApply today, and together let\u2019s change tomorrow!\n\nPrivacy Notice - Active Candidates: https://www.aptiv.com/privacy-notice-active-candidates\n\nAptiv is an equal employment opportunity employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, national origin, sex, gender identity, sexual orientation, disability status, protected veteran status or any other characteristic protected by law.\n\n\n\u2026 more",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 5+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T10:14:50.131217+00:00",
+      "updated_at": "2026-12-16T10:14:50.131217+00:00"
     }
   ]
 };
