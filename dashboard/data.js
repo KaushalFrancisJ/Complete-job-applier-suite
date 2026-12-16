@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-16T08:27:04.981933+00:00",
+  "updated_at": "2026-12-16T08:43:41.787928+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -12708,6 +12708,52 @@ window.JOB_SUITE_DATA = {
       "notes": "WAAS 5-per-7-days rolling quota exhausted.",
       "discovered_at": "2026-12-16T08:27:04.954866+00:00",
       "updated_at": "2026-12-16T08:27:04.954866+00:00"
+    },
+    {
+      "id": "36b6045a9369a8e5",
+      "platform": "hirist",
+      "title": "TypeScript/Node.js",
+      "company": "AI Software Engineer",
+      "url": "https://www.hirist.tech/j/ai-software-engineer-typescript-nodejs-1690069",
+      "location": "Mumbai",
+      "salary_lpa": null,
+      "jd_text": "TypeScript/Node.js at AI Software Engineer. Skills: 2 - 4 yrs, 23-29 LPA, Mumbai, Generative AI, Artificial Intelligence, TypeScript, Node.js, LLM, +1, Posted today",
+      "status": "APPLIED",
+      "route": "auto",
+      "match_score": 78,
+      "archetype": "Fullstack AI Engineer",
+      "reasoning": "Strong technical alignment with the candidate's production experience in TypeScript, Node.js, Generative AI, and LLM systems. The 2-4 years experience requirement is slightly above the candidate's 1.5 YOE, but his rapid promotion to Senior Associate and end-to-end AI/fullstack ownership make him a competitive fit.",
+      "pitch_note": "I am a Senior Associate Software Engineer with 1.5 years of experience building production Generative AI systems and fullstack applications using TypeScript, Node.js, and Next.js. At Payday Suite, I improved RAG chatbot accuracy by 40%, engineered metadata-aware PgVector ingestion pipelines on AWS, and built automated LLM-as-a-judge evaluation harnesses. I would love to bring this blend of TypeScript/Node.js backend ownership and production LLM engineering to your AI Software Engineer role in Mumbai.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "APPLIED",
+      "discovered_at": "2026-12-16T08:43:22.273251+00:00",
+      "updated_at": "2026-12-16T08:43:22.273251+00:00"
+    },
+    {
+      "id": "943d8e275b23724b",
+      "platform": "workatastartup",
+      "title": "Founding engineer",
+      "company": "YC Startup",
+      "url": "https://www.workatastartup.com/jobs/131060",
+      "location": "Remote (India)",
+      "salary_lpa": null,
+      "jd_text": "Founding engineer at Y Combinator Work at a Startup.",
+      "status": "QUOTA_EXHAUSTED",
+      "route": "auto",
+      "match_score": 78,
+      "archetype": "Founding Fullstack & AI Engineer",
+      "reasoning": "Kaushal's end-to-end fullstack ownership (Next.js, Node.js, Python, AWS) and rapid promotion to Senior Associate demonstrate the high-ownership, 0-to-1 execution mindset required for a YC founding engineer. His production GenAI/RAG experience adds strong leverage, though the sparse job description leaves exact stack requirements unspecified.",
+      "pitch_note": "I am a Senior Associate Software Engineer with experience owning fullstack product architecture (Next.js, Node.js, MySQL) and production GenAI/RAG systems from 0 to 1. Promoted within my first year for driving full-cycle feature delivery, I thrive in fast-paced environments where I can architect scalable cloud pipelines and ship high-impact features end-to-end. I would love to bring this high-ownership mindset to help build and scale your product as a founding engineer.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "WAAS 5-per-7-days rolling quota exhausted.",
+      "discovered_at": "2026-12-16T08:43:41.758665+00:00",
+      "updated_at": "2026-12-16T08:43:41.759665+00:00"
     }
   ]
 };
