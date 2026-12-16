@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:54:55.615802+00:00",
+  "updated_at": "2026-12-16T10:59:31.683794+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -13024,6 +13024,29 @@
       "notes": "Daily limit (25) reached for wellfound.",
       "discovered_at": "2026-12-16T10:29:59.462250+00:00",
       "updated_at": "2026-12-16T10:29:59.462250+00:00"
+    },
+    {
+      "id": "68fbda5b872e5ef1",
+      "platform": "linkedin",
+      "title": "AI Engineer, Agent Tuning",
+      "company": "Five9",
+      "url": "https://www.linkedin.com/jobs/view/4503078111/",
+      "location": "Chennai (Hybrid)",
+      "salary_lpa": null,
+      "jd_text": "Five9 is a leader in AI-powered cloud contact center software, serving thousands of customers around the world and powering billions of customer interactions every year. We help enterprises deliver smarter customer experience with every interaction, turning every customer conversation into an opportunity to build trust, deepen loyalty, and drive growth. Our Genius CX platform combines deep contact center expertise with applied AI to deliver outcomes the business can measure.\n\nOur team-first culture enables us to innovate, grow, and thrive while enjoying the journey together.\n\nJob Summary\n\nWe are seeking a customer-facing AI Engineer to join our Professional Services team, focused on the ongoing tuning and optimization of AI Agents for contact center customers. You will act as a trusted consultant, bringing a strong background in Natural Language Processing (NLP), along with hands-on experience with large language models (LLMs) and conversational AI Agents.\n\nYour work follows a recurring tuning cycle: monitor agent performance with the customer, identify issues and opportunities, recommend improvements, and implement the changes the customer approves. You might also work with the traditional, deterministic implementations (such as intent-based Dialogflow agents) that AI Agents extend, and often replace. You will partner closely with AI Trainers, Developers and Conversation Designers to keep virtual agents accurate, safe and high-performing over time.\n\nResponsibilities\n\n\nRun the recurring AI Agent tuning cycle for customers as a trusted consultant: monitor performance, identify issues and improvement opportunities, recommend changes, and implement what the customer approves, then measure the impact and repeat.\nAnalyze conversation transcripts, call recordings and performance data (e.g., containment, escalation, resolution, sentiment, hallucination and failure patterns) to find the root causes of underperformance and to prioritize fixes by customer impact.\nTune AI Agents built on LLMs: refine prompts, NLU capabilities, retrieval-augmented generation (RAG), knowledge content, tool calling, guardrails and escalation logic.\nTest every change before and after release: build scenarios, regression suites and simulated-caller tests, and apply LLM-based and statistical evaluation of quality, sentiment and safety to confirm improvements and prevent regressions.\nTune voice AI agents by analyzing and adjusting Speech-to-Text (STT) and Text-to-Speech (TTS) services, and carry out ASR research and analysis across languages and audio conditions.\nDevelop and maintain Python and SQL code for data analysis, modelling and workflow automation, applying statistical and machine learning methods.\nContribute to and help shape R&D and AI Agent tuning best practices, mentor and train colleagues, document your work and tuning history, and follow AI ethics, compliance and data security practices.\n\n\nMinimum Qualifications\n\n\nBachelor's degree in Computational Linguistics or similar discipline.\nFluent in English, both written and spoken, with excellent technical communication skills and the ability to explain data-driven findings to non-technical customers.\n5+ years of Hands-on experience tuning, optimizing or building and testing AI Agents with LLMs, including prompt engineering, RAG, OpenAI-based NLU, tool use, voice agents and evaluation tools (e.g., Cekura).\nExperience analyzing conversation data to diagnose AI Agent issues and measure the impact of changes.\nProven experience in Python and SQL (including BigQuery), plus JavaScript and NLP libraries such as spaCy.\nSolid foundation in statistical modelling and machine learning, including regression, time series, Bayesian statistics, neural networks and transformers.\nExperience building customer-facing reports and dashboards\nStrong attention to detail, and the ability to work independently and in a collaborative, customer-facing team, including consultative stakeholder communication, managing recurring engag",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 5+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T10:59:31.653989+00:00",
+      "updated_at": "2026-12-16T10:59:31.653989+00:00"
     }
   ]
 }
