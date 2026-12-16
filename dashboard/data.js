@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-16T07:15:28.112429+00:00",
+  "updated_at": "2026-12-16T07:29:25.823061+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -9010,7 +9010,7 @@ window.JOB_SUITE_DATA = {
       "location": "Delhi, India \u00b7 Delhi \u00b7 Mumbai, India \u00b7 Mumbai \u00b7 India \u00b7 Bangalore - Remote \u00b7 Bangalore",
       "salary_lpa": null,
       "jd_text": "Applied AI Engineer @ OpenAI You need to enable JavaScript to run this app.",
-      "status": "APPLIED",
+      "status": "MANUAL_QUEUE",
       "route": "manual",
       "match_score": 75,
       "archetype": "Applied AI Engineer",
@@ -9037,9 +9037,9 @@ window.JOB_SUITE_DATA = {
       "outreach_message": "Hi, I'm Kaushal, Senior Associate building production RAG (+40% accuracy), custom LLM-as-a-judge evals, and LangGraph/MCP agents. Excited about OpenAI's Applied AI Engineer role in India\u2014would love to connect and share how my enterprise AI delivery experience aligns.",
       "tailored_tex_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_OpenAI_Applied_AI_Engineer_adace4.tex",
       "tailored_pdf_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_OpenAI_Applied_AI_Engineer_adace4.pdf",
-      "notes": "Marked applied via dashboard",
+      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
       "discovered_at": "2026-12-16T04:57:31.502626+00:00",
-      "updated_at": "2026-12-16T07:12:31.038906+00:00"
+      "updated_at": "2026-12-16T04:57:31.502626+00:00"
     },
     {
       "id": "21f802a55c69f028",
@@ -12443,6 +12443,69 @@ window.JOB_SUITE_DATA = {
       "notes": "",
       "discovered_at": "2026-12-16T07:03:40.559248+00:00",
       "updated_at": "2026-12-16T07:03:40.559248+00:00"
+    },
+    {
+      "id": "ef99bd16502abd31",
+      "platform": "hirist",
+      "title": "Java/Generative AI",
+      "company": "Backend Engineer",
+      "url": "https://www.hirist.tech/j/backend-engineer-java-generative-ai-1690030",
+      "location": "Bangalore",
+      "salary_lpa": null,
+      "jd_text": "Java/Generative AI at Backend Engineer. Skills: 1 - 3 yrs, Noida, Generative AI, Java, Spring Boot, LLM, OOPS, +1, Posted today",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 55,
+      "archetype": "Backend GenAI Engineer",
+      "reasoning": "Strong alignment with Generative AI, LLMs, and 1-3 YOE backend engineering, but the role's core stack requires Java and Spring Boot which are absent from the candidate's Python/Node.js-focused CV.",
+      "pitch_note": "I am a Senior Associate Software Engineer with 1.5 years of experience building production Generative AI systems, RAG pipelines, and scalable backend services. At Payday Suite, I improved RAG accuracy by 40% using metadata-aware PgVector embeddings, built an LLM-as-a-judge evaluation harness, and architected event-driven cloud services on AWS. While my production backend stack centers on Python, Node.js, and TypeScript, I bring deep hands-on LLM orchestration experience and can ramp up quickly on Java and Spring Boot.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T07:28:23.266393+00:00",
+      "updated_at": "2026-12-16T07:28:23.266393+00:00"
+    },
+    {
+      "id": "f8e374f05c350ec3",
+      "platform": "linkedin",
+      "title": "Sr Gen AI Engineer - 5 years - Immediate Joiners",
+      "company": "ResourceTree Global Services Pvt Ltd",
+      "url": "https://www.linkedin.com/jobs/view/4501134262/",
+      "location": "Chennai (Hybrid)",
+      "salary_lpa": null,
+      "jd_text": "Job Title: Gen AI Engineer / Sr. Gen AI Engineer\n\nYoE: 3-6 Years\n\nLocation: Chennai,Hyderabad,Bangalore,Pune,Gurgaon,Noida & Kolkata\n\nWork Mode: Hybrid\n\n\n\n\nJob Description\n\nAs a Gen AI Engineer / Sr. Gen AI Engineer, you will lead the design, development, and deployment of\n\nproduction-grade AI solutions. You aren't just building prototypes; you are architecting scalable RAG\n\nsystems, fine-tuning models for specific domain expertise, and ensuring that GenAI capabilities\n\nintegrate seamlessly into enterprise-level applications.\n\n\n\n\nKey Responsibilities\n\nLLM Orchestration: Design and deploy sophisticated LLM-based applications using\n\nframeworks such as LangChain, LlamaIndex, or Semantic Kernel.\n\nModel Optimization: Lead the fine-tuning of open-source and proprietary models to\n\nimprove performance, latency, and cost-e\ufb03ciency.\n\nAdvanced RAG Systems: Architect and optimize Retrieval-Augmented Generation (RAG)\n\npipelines utilizing vector databases like Pinecone, FAISS, Weaviate, or Azure AI Search.\n\nScalable Deployment: Containerize services using Docker and deploy via FastAPI and Azure\n\nFunctions to ensure high availability and low latency.\n\nProductization: Build and scale enterprise-grade chatbots, copilots, and automated content\n\ngeneration tools using OpenAI/Azure OpenAI and Hugging Face.\n\nPrompt Engineering: Implement and manage advanced prompt optimization and versioning\n\nworkflows to enhance model accuracy.\n\nMonitoring & Evaluation: Establish robust evaluation frameworks (e.g., RAGAS, TruLens) to\n\ntrack model performance, hallucination rates, and drift in production.\u25cf\n\nOperationalization: Collaborate with cross-functional teams (Product, DevOps, Data) to\n\nidentify high-impact use cases and move them from POC to production.\n\nBest Practices: Set the standard for GenAI engineering, including model selection criteria,\n\nperformance tracking, and ethical AI safeguards.\n\n\n\n\nRequired Skills & Qualifications\n\nOverall Experience: 3 to 6 years of professional software engineering experience.\n\nGenAI Domain Experience: 2 years of dedicated, hands-on experience building GenAI, LLM,\n\nand OCR solutions in production environments.\n\nProgramming Mastery: Deep proficiency in Python with expertise in asynchronous\n\nprogramming, typing standards, and clean code principles.\n\nGenerative AI & LLMs: Hands-on experience with commercial APIs ( OpenAI GPT-4o,\n\nAnthropic Claude, Azure OpenAI ) and open-source models ( Llama 3, Mistral ), along with\n\nmodern agentic frameworks.\n\nVector Infrastructure & Search: Practical experience with hybrid search (dense + sparse),\n\nre-ranking algorithms, metadata filtering, and vector index tuning.\n\nBackend & Cloud: Strong background in FastAPI, Docker, Git, CI/CD pipelines , and enterprise\n\ncloud ecosystems ( Azure / AWS ).\n\nProblem Solving: Proven track record of solving hallucination, context window limitations,\n\nand data grounding issues in production.\n\n\n\n\n\u2026 more",
+      "status": "MANUAL_QUEUE",
+      "route": "manual",
+      "match_score": 65,
+      "archetype": "GenAI / RAG Engineer",
+      "reasoning": "Strong technical alignment with production RAG, metadata-aware vector search, LangChain/LangGraph, Python async, and LLM evaluation, though the 3-6 YOE (5 years in title) and immediate joiner requirements are notable gaps for a 1.5 YOE candidate.",
+      "pitch_note": "I am a Senior Associate Software Engineer specializing in production Generative AI and RAG systems, where I improved chatbot accuracy by 40% using metadata-aware PgVector indexing and AWS Bedrock Titan embeddings. I have hands-on experience building custom LLM-as-a-judge evaluation harnesses, asynchronous event-driven AWS pipelines, and multi-agent orchestrators with LangGraph and LangChain. I would love to bring my production GenAI engineering and rapid delivery track record to ResourceTree Global Services.",
+      "hiring_manager_audit": {
+        "verdict": "STRETCH",
+        "audit_score": 3,
+        "key_selling_points": [
+          "Production RAG & Metadata-Aware Retrieval: Improved RAG chatbot accuracy by 40% using contextual metadata embeddings, PgVector, AWS Bedrock Titan (1024-dim), and refined similarity scoring.",
+          "Automated LLM Evaluation & Grounding: Built a custom LLM-as-a-judge evaluation harness scoring Faithfulness and Answer Relevancy in structured JSON, directly addressing hallucination and grounding.",
+          "Agentic Orchestration & Async Python: Architected a LangGraph/LangChain multi-agent orchestrator with structured Pydantic outputs and an async Python desktop coding agent using MCP and streaming.",
+          "Cloud & Event-Driven Ownership: Promoted to Senior Associate within year 1; designed AWS SQS/Lambda pipelines and owned end-to-end fullstack architecture."
+        ],
+        "gaps_to_address": [
+          "Years of Experience: ~1.7 years of professional experience (April 2025\u2013Present) vs. the 3\u20136 years (5 years target) requirement; frame around rapid promotion to Senior Associate and full-cycle production ownership.",
+          "Azure & FastAPI/Docker Ecosystem: JD highlights Azure OpenAI, Azure Functions, Azure AI Search, FastAPI, and Docker, whereas production experience is on AWS (Bedrock, SQS, Lambda), PgVector, and Node.js/Next.js; emphasize transferable cloud-native and Python API skills.",
+          "Model Fine-Tuning & OCR: No direct fine-tuning or OCR experience listed; avoid claiming these and instead highlight prompt/retrieval optimization and automated evaluation."
+        ],
+        "tailoring_instructions": "1. Professional Summary: Lead with Generative AI orchestration, production RAG systems, LLM evaluation, and rapid promotion to Senior Associate, aligning with Chennai Hybrid availability. 2. Experience Bullets: Prioritize the 40% RAG accuracy gain, PgVector metadata-aware ingestion, and custom LLM-as-a-judge evaluation harness at the top; highlight AWS SQS/Lambda and cloud reliability. 3. Projects: Emphasize the LangGraph/LangChain multi-agent orchestrator and async Python/MCP streaming in the NVIDIA NIM agent to showcase modern agentic frameworks and Python proficiency. 4. Keep all metrics and technologies strictly grounded in the existing CV.",
+        "outreach_target": "Hiring Manager / Talent Acquisition Lead at ResourceTree Global Services",
+        "outreach_message": "Hi, I'm Kaushal, a Senior Associate & GenAI Engineer in Chennai. I've improved production RAG accuracy by 40%, built LLM-as-a-judge evals, and architected LangGraph agents. Interested in the Sr Gen AI Engineer role at ResourceTree\u2014would love to connect!"
+      },
+      "outreach_message": "Hi, I'm Kaushal, a Senior Associate & GenAI Engineer in Chennai. I've improved production RAG accuracy by 40%, built LLM-as-a-judge evals, and architected LangGraph agents. Interested in the Sr Gen AI Engineer role at ResourceTree\u2014would love to connect!",
+      "tailored_tex_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_ResourceTree_Global_Serv_Sr_Gen_AI_Engineer_5_yea_f8e374.tex",
+      "tailored_pdf_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_ResourceTree_Global_Serv_Sr_Gen_AI_Engineer_5_yea_f8e374.pdf",
+      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "discovered_at": "2026-12-16T07:29:25.791430+00:00",
+      "updated_at": "2026-12-16T07:29:25.791430+00:00"
     }
   ]
 };

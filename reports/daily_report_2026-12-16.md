@@ -1,7 +1,7 @@
 # Unified Job Suite Report — 2026-12-16
 
 - **Auto-Applied:** 77
-- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 61
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 62
 
 ## Manual-Apply Queue
 - **[linkedin] Senior Agentic AI Application Developer** @ Persistent Systems (Match: 45/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4499978150/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Persistent_Systems_Senior_Agentic_AI_Applic_56cfc0.pdf`
@@ -65,3 +65,4 @@
 - **[smartrecruiters] Research Engineer – Neuro-Symbolic AI (Knowledge Graphs) & Multimodal Assistant Systems** @ Bosch (Match: 62/100, HM: MODERATE_FIT 3/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000139912519-research-engineer-neuro-symbolic-ai-knowledge-graphs-multimodal-assistant-systems) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Research_Engineer_Neuro__89231b.pdf`
 - **[smartrecruiters] AI/ML Expert** @ Bosch (Match: 62/100, HM: MODERATE_FIT 3/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000139000708-ai-ml-expert) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_AI_ML_Expert_87a31a.pdf`
 - **[smartrecruiters] AI/ML Expert** @ Bosch (Match: 68/100, HM: MODERATE_FIT 3/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000139000108-ai-ml-expert) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_AI_ML_Expert_3b9c4c.pdf`
+- **[linkedin] Sr Gen AI Engineer - 5 years - Immediate Joiners** @ ResourceTree Global Services Pvt Ltd (Match: 65/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4501134262/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_ResourceTree_Global_Serv_Sr_Gen_AI_Engineer_5_yea_f8e374.pdf`
