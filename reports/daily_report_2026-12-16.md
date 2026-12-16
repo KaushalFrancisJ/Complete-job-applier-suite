@@ -1,7 +1,7 @@
 # Unified Job Suite Report — 2026-12-16
 
 - **Auto-Applied:** 83
-- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 60
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 61
 
 ## Manual-Apply Queue
 - **[linkedin] Senior Agentic AI Application Developer** @ Persistent Systems (Match: 45/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4499978150/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Persistent_Systems_Senior_Agentic_AI_Applic_56cfc0.pdf`
@@ -64,3 +64,4 @@
 - **[smartrecruiters] AI/ML Expert** @ Bosch (Match: 68/100, HM: MODERATE_FIT 3/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000139000108-ai-ml-expert) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_AI_ML_Expert_3b9c4c.pdf`
 - **[linkedin] Sr Gen AI Engineer - 5 years - Immediate Joiners** @ ResourceTree Global Services Pvt Ltd (Match: 65/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4501134262/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_ResourceTree_Global_Serv_Sr_Gen_AI_Engineer_5_yea_f8e374.pdf`
 - **[linkedin] AI Platform Engineering (B2B Integration)** @ Foundrings LLP (Match: 70/100, HM: MODERATE_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4502108014/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Foundrings_LLP_AI_Platform_Engineering__7c87bd.pdf`
+- **[linkedin] Sr Engr Cslt- AI Science** @ Verizon (Match: 70/100, HM: MODERATE_FIT 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4494160378/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Verizon_Sr_Engr_Cslt_AI_Science_bdff1d.pdf`
