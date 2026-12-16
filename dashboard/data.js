@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-16T08:11:24.480080+00:00",
+  "updated_at": "2026-12-16T08:27:04.981933+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -12685,6 +12685,29 @@ window.JOB_SUITE_DATA = {
       "notes": "",
       "discovered_at": "2026-12-16T08:11:24.443625+00:00",
       "updated_at": "2026-12-16T08:11:24.443625+00:00"
+    },
+    {
+      "id": "65441b55f98b33a6",
+      "platform": "workatastartup",
+      "title": "Full Stack Engineer - Singapore",
+      "company": "YC Startup",
+      "url": "https://www.workatastartup.com/jobs/131057",
+      "location": "Remote (India)",
+      "salary_lpa": null,
+      "jd_text": "Full Stack Engineer - Singapore at Y Combinator Work at a Startup.",
+      "status": "QUOTA_EXHAUSTED",
+      "route": "auto",
+      "match_score": 78,
+      "archetype": "Fullstack Engineer",
+      "reasoning": "The role is a Full Stack Engineer position remote from India, which directly aligns with Kaushal's end-to-end fullstack experience in Next.js, Node.js, Express.js, MySQL, and AWS. Although the job description is minimal, his rapid promotion to Senior Associate and production ownership make him a strong fit for a YC startup.",
+      "pitch_note": "I am a Senior Associate Fullstack Engineer with experience owning end-to-end module architecture using Next.js, Node.js, Express.js, MySQL, and AWS. At Payday Suite, I was promoted within my first year for driving full-cycle feature delivery, event-driven cloud pipelines, and production GenAI/RAG systems. I would love to bring this fast-paced ownership and fullstack execution to your engineering team.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "WAAS 5-per-7-days rolling quota exhausted.",
+      "discovered_at": "2026-12-16T08:27:04.954866+00:00",
+      "updated_at": "2026-12-16T08:27:04.954866+00:00"
     }
   ]
 };
