@@ -1,7 +1,7 @@
 # Unified Job Suite Report — 2026-12-16
 
 - **Auto-Applied:** 71
-- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 34
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 40
 
 ## Manual-Apply Queue
 - **[linkedin] Senior Agentic AI Application Developer** @ Persistent Systems (Match: 45/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4499978150/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Persistent_Systems_Senior_Agentic_AI_Applic_56cfc0.pdf`
@@ -38,3 +38,9 @@
 - **[wellfound] Software Engineer, ManufexOS** @ Early Stage Startup (Match: 72/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/5199979-software-engineer-manufexos) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_Software_Engineer_Manufe_0bd4de.pdf`
 - **[wellfound] Junior Software Engineer** @ Early Stage Startup (Match: 72/100, HM: STRONG_FIT 5/5) — [Job Link](https://wellfound.com/jobs/4686959-junior-software-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_Junior_Software_Engineer_2a8ac5.pdf`
 - **[wellfound] Senior Software Engineer, AeroParker** @ Early Stage Startup (Match: 62/100, HM: MODERATE_FIT 3/5) — [Job Link](https://wellfound.com/jobs/4301859-senior-software-engineer-aeroparker) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_Senior_Software_Engineer_e94b91.pdf`
+- **[ashby] Applied AI Engineer** @ OpenAI (Match: 75/100, HM: MODERATE_FIT 3/5) — [Job Link](https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_OpenAI_Applied_AI_Engineer_adace4.pdf`
+- **[ashby] Applied AI Engineer, Proof of Values, Neurips APAC** @ Mistral AI (Match: 78/100, HM: MODERATE_FIT 4/5) — [Job Link](https://jobs.ashbyhq.com/mistral.ai/e0061bf9-af3b-4fc4-b39c-5b9928abd184) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Mistral_AI_Applied_AI_Engineer_Proo_225340.pdf`
+- **[greenhouse] Full stack AI Engineer** @ Celonis (Match: 85/100, HM: STRONG_FIT 4/5) — [Job Link](https://job-boards.greenhouse.io/celonis/jobs/7885808003?gh_jid=7885808003) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Celonis_Full_stack_AI_Engineer_2f4edf.pdf`
+- **[ashby] Senior Software Engineer - Developer Tool & AI** @ CloudBees (Match: 74/100, HM: MODERATE_FIT 3/5) — [Job Link](https://jobs.ashbyhq.com/cloudbees/4361a1bf-a9ed-44e2-a181-41dd324d0f69) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_CloudBees_Senior_Software_Engineer_a05545.pdf`
+- **[ashby] AI Platform Engineer** @ Supabase (Match: 78/100, HM: MODERATE_FIT 4/5) — [Job Link](https://jobs.ashbyhq.com/supabase/3b5d54ca-741b-45ac-bd3f-31605a0d3541) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Supabase_AI_Platform_Engineer_47502b.pdf`
+- **[ashby] Storage Platform Engineer** @ Supabase (Match: 68/100, HM: STRETCH 3/5) — [Job Link](https://jobs.ashbyhq.com/supabase/463d8cd7-3092-44eb-b80e-8d21008e569e) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Supabase_Storage_Platform_Enginee_a98664.pdf`
