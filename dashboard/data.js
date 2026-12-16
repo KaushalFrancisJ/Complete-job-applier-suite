@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-16T07:03:40.588200+00:00",
+  "updated_at": "2026-12-16T07:12:31.039123+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -9010,7 +9010,7 @@ window.JOB_SUITE_DATA = {
       "location": "Delhi, India \u00b7 Delhi \u00b7 Mumbai, India \u00b7 Mumbai \u00b7 India \u00b7 Bangalore - Remote \u00b7 Bangalore",
       "salary_lpa": null,
       "jd_text": "Applied AI Engineer @ OpenAI You need to enable JavaScript to run this app.",
-      "status": "MANUAL_QUEUE",
+      "status": "APPLIED",
       "route": "manual",
       "match_score": 75,
       "archetype": "Applied AI Engineer",
@@ -9037,9 +9037,9 @@ window.JOB_SUITE_DATA = {
       "outreach_message": "Hi, I'm Kaushal, Senior Associate building production RAG (+40% accuracy), custom LLM-as-a-judge evals, and LangGraph/MCP agents. Excited about OpenAI's Applied AI Engineer role in India\u2014would love to connect and share how my enterprise AI delivery experience aligns.",
       "tailored_tex_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_OpenAI_Applied_AI_Engineer_adace4.tex",
       "tailored_pdf_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_OpenAI_Applied_AI_Engineer_adace4.pdf",
-      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "notes": "Marked applied via dashboard",
       "discovered_at": "2026-12-16T04:57:31.502626+00:00",
-      "updated_at": "2026-12-16T04:57:31.502626+00:00"
+      "updated_at": "2026-12-16T07:12:31.038906+00:00"
     },
     {
       "id": "21f802a55c69f028",
