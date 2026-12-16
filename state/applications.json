@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:12:35.201714+00:00",
+  "updated_at": "2026-12-16T13:28:00.038661+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -13696,6 +13696,29 @@
       "notes": "",
       "discovered_at": "2026-12-16T13:12:35.171293+00:00",
       "updated_at": "2026-12-16T13:12:35.171293+00:00"
+    },
+    {
+      "id": "214d7b7b67c4caff",
+      "platform": "linkedin",
+      "title": "MLOps Engineer",
+      "company": "ThreatXIntel",
+      "url": "https://www.linkedin.com/jobs/view/4502123750/",
+      "location": "Chennai (On-site)",
+      "salary_lpa": null,
+      "jd_text": "Role Overview\n\nWe are looking for an experienced MLOps Engineer with strong hands-on expertise in operationalizing Machine Learning and AI models. The ideal candidate should have experience building automated ML pipelines, model training and deployment workflows, experiment tracking, model monitoring, and end-to-end ML lifecycle management.\n\nYou will collaborate closely with Data Scientists and ML Engineers to transform experimental models into scalable, reliable, and production-ready AI/ML solutions.\n\nKey Responsibilities\n\nDesign, develop, and maintain end-to-end Machine Learning pipelines.\nAutomate model training, validation, testing, deployment, and retraining workflows.\nImplement experiment tracking, model versioning, and model registries using MLflow or similar tools.\nDeploy and manage ML models in production environments.\nDevelop scalable model-serving APIs using Python, FastAPI, or Flask.\nMonitor model performance, data drift, concept drift, and prediction quality.\nOptimize model inference, latency, scalability, and resource utilization.\nBuild reusable frameworks for model deployment and lifecycle management.\nCollaborate with Data Scientists and ML Engineers to productionize ML and Deep Learning models.\nSupport deployment and monitoring of GenAI and LLM-based applications.\n\nRequired Technical Skills\n\nStrong programming experience in Python and SQL.\nREST APIs, FastAPI, and Flask.\nHands-on experience with MLOps platforms such as MLflow, Kubeflow, Azure ML, AWS SageMaker, or GCP Vertex AI.\nKnowledge of ML frameworks: Scikit-learn, TensorFlow, PyTorch, and XGBoost.\nExperience with ML pipelines using Kubeflow Pipelines, Apache Airflow, and Feature Stores.\nModel serving, model registry, model versioning, and batch/real-time inference.\nModel performance monitoring, data drift, concept drift, and model evaluation.\nWorking knowledge of Docker and Kubernetes.\nExposure to AWS, Azure, or GCP cloud-based ML services.\n\nGood to Have\n\nLLMOps and production deployment of Generative AI applications.\nRAG pipelines, vector databases, and LLM model serving.\nExposure to vLLM, NVIDIA Triton, or KServe.\nDistributed model training and GPU-based inference.\n\nCandidate Requirements\n\n5\u201310 years of relevant experience.\nStrong hands-on experience in productionizing and managing ML models.\nAbility to work from the Chennai office, 5 days a week.\nStrong problem-solving and collaboration skills.\n\nInterested candidates can apply directly through LinkedIn.\n\n\u2026 more",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 5+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T13:28:00.004072+00:00",
+      "updated_at": "2026-12-16T13:28:00.004072+00:00"
     }
   ]
 }
