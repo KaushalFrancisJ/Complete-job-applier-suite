@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-16T11:39:16.167978+00:00",
+  "updated_at": "2026-12-16T11:53:18.579042+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -13363,6 +13363,29 @@ window.JOB_SUITE_DATA = {
       "notes": "",
       "discovered_at": "2026-12-16T11:39:16.138043+00:00",
       "updated_at": "2026-12-16T11:39:16.138043+00:00"
+    },
+    {
+      "id": "d23a48e1061e2690",
+      "platform": "hirist",
+      "title": "Machine Learning",
+      "company": "Founding Member of Technical Staff",
+      "url": "https://www.hirist.tech/j/founding-member-of-technical-staff-machine-learning-1690133",
+      "location": "Bangalore",
+      "salary_lpa": null,
+      "jd_text": "Machine Learning at Founding Member of Technical Staff. Skills: 3 - 6 yrs, Bangalore, LLM, Machine Learning, Python, PyTorch, Data Pipeline, Posted today",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 52,
+      "archetype": "ML / LLM Engineer",
+      "reasoning": "While the candidate has strong production experience with LLMs, Python, and data pipelines, the role requires 3-6 years of experience (compared to 1.5 YOE) and PyTorch expertise, which is not present on the CV.",
+      "pitch_note": "I am a Senior Associate with hands-on production experience building enterprise RAG pipelines, metadata-aware PgVector ingestion systems, and event-driven AWS data pipelines in Python. I have also architected multi-agent LangGraph orchestrators and custom LLM-as-a-judge evaluation harnesses. While my formal tenure is 1.5 years, my rapid promotion and end-to-end ownership of production GenAI systems make me well-equipped to contribute immediately to your LLM and data pipeline initiatives.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T11:53:18.549119+00:00",
+      "updated_at": "2026-12-16T11:53:18.549119+00:00"
     }
   ]
 };
