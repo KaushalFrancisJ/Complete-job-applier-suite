@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-16T09:33:43.293738+00:00",
+  "updated_at": "2026-12-16T09:45:44.017005+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -12840,6 +12840,52 @@ window.JOB_SUITE_DATA = {
       "notes": "",
       "discovered_at": "2026-12-16T09:32:18.216812+00:00",
       "updated_at": "2026-12-16T09:32:18.216812+00:00"
+    },
+    {
+      "id": "9bcdf93e02d419e6",
+      "platform": "hirist",
+      "title": "Python/LLM",
+      "company": "Senior Data Engineer",
+      "url": "https://www.hirist.tech/j/senior-data-engineer-python-llm-1690076",
+      "location": "Pune",
+      "salary_lpa": null,
+      "jd_text": "Python/LLM at Senior Data Engineer. Skills: 3 - 6 yrs, Pune, LLM, Data Engineering, Python, Data Modeling, ETL, +1, Posted today",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 45,
+      "archetype": "Senior Data Engineer (LLM)",
+      "reasoning": "The role requires 3-6 years of experience in Data Engineering, Data Modeling, and ETL, whereas the candidate has 1.5 YOE focused on Fullstack and GenAI/RAG engineering rather than traditional data engineering.",
+      "pitch_note": "I am a Senior Associate with 1.5 years of experience specializing in Python, Generative AI, and production-grade RAG pipelines. At Payday Suite, I architected enterprise document ingestion pipelines using PgVector and AWS Bedrock Titan embeddings, alongside event-driven AWS SQS/Lambda services. I would welcome the opportunity to bring my Python and LLM orchestration expertise to your team.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T09:45:43.957180+00:00",
+      "updated_at": "2026-12-16T09:45:43.957180+00:00"
+    },
+    {
+      "id": "c80c6f4ba9226b45",
+      "platform": "linkedin",
+      "title": "Senior Full Stack Engineer",
+      "company": "Visteon Corporation",
+      "url": "https://www.linkedin.com/jobs/view/4485455889/",
+      "location": "Chennai",
+      "salary_lpa": null,
+      "jd_text": "Position Overview:  Build and scale Visteon\u2019s AI products end to end, from the user interface to the backend services and the cloud systems they run on. Own features from design through production, and make sure our applications stay fast, secure and reliable as usage grows. Work closely with AI/ML, product, design and QA teams, and stay hands-on in solving complex engineering problems.\n\n Key Objectives of this Role: \n\n\n Build complete web or mobile applications, from the first screen to release, using any modern frontend stack.\n Turn designs into fast, accessible and easy-to-use screens that work well on all screen sizes.\n Build and maintain shared UI components and manage app state and data flow in a clean, predictable way.\n Design and build APIs and backend services that are secure, well documented and easy to use.\n Design databases that stay fast as data grows and choose the right storage for each need (SQL, NoSQL, cache or file storage).\n Use caching, background job queues and message queues to reduce load and keep systems responsive.\n Build secure login and access control and protect data in storage and in transit.\n Deploy applications to the cloud (AWS, Azure or GCP) using containers and set up systems that scale with traffic.\n Find and fix performance problems across the full stack, from slow screens to slow queries and overloaded servers.\n Set up logging, monitoring and alerts so problems are found and fixed quickly.\n Take part in code reviews, design discussions and technical decisions, and help keep cloud costs under control.\n\n\n Key Performance Indicators: \n\n\n On-time delivery of features with high quality and few production issues.\n Application performance, uptime and ability to handle growing traffic.\n Test coverage and reliability of releases.\n Reuse of shared components, services and deployment patterns across the team.\n Feedback and satisfaction from product, design and AI teams.\n\n\n Key Year One Deliverables: \n\n\n Deliver multiple features end to end, from design through production.\n Improve backend performance and scaling for at least one key product.\n Build or improve reusable UI components and backend service templates.\n Set up or strengthen CI/CD pipelines, monitoring and alerting for owned services.\n Document architecture and deployment practices so others can build on them.\n\n\n Qualification, Experience and Skills: \n\n\n bachelor's or master's degree in computer science, Engineering, or a related discipline.\n 5+ years of hands-on experience in full stack development.\n Strong skills in at least one modern frontend technology (web or mobile) and at least one backend language.\n Solid knowledge of relational databases, SQL, caching, REST APIs, authentication and application security.\n Hands-on experience deploying and running applications on a cloud platform using containers (Docker or similar).\n Proven experience scaling backend systems, such as handling higher traffic, load balancing or improving database performance.\n Ability to learn a new language or framework quickly when needed.\n Good to have: Kubernetes, Terraform, CI/CD pipelines, monitoring tools (Prometheus, Grafana, Datadog), microservices, and experience with AI products such as LLM apps, AI agents, vector databases or model deployment.\n\n\n Key Behaviours: \n\n\n Critical Thinking\n Collaboration\n Ownership\n Result Orientation\n\n\n Visteon Culture:  If you thrive in a fast-paced, organizational culture that requires agility, adaptability, and a growth mindset from its employees to thrive and stay ahead of the curve Visteon is the place. We value high performance and a drive for results. Innovation, risk-taking, and continuous learning help us keep up with the ever-changing landscape of our industry and be Market leaders. At Visteon you can be more.\n\u2026 more",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 5+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T09:45:43.990414+00:00",
+      "updated_at": "2026-12-16T09:45:43.990414+00:00"
     }
   ]
 };
