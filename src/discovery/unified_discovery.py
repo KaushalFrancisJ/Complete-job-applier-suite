@@ -42,38 +42,67 @@ def _ensure_job_applier_on_path() -> None:
 
 
 def _parse_career_ops_pipeline(pipeline_path: Path) -> List[DiscoveredJob]:
-    """Parse career-ops/data/pipeline.md markdown table rows into DiscoveredJob entries."""
+    """Parse career-ops/data/pipeline.md pending checklist or markdown table rows into DiscoveredJob entries."""
     if not pipeline_path.exists():
         return []
 
     jobs: List[DiscoveredJob] = []
     text = pipeline_path.read_text(encoding="utf-8", errors="replace")
-    # Standard markdown table rows: | Company | Role | Location | URL | ... |
-    for line in text.splitlines():
-        line = line.strip()
-        if not line.startswith("|") or line.startswith("|---") or "| Company" in line or "| company" in line.lower():
+    in_processed_section = False
+
+    for raw_line in text.splitlines():
+        line = raw_line.strip()
+        if not line:
             continue
-        cells = [c.strip() for c in line.strip("|").split("|")]
-        if len(cells) < 3:
+        if line.startswith("## "):
+            in_processed_section = line.lower().startswith("## processed")
+            continue
+        if in_processed_section:
             continue
 
-        # Extract URL from markdown link [text](url) or raw http(s)://
         url = ""
-        for cell in cells:
-            m_link = re.search(r"\[[^\]]*\]\((https?://[^)]+)\)", cell)
+        company = ""
+        title = "Software Engineer"
+        location = ""
+
+        # Checklist format: - [ ] https://... | Company | Title | Location | posted: ...
+        if line.startswith("- [ ] "):
+            parts = [p.strip() for p in line[6:].split("|")]
+            if not parts:
+                continue
+            m_link = re.search(r"\[[^\]]*\]\((https?://[^)]+)\)", parts[0])
             if m_link:
                 url = m_link.group(1)
-                break
-            m_raw = re.search(r"(https?://\S+)", cell)
-            if m_raw:
-                url = m_raw.group(1).rstrip(")")
-                break
-        if not url:
+            else:
+                m_raw = re.search(r"(https?://\S+)", parts[0])
+                if m_raw:
+                    url = m_raw.group(1).rstrip(")")
+            if not url:
+                continue
+            company = parts[1] if len(parts) > 1 else ""
+            title = parts[2] if len(parts) > 2 else "Software Engineer"
+            location = parts[3] if len(parts) > 3 else ""
+        # Standard markdown table rows: | Company | Role | Location | URL | ... |
+        elif line.startswith("|") and not line.startswith("|---") and "| company" not in line.lower():
+            cells = [c.strip() for c in line.strip("|").split("|")]
+            if len(cells) < 3:
+                continue
+            for cell in cells:
+                m_link = re.search(r"\[[^\]]*\]\((https?://[^)]+)\)", cell)
+                if m_link:
+                    url = m_link.group(1)
+                    break
+                m_raw = re.search(r"(https?://\S+)", cell)
+                if m_raw:
+                    url = m_raw.group(1).rstrip(")")
+                    break
+            if not url:
+                continue
+            company = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", cells[0]).strip()
+            title = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", cells[1]).strip() if len(cells) > 1 else "Software Engineer"
+            location = cells[2].strip() if len(cells) > 2 else ""
+        else:
             continue
-
-        company = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", cells[0]).strip()
-        title = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", cells[1]).strip() if len(cells) > 1 else "Software Engineer"
-        location = cells[2].strip() if len(cells) > 2 else ""
 
         platform = "career_page"
         url_l = url.lower()
@@ -140,7 +169,7 @@ class UnifiedDiscoveryEngine:
         if not dry_run:
             cmd = ["node", "scan.mjs", "--quiet"]
             try:
-                subprocess.run(
+                res = subprocess.run(
                     cmd,
                     cwd=str(CAREER_OPS_DIR),
                     capture_output=True,
@@ -150,6 +179,13 @@ class UnifiedDiscoveryEngine:
                     timeout=timeout_sec,
                     check=False,
                 )
+                if res.returncode != 0:
+                    err_msg = (res.stderr or res.stdout or "").strip()
+                    logger.warning(
+                        "career-ops scan.mjs exited with code %d: %s",
+                        res.returncode,
+                        err_msg[:300],
+                    )
             except Exception as exc:
                 logger.warning("career-ops scan.mjs failed or timed out: %s", exc)
 

@@ -65,6 +65,9 @@ class UnifiedJobSuiteEngine:
         platform_filter: Optional[str] = None,
         max_jobs: int = 40,
     ) -> Dict[str, int]:
+        if not dry_run:
+            self.state_mgr.sync_from_remote()
+
         driver = None
         if not dry_run:
             try:

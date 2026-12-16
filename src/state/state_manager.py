@@ -103,7 +103,32 @@ def git_sync_on_dashboard_update(min_interval_sec: int = 0) -> None:
             if push.returncode == 0:
                 logger.info("Dashboard hook synced state to %s/%s.", remote, branch)
             else:
-                logger.warning("Dashboard hook git push failed: %s", (push.stderr or "").strip())
+                stderr = (push.stderr or "").strip()
+                logger.warning("Dashboard hook git push failed (%s); attempting pull --rebase & retry...", stderr)
+                pull = subprocess.run(
+                    ["git", "pull", "--rebase", "--autostash", remote, branch],
+                    cwd=str(ROOT_DIR),
+                    check=False,
+                    capture_output=True,
+                    text=True,
+                    timeout=30,
+                )
+                if pull.returncode == 0:
+                    retry = subprocess.run(
+                        ["git", "push", remote, branch],
+                        cwd=str(ROOT_DIR),
+                        check=False,
+                        capture_output=True,
+                        text=True,
+                        timeout=30,
+                    )
+                    if retry.returncode == 0:
+                        logger.info("Dashboard hook synced state to %s/%s after rebase.", remote, branch)
+                    else:
+                        logger.warning("Dashboard hook git push retry failed: %s", (retry.stderr or "").strip())
+                else:
+                    subprocess.run(["git", "rebase", "--abort"], cwd=str(ROOT_DIR), check=False, capture_output=True)
+                    logger.warning("Dashboard hook git pull --rebase failed: %s", (pull.stderr or "").strip())
         except Exception as exc:
             logger.warning("Dashboard hook git sync error: %s", exc)
         finally:
@@ -132,6 +157,83 @@ class StateManager:
 
     def register_save_hook(self, hook: Callable[[], None]) -> None:
         self.on_save_hooks.append(hook)
+
+    def sync_from_remote(self) -> bool:
+        """Fetch & pull remote changes (e.g. from another machine) and merge into in-memory state."""
+        cfg_path = ROOT_DIR / "config.json"
+        if not cfg_path.exists():
+            return False
+        try:
+            git_cfg = json.loads(cfg_path.read_text(encoding="utf-8")).get("git_sync", {})
+        except Exception:
+            return False
+        if not git_cfg.get("enabled", False):
+            return False
+
+        remote = str(git_cfg.get("remote", "origin"))
+        branch = str(git_cfg.get("branch", "main"))
+
+        if not _GIT_SYNC_LOCK.acquire(timeout=15):
+            return False
+        try:
+            subprocess.run(
+                ["git", "fetch", remote, branch],
+                cwd=str(ROOT_DIR),
+                check=False,
+                capture_output=True,
+                timeout=30,
+            )
+            behind = subprocess.run(
+                ["git", "rev-list", "--count", f"HEAD..{remote}/{branch}"],
+                cwd=str(ROOT_DIR),
+                check=False,
+                capture_output=True,
+                text=True,
+                timeout=15,
+            )
+            try:
+                behind_count = int((behind.stdout or "0").strip())
+            except ValueError:
+                behind_count = 0
+            if behind_count <= 0:
+                return False
+
+            local_snapshot = dict(self.records)
+            pull = subprocess.run(
+                ["git", "pull", "--rebase", "--autostash", remote, branch],
+                cwd=str(ROOT_DIR),
+                check=False,
+                capture_output=True,
+                text=True,
+                timeout=30,
+            )
+            if pull.returncode != 0:
+                subprocess.run(["git", "rebase", "--abort"], cwd=str(ROOT_DIR), check=False, capture_output=True)
+                logger.warning("Pre-sweep git pull --rebase failed: %s", (pull.stderr or "").strip())
+                return False
+
+            # Reload pulled state/applications.json and merge with any newer local records
+            self.records = {}
+            self._known_urls = set()
+            self.load()
+            for jid, local_rec in local_snapshot.items():
+                remote_rec = self.records.get(jid)
+                if remote_rec is None:
+                    self.records[jid] = local_rec
+                    if local_rec.url:
+                        self._known_urls.add(local_rec.url.split("?")[0].rstrip("/").lower())
+                elif remote_rec.status != "APPLIED" and (
+                    local_rec.status == "APPLIED" or local_rec.updated_at > remote_rec.updated_at
+                ):
+                    self.records[jid] = local_rec
+
+            logger.info("Synced %d remote commit(s) from %s/%s into StateManager.", behind_count, remote, branch)
+            return True
+        except Exception as exc:
+            logger.warning("Pre-sweep git sync error: %s", exc)
+            return False
+        finally:
+            _GIT_SYNC_LOCK.release()
 
     def load(self) -> None:
         self.state_path.parent.mkdir(parents=True, exist_ok=True)

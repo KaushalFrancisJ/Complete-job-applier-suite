@@ -16,10 +16,10 @@ class AgyBridge:
     def __init__(self, effort: str = "low"):
         self.effort = effort
 
-    def ask(self, prompt: str, timeout_seconds: Optional[int] = None) -> Optional[str]:
+    def ask(self, prompt: str, timeout_seconds: Optional[int] = 60) -> Optional[str]:
         """
         Runs non-interactive `agy -p` prompt and captures text output.
-        Waits until the command completes or fails explicitly unless timeout_seconds is set.
+        Waits until the command completes or fails explicitly, defaulting to a 60s timeout.
         """
         try:
             cmd = ["agy", "-p", prompt, "--effort", self.effort]
@@ -39,7 +39,9 @@ class AgyBridge:
             logger.warning(f"[AgyBridge] Failed to invoke agy: {e}")
             return None
 
-    def answer_screening_question(self, question: str, jd: str, candidate_context: str) -> Optional[str]:
+    def answer_screening_question(
+        self, question: str, jd: str, candidate_context: str, timeout_seconds: int = 60
+    ) -> Optional[str]:
         """
         Generates a concise, high-caliber answer for custom recruiter application questions.
         """
@@ -52,7 +54,7 @@ class AgyBridge:
             f"Screening Question: {question}\n\n"
             f"Provide a direct, authentic, professional answer (2-4 sentences max). Be specific with technologies."
         )
-        return self.ask(prompt)
+        return self.ask(prompt, timeout_seconds=timeout_seconds)
 
     def evaluate_role_fit(
         self,
