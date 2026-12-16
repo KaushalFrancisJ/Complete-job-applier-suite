@@ -1,7 +1,7 @@
 # Unified Job Suite Report — 2026-12-16
 
-- **Auto-Applied:** 41
-- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 8
+- **Auto-Applied:** 50
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 14
 
 ## Manual-Apply Queue
 - **[linkedin] Senior Agentic AI Application Developer** @ Persistent Systems (Match: 45/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4499978150/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Persistent_Systems_Senior_Agentic_AI_Applic_56cfc0.pdf`
@@ -12,3 +12,9 @@
 - **[cutshort] Fullstack Mobile Engineer (React Native + NodeJS)** @ SuperKalam (Match: 75/100, HM: MODERATE_FIT 4/5) — [Job Link](https://cutshort.io/job/Fullstack-Mobile-Engineer-React-Native-NodeJS-Bengaluru-Bangalore-superkalam-pkgHbFfX) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_SuperKalam_Fullstack_Mobile_Enginee_3d1732.pdf`
 - **[instahyre] Full Stack Developer** @ PivotX Advisors (Match: 84/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.instahyre.com/candidate/opportunities/?matching=true) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_PivotX_Advisors_Full_Stack_Developer_265ea3.pdf`
 - **[hirist] LLM** @ Senior ML Engineer (Match: 65/100, HM: MODERATE_FIT 3/5) — [Job Link](https://www.hirist.tech/j/senior-ml-engineer-llm-1689171) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Senior_ML_Engineer_LLM_cd3b0a.pdf`
+- **[hirist] LLM/RAG** @ AI Engineer (Match: 74/100, HM: MODERATE_FIT 3/5) — [Job Link](https://www.hirist.tech/j/ai-engineer-llm-rag-1681304) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_AI_Engineer_LLM_RAG_fa14e9.pdf`
+- **[cutshort] Senior Full-Stack Engineer** @ Tech Startup (Match: 65/100, HM: MODERATE_FIT 3/5) — [Job Link](https://cutshort.io/job/Senior-Full-stack-Engineer-Sprinto-Rqw1mekJ) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Tech_Startup_Senior_Full_Stack_Engine_ccc8b9.pdf`
+- **[wellfound] Full Stack Web Developer** @ Onsite or remoteBengaluruRemote (India)₹10L – ₹18L • No equity (Match: 75/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/5245538-full-stack-web-developer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Onsite_or_remoteBengalur_Full_Stack_Web_Developer_719f3a.pdf`
+- **[wellfound] Software Development Engineer (SDE)** @ In officeBengaluru₹8L – ₹16L • 0.0% – 0.1% (Match: 70/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/936512-ai-sde) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_In_officeBengaluru_8L_16_Software_Development_Eng_c75dce.pdf`
+- **[linkedin] Generative AI Engineer** @ Scoutit (Match: 92/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4501458480/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Scoutit_Generative_AI_Engineer_799d2c.pdf`
+- **[linkedin] E T Consultant (AI Solutions Engineer) - req39805** @ The World Bank Group (Match: 82/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4503011094/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_The_World_Bank_Group_E_T_Consultant_AI_Soluti_45b1ea.pdf`
