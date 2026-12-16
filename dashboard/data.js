@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-16T12:45:56.572731+00:00",
+  "updated_at": "2026-12-16T12:58:42.305449+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -13627,6 +13627,29 @@ window.JOB_SUITE_DATA = {
       "notes": "",
       "discovered_at": "2026-12-16T12:45:56.543826+00:00",
       "updated_at": "2026-12-16T12:45:56.543826+00:00"
+    },
+    {
+      "id": "9e355cfced56c965",
+      "platform": "linkedin",
+      "title": "1 school alumni works here",
+      "company": "Posted 7 minutes ago\n7 minutes ago",
+      "url": "https://www.linkedin.com/jobs/view/4503083735/",
+      "location": "\u00b7",
+      "salary_lpa": null,
+      "jd_text": "Job Title:AI Solution Architect\n\nExperience:11 -18 years\n\nLocation: Chennai\n\n\n\n\nWe are looking for an experienced Senior GenAI Architect with strong expertise in AI engineering, enterprise application architecture, and system integration. The ideal candidate should have hands-on experience designing and developing AI-powered copilots, assistants, and agentic applications that can interact with enterprise platforms, retrieve business information, provide intelligent recommendations, and execute authorized business actions.\n\nThe role requires a combination of technical architecture, hands-on development, and leadership skills to build scalable, secure, and reliable AI solutions integrated with enterprise applications such as Salesforce, ServiceNow, and ERP/CRM platforms.\n\nKey Responsibilities\n\n\u2022 Design, architect, and develop AI copilots, virtual assistants, and agentic AI applications using enterprise data and contextual information.\n\n\u2022 Convert business requirements into end-to-end AI solutions and workflows across CRM, ERP, service management, and other enterprise platforms.\n\n\u2022 Build integrations that enable AI applications to retrieve information, update records, and execute business processes through enterprise APIs.\n\n\u2022 Develop and implement RAG pipelines, prompt engineering, context retrieval, agent orchestration, function/tool calling, and human approval workflows.\n\n\u2022 Design and develop reusable connectors, backend services, and APIs for seamless integration between enterprise systems.\n\n\u2022 Manage data mapping, synchronization, API limitations, integration failures, and transaction consistency.\n\n\u2022 Ensure secure and permission-based data access, credential management, audit trails, application reliability, and monitoring.\n\n\u2022 Lead technical discussions, architecture reviews, proof of concepts, and end-to-end production deployments.\n\n\u2022 Guide engineering teams, collaborate with business stakeholders, and drive technical decision-making.\n\n\u2022 Evaluate AI solution performance based on response accuracy, retrieval relevance, action execution, latency, cost, and business impact.\n\nRequired Skills & Experience\n\n\u2022 11\u201318 years of experience in software engineering, enterprise application integration, or solution architecture, with hands-on experience in AI/GenAI application development.\n\n\u2022 Strong architecture and integration experience with at least two enterprise platforms, preferably Salesforce and ServiceNow.\n\n\u2022 Good understanding of enterprise application data models, workflows, security frameworks, APIs, and customization capabilities.\n\n\u2022 Strong hands-on programming experience in Python and backend/API development.\n\n\u2022 Expertise in Generative AI, LLMs, Retrieval-Augmented Generation (RAG), Agentic AI, agent orchestration, and tool/function calling.\n\n\u2022 Experience working with context services, vector databases, knowledge graphs, and enterprise knowledge retrieval systems.\n\n\u2022 Strong understanding of REST/SOAP APIs, webhooks, event-driven architecture, middleware, OAuth 2.0, and Role-Based Access Control (RBAC).\n\n\u2022 Experience deploying scalable AI applications on Azure, AWS, or GCP.\n\n\u2022 Knowledge of containers, CI/CD pipelines, application monitoring, and production support.\n\n\u2022 Strong problem-solving, stakeholder management, communication, and technical leadership skills.\n\nMandatory Requirements\n\n\u2022 Candidates must be from product-based companies only.\n\n\u2022 Strong hands-on GenAI/LLM application development experience.\n\n\u2022 Enterprise integration experience with Salesforce, ServiceNow, or similar platforms.\n\n\u2022 Strong Python, RAG, Agentic AI, and API development expertise.\n\n\u2022 Immediate joiners or candidates with a maximum 30-day notice period.\n\n\u2022 Candidates must be based in Chennai or willing to relocate to Chennai.\n\n\n\n\n\u2026 more",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 11+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T12:58:42.274100+00:00",
+      "updated_at": "2026-12-16T12:58:42.274100+00:00"
     }
   ]
 };
