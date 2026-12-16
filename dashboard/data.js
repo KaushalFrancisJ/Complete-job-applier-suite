@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-16T09:10:40.433429+00:00",
+  "updated_at": "2026-12-16T09:33:43.293738+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -11313,7 +11313,7 @@ window.JOB_SUITE_DATA = {
       "location": "bengaluru, India",
       "salary_lpa": null,
       "jd_text": "",
-      "status": "MANUAL_QUEUE",
+      "status": "APPLIED",
       "route": "manual",
       "match_score": 88,
       "archetype": "GenAI / Agentic AI Engineer",
@@ -11339,9 +11339,9 @@ window.JOB_SUITE_DATA = {
       "outreach_message": "Hi [Name], I'm a Senior Associate GenAI Engineer building production RAG (40% accuracy lift, AWS Bedrock/PgVector), custom LLM-as-a-judge evals, and LangGraph/MCP agentic systems. Excited about Bosch's GenAI/Agentic AI Specialist role in Bengaluru and would love to connect!",
       "tailored_tex_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Bosch_GenAI_Agentic_AI_special_6780f4.tex",
       "tailored_pdf_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Bosch_GenAI_Agentic_AI_special_6780f4.pdf",
-      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "notes": "Marked applied via dashboard",
       "discovered_at": "2026-12-16T05:56:50.938780+00:00",
-      "updated_at": "2026-12-16T05:56:50.938780+00:00"
+      "updated_at": "2026-12-16T09:33:43.293543+00:00"
     },
     {
       "id": "6148cc178475fdff",
