@@ -1,7 +1,7 @@
 # Unified Job Suite Report — 2026-12-16
 
-- **Auto-Applied:** 71
-- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 40
+- **Auto-Applied:** 73
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 44
 
 ## Manual-Apply Queue
 - **[linkedin] Senior Agentic AI Application Developer** @ Persistent Systems (Match: 45/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4499978150/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Persistent_Systems_Senior_Agentic_AI_Applic_56cfc0.pdf`
@@ -44,3 +44,7 @@
 - **[ashby] Senior Software Engineer - Developer Tool & AI** @ CloudBees (Match: 74/100, HM: MODERATE_FIT 3/5) — [Job Link](https://jobs.ashbyhq.com/cloudbees/4361a1bf-a9ed-44e2-a181-41dd324d0f69) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_CloudBees_Senior_Software_Engineer_a05545.pdf`
 - **[ashby] AI Platform Engineer** @ Supabase (Match: 78/100, HM: MODERATE_FIT 4/5) — [Job Link](https://jobs.ashbyhq.com/supabase/3b5d54ca-741b-45ac-bd3f-31605a0d3541) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Supabase_AI_Platform_Engineer_47502b.pdf`
 - **[ashby] Storage Platform Engineer** @ Supabase (Match: 68/100, HM: STRETCH 3/5) — [Job Link](https://jobs.ashbyhq.com/supabase/463d8cd7-3092-44eb-b80e-8d21008e569e) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Supabase_Storage_Platform_Enginee_a98664.pdf`
+- **[ashby] Software Engineer - AI Tooling** @ Supabase (Match: 85/100, HM: STRONG_FIT 4/5) — [Job Link](https://jobs.ashbyhq.com/supabase/0055f731-cffa-4c74-9c00-8abfa579873d) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Supabase_Software_Engineer_AI_Too_e84be9.pdf`
+- **[career_page] AI Applied Engineer_3254** @ Allianz (Match: 82/100, HM: MODERATE_FIT 4/5) — [Job Link](https://careers.allianz.com/global/en/job/110612/AI-Applied-Engineer-3254) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Allianz_AI_Applied_Engineer_3254_32efee.pdf`
+- **[smartrecruiters] Full-Stack Automation Developer:** @ Bosch (Match: 72/100, HM: STRONG_FIT 4/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000167117062-full-stack-automation-developer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Full_Stack_Automation_De_4c1488.pdf`
+- **[smartrecruiters] GenAI/Agentic AI specialists** @ Bosch (Match: 85/100, HM: STRONG_FIT 4/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000166471249-genai-agentic-ai-specialists) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_GenAI_Agentic_AI_special_933991.pdf`
