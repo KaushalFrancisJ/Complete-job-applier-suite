@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-16T08:58:51.311242+00:00",
+  "updated_at": "2026-12-16T09:12:57.161732+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -12754,6 +12754,29 @@ window.JOB_SUITE_DATA = {
       "notes": "WAAS 5-per-7-days rolling quota exhausted.",
       "discovered_at": "2026-12-16T08:43:41.758665+00:00",
       "updated_at": "2026-12-16T08:43:41.759665+00:00"
+    },
+    {
+      "id": "a8091ccd1c796105",
+      "platform": "linkedin",
+      "title": "Engineering Lead",
+      "company": "Stoopa.AI",
+      "url": "https://www.linkedin.com/jobs/view/4502678942/",
+      "location": "Chennai (On-site)",
+      "salary_lpa": null,
+      "jd_text": "Engineering Lead\n\nCompany: Stoopa.AI\n\nEmployment type: Full-time\n\nLocation : Chennai\n\nExperience: Typically 8+ years of relevant software engineering experience, including technical leadership and delivery ownership\n\nAbout Stoopa.AI\n\nStoopa.AI builds TURI, a software platform for ports, terminals, and container logistics operations. TURI connects operational data, real-time visibility, configurable workflows, and decision intelligence to help customers coordinate operations and make better decisions.\n\nWe are looking for a hands-on engineering leader who can guide engineers, make sound architectural decisions, establish practical engineering standards, and take accountability for delivery and customer outcomes.\n\nAbout the role\n\nAs Engineering Lead, you will own technical direction and engineering delivery for your team. You will turn product priorities and customer requirements into clear designs, executable plans, and dependable releases.\n\nYou will remain actively involved in design, code reviews, implementation, and production troubleshooting while helping engineers deliver effectively. You will also serve as a primary technical contact for customers across the world, leading technical discussions, managing expectations, and ensuring that commitments are understood and followed through.\n\nOur technology includes Java, Spring Boot, React, TypeScript, Python, SQL databases, and Redis, deployed in cloud environments. Machine learning and agentic AI experience are significant advantages.\n\nWhat you will do\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Lead architecture and technical design across frontend applications, backend services, databases, integrations, and cloud infrastructure.\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Translate business goals and customer requirements into technical plans, milestones, estimates, and clear ownership.\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Take accountability for end-to-end delivery, from discovery and design through development, testing, deployment, customer acceptance, and production support.\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Coordinate engineering work, manage dependencies, remove blockers, and address delivery risks early.\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Work with product leadership and customers to agree priorities, clarify scope, and communicate trade-offs when requirements or timelines change.\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Establish and improve practical standards for architecture, coding, reviews, testing, security, documentation, CI/CD, and production monitoring.\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Guide and mentor engineers, delegate effectively, provide constructive feedback, and hold the team accountable for quality and commitments.\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Contribute code to critical or complex areas and help resolve difficult technical and production issues.\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Lead customer requirements workshops, technical demonstrations, integration discussions, and rollout planning across countries and time zones.\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Communicate progress, decisions, risks, and recovery plans clearly to customers and company leadership.\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Drive incident resolution and follow-up improvements that strengthen reliability and prevent recurring issues.\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Evaluate technologies thoughtfully, including ML and agentic AI approaches, and guide their use where they solve a clear product or customer need.\n\nWhat you bring\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Typically 8+ years of software engineering experience, including demonstrated experience leading engineers and delivering production software.\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Strong hands-on Java and Spring Boot expertise, with the ability to guide full stack development using React and TypeScript.\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Practical Python development experience.\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Strong SQL, relational database design, query optimization, and Redis caching experience.\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Experience designing maintainable systems, APIs, and integrations, with attention to security, reliability, and performance.\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Practical cloud architecture and deployment experience with AWS, GCP, or Azure.\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Experience with Docker, CI/CD, automated testing, monitoring, and production operations.\n\n\u00b7\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0A track re",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 8+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T09:12:57.129796+00:00",
+      "updated_at": "2026-12-16T09:12:57.129796+00:00"
     }
   ]
 };
