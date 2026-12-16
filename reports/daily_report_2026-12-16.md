@@ -1,7 +1,7 @@
 # Unified Job Suite Report — 2026-12-16
 
-- **Auto-Applied:** 80
-- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 62
+- **Auto-Applied:** 82
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 61
 
 ## Manual-Apply Queue
 - **[linkedin] Senior Agentic AI Application Developer** @ Persistent Systems (Match: 45/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4499978150/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Persistent_Systems_Senior_Agentic_AI_Applic_56cfc0.pdf`
@@ -55,7 +55,6 @@
 - **[smartrecruiters] Research Engineer – Neuro-Symbolic AI (Knowledge Graphs) & Multimodal Assistant Systems** @ Bosch (Match: 65/100, HM: STRETCH 3/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000162231579-research-engineer-neuro-symbolic-ai-knowledge-graphs-multimodal-assistant-systems) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Research_Engineer_Neuro__759157.pdf`
 - **[smartrecruiters] Gen AI Specialist** @ Bosch (Match: 80/100, HM: STRONG_FIT 4/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000161724733-gen-ai-specialist) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Gen_AI_Specialist_bc04cb.pdf`
 - **[smartrecruiters] Gen AI Specialist** @ Bosch (Match: 85/100, HM: STRONG_FIT 4/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000161725173-gen-ai-specialist) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Gen_AI_Specialist_36edad.pdf`
-- **[smartrecruiters] Gen AI Specialist** @ Bosch (Match: 82/100, HM: MODERATE_FIT 4/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000161066448-gen-ai-specialist) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Gen_AI_Specialist_6148cc.pdf`
 - **[smartrecruiters] Research Engineer – Generative AI and Computer Vision** @ Bosch (Match: 66/100, HM: STRETCH 3/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000155700095-research-engineer-generative-ai-and-computer-vision) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Research_Engineer_Genera_0d69e0.pdf`
 - **[smartrecruiters] AI & Cloud Consultant** @ Bosch (Match: 78/100, HM: MODERATE_FIT 4/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000155163279-ai-cloud-consultant) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_AI_Cloud_Consultant_c587f1.pdf`
 - **[smartrecruiters] Senior AI developer and Data Visualization exper** @ Bosch (Match: 65/100, HM: STRETCH 3/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000153226804-senior-ai-developer-and-data-visualization-exper) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Senior_AI_developer_and__76a7f0.pdf`

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:17:59.990597+00:00",
+  "updated_at": "2026-12-16T10:29:59.492176+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -12978,6 +12978,52 @@
       "notes": "",
       "discovered_at": "2026-12-16T10:14:50.131217+00:00",
       "updated_at": "2026-12-16T10:14:50.131217+00:00"
+    },
+    {
+      "id": "8addc9942b3702be",
+      "platform": "hirist",
+      "title": "Generative AI Engineer",
+      "company": "Tezo",
+      "url": "https://www.hirist.tech/j/tezo-generative-ai-engineer-1690082",
+      "location": "Hyderabad",
+      "salary_lpa": null,
+      "jd_text": "Generative AI Engineer at Tezo. Skills: 2 - 4 yrs, Hyderabad, 3.9, 75+ Reviews, Generative AI, Python, Machine Learning, LLM, RAG, Posted today",
+      "status": "APPLIED",
+      "route": "auto",
+      "match_score": 82,
+      "archetype": "Generative AI Engineer",
+      "reasoning": "Strong alignment with the core Generative AI, LLM, RAG, and Python requirements, backed by production RAG optimization, PgVector/AWS Bedrock pipelines, and LangGraph orchestration. The 1.5 YOE is slightly below the 2-4 years range, but accelerated promotion to Senior Associate and hands-on AI evaluation experience make this a high-fit role.",
+      "pitch_note": "As a Senior Associate specializing in Generative AI and RAG orchestration, I improved production RAG chatbot accuracy by 40% using metadata-aware embeddings in PgVector and AWS Bedrock. I also built an automated LLM-as-a-judge evaluation harness and multi-agent LangGraph workflows in Python. I am excited to bring this production GenAI engineering experience to Tezo's Generative AI Engineer role in Hyderabad.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "APPLIED",
+      "discovered_at": "2026-12-16T10:29:40.127599+00:00",
+      "updated_at": "2026-12-16T10:29:40.127599+00:00"
+    },
+    {
+      "id": "cedc716b71121531",
+      "platform": "wellfound",
+      "title": "Software Engineer",
+      "company": "Early Stage Startup",
+      "url": "https://wellfound.com/jobs/4686959-software-engineer",
+      "location": "Remote (India)",
+      "salary_lpa": null,
+      "jd_text": "Software Engineer at Early Stage Startup on Wellfound. Compensation: Competitive. Location: Remote (India).",
+      "status": "QUOTA_EXHAUSTED",
+      "route": "auto",
+      "match_score": 72,
+      "archetype": "Software Engineer",
+      "reasoning": "The Software Engineer role at an early-stage startup in Remote (India) aligns well with Kaushal's 1.5 YOE in fullstack development, cloud architecture, and GenAI systems. While the job description lacks specific tech stack details, his broad ownership of Next.js, Node.js, Python, and AWS makes him a strong generalist fit for an early-stage team.",
+      "pitch_note": "I am a Senior Associate Software Engineer with 1.5 years of experience owning end-to-end fullstack architecture using Next.js, Node.js, Python, and AWS. At Payday Suite, I architected event-driven cloud pipelines and improved production RAG accuracy by 40%, earning a promotion within my first year. I thrive in fast-paced environments where I can ship reliable features across the stack and would love to bring this ownership to your early-stage team.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "Daily limit (25) reached for wellfound.",
+      "discovered_at": "2026-12-16T10:29:59.462250+00:00",
+      "updated_at": "2026-12-16T10:29:59.462250+00:00"
     }
   ]
 }
