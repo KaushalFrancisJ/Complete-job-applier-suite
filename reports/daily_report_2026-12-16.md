@@ -1,6 +1,6 @@
 # Unified Job Suite Report — 2026-12-16
 
-- **Auto-Applied:** 78
+- **Auto-Applied:** 79
 - **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 63
 
 ## Manual-Apply Queue
@@ -53,7 +53,6 @@
 - **[smartrecruiters] Senior AI & Data Engineer** @ Bosch (Match: 70/100, HM: MODERATE_FIT 3/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000162671589-senior-ai-data-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Senior_AI_Data_Engineer_225d5e.pdf`
 - **[smartrecruiters] AI / ML and Generative AI research assistant** @ Bosch (Match: 78/100, HM: STRONG_FIT 4/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000162445000-ai-ml-and-generative-ai-research-assistant) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_AI_ML_and_Generative_AI__599b2c.pdf`
 - **[smartrecruiters] Research Engineer – Neuro-Symbolic AI (Knowledge Graphs) & Multimodal Assistant Systems** @ Bosch (Match: 65/100, HM: STRETCH 3/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000162231579-research-engineer-neuro-symbolic-ai-knowledge-graphs-multimodal-assistant-systems) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Research_Engineer_Neuro__759157.pdf`
-- **[smartrecruiters] AI & Backend Software Engineer – Intellectual Property Rights(Python / FastAPI / GenAI)** @ Bosch (Match: 90/100, HM: MODERATE_FIT 4/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000162220979-ai-backend-software-engineer-intellectual-property-rights-python-fastapi-genai) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_AI_Backend_Software_Engi_b34927.pdf`
 - **[smartrecruiters] Gen AI Specialist** @ Bosch (Match: 80/100, HM: STRONG_FIT 4/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000161724733-gen-ai-specialist) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Gen_AI_Specialist_bc04cb.pdf`
 - **[smartrecruiters] Gen AI Specialist** @ Bosch (Match: 85/100, HM: STRONG_FIT 4/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000161725173-gen-ai-specialist) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Gen_AI_Specialist_36edad.pdf`
 - **[smartrecruiters] GenAI/Agentic AI specialists** @ Bosch (Match: 88/100, HM: STRONG_FIT 4/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000161679689-genai-agentic-ai-specialists) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_GenAI_Agentic_AI_special_6780f4.pdf`
@@ -67,3 +66,4 @@
 - **[smartrecruiters] AI/ML Expert** @ Bosch (Match: 68/100, HM: MODERATE_FIT 3/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000139000108-ai-ml-expert) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_AI_ML_Expert_3b9c4c.pdf`
 - **[linkedin] Sr Gen AI Engineer - 5 years - Immediate Joiners** @ ResourceTree Global Services Pvt Ltd (Match: 65/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4501134262/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_ResourceTree_Global_Serv_Sr_Gen_AI_Engineer_5_yea_f8e374.pdf`
 - **[linkedin] AI Platform Engineering (B2B Integration)** @ Foundrings LLP (Match: 70/100, HM: MODERATE_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4502108014/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Foundrings_LLP_AI_Platform_Engineering__7c87bd.pdf`
+- **[linkedin] Generative AI Engineer** @ Scoutit (Match: 90/100, HM: STRONG_FIT 5/5) — [Job Link](https://www.linkedin.com/jobs/view/4501896888/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Scoutit_Generative_AI_Engineer_988f7a.pdf`
