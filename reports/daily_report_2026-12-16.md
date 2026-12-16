@@ -1,7 +1,7 @@
 # Unified Job Suite Report — 2026-12-16
 
-- **Auto-Applied:** 62
-- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 24
+- **Auto-Applied:** 71
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 34
 
 ## Manual-Apply Queue
 - **[linkedin] Senior Agentic AI Application Developer** @ Persistent Systems (Match: 45/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4499978150/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Persistent_Systems_Senior_Agentic_AI_Applic_56cfc0.pdf`
@@ -28,3 +28,13 @@
 - **[linkedin] AI ML | GenAI | DS** @ l (Match: 68/100, HM: MODERATE_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4501499738/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_l_AI_ML_GenAI_DS_bcb81c.pdf`
 - **[linkedin] Engr III Cslt-Data Science** @ Verizon (Match: 75/100, HM: MODERATE_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4502652698/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Verizon_Engr_III_Cslt_Data_Scien_755aa3.pdf`
 - **[linkedin] Tech S and T-AI Engineer-ISR-Senior-GDSF02** @ EY (Match: 84/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4503007194/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_EY_Tech_S_and_T_AI_Engineer_230256.pdf`
+- **[wellfound] AI Engineer** @ Early Stage Startup (Match: 82/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/4597658-ai-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_AI_Engineer_1de055.pdf`
+- **[wellfound] Software Engineer** @ Early Stage Startup (Match: 72/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/4878930-software-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_Software_Engineer_7763b5.pdf`
+- **[wellfound] Software Engineer** @ Early Stage Startup (Match: 70/100, HM: STRONG_FIT 5/5) — [Job Link](https://wellfound.com/jobs/5243205-software-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_Software_Engineer_db0cb5.pdf`
+- **[wellfound] Senior Software Engineer** @ Early Stage Startup (Match: 65/100, HM: MODERATE_FIT 3/5) — [Job Link](https://wellfound.com/jobs/5268079-senior-software-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_Senior_Software_Engineer_e5c55b.pdf`
+- **[wellfound] Software Engineer** @ Early Stage Startup (Match: 75/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/4890545-software-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_Software_Engineer_651564.pdf`
+- **[wellfound] Founding Engineer** @ Early Stage Startup (Match: 72/100, HM: MODERATE_FIT 4/5) — [Job Link](https://wellfound.com/jobs/4664429-founding-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\templates\resume_base.pdf`
+- **[wellfound] Software Engineer** @ Early Stage Startup (Match: 75/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/5081971-software-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_Software_Engineer_de6c2e.pdf`
+- **[wellfound] Software Engineer, ManufexOS** @ Early Stage Startup (Match: 72/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/5199979-software-engineer-manufexos) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_Software_Engineer_Manufe_0bd4de.pdf`
+- **[wellfound] Junior Software Engineer** @ Early Stage Startup (Match: 72/100, HM: STRONG_FIT 5/5) — [Job Link](https://wellfound.com/jobs/4686959-junior-software-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_Junior_Software_Engineer_2a8ac5.pdf`
+- **[wellfound] Senior Software Engineer, AeroParker** @ Early Stage Startup (Match: 62/100, HM: MODERATE_FIT 3/5) — [Job Link](https://wellfound.com/jobs/4301859-senior-software-engineer-aeroparker) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_Senior_Software_Engineer_e94b91.pdf`
