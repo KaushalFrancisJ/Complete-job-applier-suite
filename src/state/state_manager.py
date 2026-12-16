@@ -55,6 +55,39 @@ _GIT_SYNC_LOCK = threading.Lock()
 _LAST_GIT_SYNC_TS = 0.0
 
 
+def _merge_remote_state_json(remote: str, branch: str) -> bool:
+    """Merge remote state/applications.json with local file, preserving APPLIED and newer records."""
+    state_path = ROOT_DIR / "state" / "applications.json"
+    dash_path = ROOT_DIR / "dashboard" / "data.js"
+    try:
+        raw_rem = subprocess.check_output(
+            ["git", "show", f"{remote}/{branch}:state/applications.json"],
+            cwd=str(ROOT_DIR),
+            text=True,
+            encoding="utf-8",
+            timeout=15,
+        )
+        rem_apps = json.loads(raw_rem).get("applications", [])
+        rem_map = {r["id"]: r for r in rem_apps if isinstance(r, dict) and r.get("id")}
+        loc_data = json.loads(state_path.read_text(encoding="utf-8")) if state_path.exists() else {}
+        loc_apps = loc_data.get("applications", [])
+        loc_map = {r["id"]: r for r in loc_apps if isinstance(r, dict) and r.get("id")}
+        for k, v in rem_map.items():
+            cur = loc_map.get(k)
+            if cur is None or (
+                cur.get("status") != "APPLIED"
+                and (v.get("status") == "APPLIED" or v.get("updated_at", "") > cur.get("updated_at", ""))
+            ):
+                loc_map[k] = v
+        payload = {"updated_at": datetime.now(timezone.utc).isoformat(), "applications": list(loc_map.values())}
+        state_path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+        dash_path.write_text(f"window.JOB_SUITE_DATA = {json.dumps(payload, indent=2)};\n", encoding="utf-8")
+        return True
+    except Exception as exc:
+        logger.warning("JSON state merge failed: %s", exc)
+        return False
+
+
 def git_sync_on_dashboard_update(min_interval_sec: int = 0) -> None:
     """Post-save hook: commits & pushes state/applications.json, dashboard/data.js, and reports/ to origin."""
     global _LAST_GIT_SYNC_TS
@@ -128,7 +161,38 @@ def git_sync_on_dashboard_update(min_interval_sec: int = 0) -> None:
                         logger.warning("Dashboard hook git push retry failed: %s", (retry.stderr or "").strip())
                 else:
                     subprocess.run(["git", "rebase", "--abort"], cwd=str(ROOT_DIR), check=False, capture_output=True)
-                    logger.warning("Dashboard hook git pull --rebase failed: %s", (pull.stderr or "").strip())
+                    logger.warning("Dashboard hook git pull --rebase conflicted; merging remote JSON state...")
+                    if _merge_remote_state_json(remote, branch):
+                        subprocess.run(["git", "add", *paths], cwd=str(ROOT_DIR), check=False, capture_output=True)
+                        subprocess.run(
+                            ["git", "commit", "-m", f"chore: merge remote dashboard state ({ts})"],
+                            cwd=str(ROOT_DIR),
+                            check=False,
+                            capture_output=True,
+                        )
+                        m = subprocess.run(
+                            ["git", "merge", "-X", "ours", "--no-edit", f"{remote}/{branch}"],
+                            cwd=str(ROOT_DIR),
+                            check=False,
+                            capture_output=True,
+                            text=True,
+                            timeout=30,
+                        )
+                        if m.returncode == 0:
+                            retry2 = subprocess.run(
+                                ["git", "push", remote, branch],
+                                cwd=str(ROOT_DIR),
+                                check=False,
+                                capture_output=True,
+                                text=True,
+                                timeout=30,
+                            )
+                            if retry2.returncode == 0:
+                                logger.info("Dashboard hook synced state to %s/%s after JSON merge.", remote, branch)
+                            else:
+                                logger.warning("Dashboard hook push after merge failed: %s", (retry2.stderr or "").strip())
+                        else:
+                            logger.warning("Dashboard hook merge -X ours failed: %s", (m.stderr or "").strip())
         except Exception as exc:
             logger.warning("Dashboard hook git sync error: %s", exc)
         finally:
@@ -209,8 +273,33 @@ class StateManager:
             )
             if pull.returncode != 0:
                 subprocess.run(["git", "rebase", "--abort"], cwd=str(ROOT_DIR), check=False, capture_output=True)
-                logger.warning("Pre-sweep git pull --rebase failed: %s", (pull.stderr or "").strip())
-                return False
+                logger.warning("Pre-sweep git pull --rebase conflicted; merging remote JSON state...")
+                if _merge_remote_state_json(remote, branch):
+                    subprocess.run(
+                        ["git", "add", "state/applications.json", "dashboard/data.js"],
+                        cwd=str(ROOT_DIR),
+                        check=False,
+                        capture_output=True,
+                    )
+                    subprocess.run(
+                        ["git", "commit", "-m", "chore: merge remote dashboard state"],
+                        cwd=str(ROOT_DIR),
+                        check=False,
+                        capture_output=True,
+                    )
+                    m = subprocess.run(
+                        ["git", "merge", "-X", "ours", "--no-edit", f"{remote}/{branch}"],
+                        cwd=str(ROOT_DIR),
+                        check=False,
+                        capture_output=True,
+                        text=True,
+                        timeout=30,
+                    )
+                    if m.returncode != 0:
+                        logger.warning("Pre-sweep merge -X ours failed: %s", (m.stderr or "").strip())
+                        return False
+                else:
+                    return False
 
             # Reload pulled state/applications.json and merge with any newer local records
             self.records = {}
