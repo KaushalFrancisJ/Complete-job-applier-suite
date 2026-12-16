@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-16T12:07:34.488653+00:00",
+  "updated_at": "2026-12-16T12:20:56.234013+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -13518,6 +13518,29 @@ window.JOB_SUITE_DATA = {
       "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
       "discovered_at": "2026-12-16T12:07:34.441720+00:00",
       "updated_at": "2026-12-16T12:07:34.441720+00:00"
+    },
+    {
+      "id": "3e84f80bc8947fa8",
+      "platform": "hirist",
+      "title": "Junior React Native Developer",
+      "company": "Quanteon Solutions",
+      "url": "https://www.hirist.tech/j/quanteon-solutions-junior-react-native-developer-1690138",
+      "location": "Hyderabad",
+      "salary_lpa": null,
+      "jd_text": "Junior React Native Developer at Quanteon Solutions. Skills: 2 - 3 yrs, 10-20 LPA, Hyderabad, 4.2, 28+ Reviews, Android, React Native, Javascript, TypeScript, iOS, Posted today",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 35,
+      "archetype": "Mobile Developer (React Native)",
+      "reasoning": "The role is strictly focused on mobile development (React Native, Android, iOS) with 2-3 years of experience, whereas the candidate's 1.5 YOE background is in Fullstack web (Next.js/Node.js) and GenAI/RAG engineering with no listed mobile experience.",
+      "pitch_note": "I am a Senior Associate Software Engineer with strong expertise in TypeScript, JavaScript, and fullstack architecture using Next.js and Node.js. While my recent production experience has centered on fullstack web and Generative AI systems, my deep foundation in React-based ecosystems enables me to ramp up quickly on React Native workflows. I would welcome the opportunity to bring my fast-paced delivery and engineering ownership to Quanteon Solutions.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-16T12:20:56.202559+00:00",
+      "updated_at": "2026-12-16T12:20:56.202559+00:00"
     }
   ]
 };
