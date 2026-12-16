@@ -1,0 +1,14 @@
+# Unified Job Suite Report — 2026-12-16
+
+- **Auto-Applied:** 41
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 8
+
+## Manual-Apply Queue
+- **[linkedin] Senior Agentic AI Application Developer** @ Persistent Systems (Match: 45/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4499978150/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Persistent_Systems_Senior_Agentic_AI_Applic_56cfc0.pdf`
+- **[wellfound] Junior Full-Stack Engineer** @ MaxHome.ai (Match: 88/100, HM: STRONG_FIT 5/5) — [Job Link](https://wellfound.com/jobs/4718598-junior-full-stack-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_MaxHome_ai_Junior_Full_Stack_Engine_ab261a.pdf`
+- **[cutshort] Full Stack Engineer (Python + React.js/Next.js)** @ NeoGenCode Technologies Pvt Ltd (Match: 78/100, HM: MODERATE_FIT 3/5) — [Job Link](https://cutshort.io/job/Full-Stack-Engineer-Python-React-js-Next-js-Bengaluru-Bangalore-NeoGenCode-Technologies-Pvt-Ltd-kCjuPWyd) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_NeoGenCode_Technologies__Full_Stack_Engineer_Pyth_4d11a2.pdf`
+- **[cutshort] Full-stack Engineer** @ Mako IT Lab Private Limited (Match: 85/100, HM: STRONG_FIT 4/5) — [Job Link](https://cutshort.io/job/Full-stack-Engineer-Chennai-Mako-IT-Lab-Private-Limited-BhDgg7RX) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Mako_IT_Lab_Private_Limi_Full_stack_Engineer_53b6ef.pdf`
+- **[cutshort] Backend Developer** @ MathonGo (Match: 82/100, HM: MODERATE_FIT 4/5) — [Job Link](https://cutshort.io/job/Backend-Developer-Bengaluru-Bangalore-MathonGo-8fWS2osN) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_MathonGo_Backend_Developer_cfc0c3.pdf`
+- **[cutshort] Fullstack Mobile Engineer (React Native + NodeJS)** @ SuperKalam (Match: 75/100, HM: MODERATE_FIT 4/5) — [Job Link](https://cutshort.io/job/Fullstack-Mobile-Engineer-React-Native-NodeJS-Bengaluru-Bangalore-superkalam-pkgHbFfX) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_SuperKalam_Fullstack_Mobile_Enginee_3d1732.pdf`
+- **[instahyre] Full Stack Developer** @ PivotX Advisors (Match: 84/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.instahyre.com/candidate/opportunities/?matching=true) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_PivotX_Advisors_Full_Stack_Developer_265ea3.pdf`
+- **[hirist] LLM** @ Senior ML Engineer (Match: 65/100, HM: MODERATE_FIT 3/5) — [Job Link](https://www.hirist.tech/j/senior-ml-engineer-llm-1689171) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Senior_ML_Engineer_LLM_cd3b0a.pdf`
