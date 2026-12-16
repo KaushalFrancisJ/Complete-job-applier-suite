@@ -1,7 +1,7 @@
 # Unified Job Suite Report — 2026-12-16
 
-- **Auto-Applied:** 50
-- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 14
+- **Auto-Applied:** 62
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 24
 
 ## Manual-Apply Queue
 - **[linkedin] Senior Agentic AI Application Developer** @ Persistent Systems (Match: 45/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4499978150/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Persistent_Systems_Senior_Agentic_AI_Applic_56cfc0.pdf`
@@ -18,3 +18,13 @@
 - **[wellfound] Software Development Engineer (SDE)** @ In officeBengaluru₹8L – ₹16L • 0.0% – 0.1% (Match: 70/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/936512-ai-sde) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_In_officeBengaluru_8L_16_Software_Development_Eng_c75dce.pdf`
 - **[linkedin] Generative AI Engineer** @ Scoutit (Match: 92/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4501458480/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Scoutit_Generative_AI_Engineer_799d2c.pdf`
 - **[linkedin] E T Consultant (AI Solutions Engineer) - req39805** @ The World Bank Group (Match: 82/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4503011094/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_The_World_Bank_Group_E_T_Consultant_AI_Soluti_45b1ea.pdf`
+- **[wellfound] AI Engineer** @ Early Stage Startup (Match: 82/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/4299539-ai-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_AI_Engineer_79cfc8.pdf`
+- **[wellfound] AI Engineer** @ Early Stage Startup (Match: 80/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/5062654-ai-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_AI_Engineer_6e395d.pdf`
+- **[wellfound] AI Engineer, Agents** @ Early Stage Startup (Match: 88/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/5199965-ai-engineer-agents) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_AI_Engineer_Agents_fa0c00.pdf`
+- **[wellfound] AI Forward Deployed Engineer (AI FDE)** @ Early Stage Startup (Match: 85/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/4851930-ai-forward-deployed-engineer-ai-fde) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_AI_Forward_Deployed_Engi_33bc89.pdf`
+- **[wellfound] AI Engineer** @ Early Stage Startup (Match: 78/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/4587492-ai-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_AI_Engineer_b19c7a.pdf`
+- **[wellfound] AI Engineer** @ Early Stage Startup (Match: 80/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/4901349-ai-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_AI_Engineer_28da90.pdf`
+- **[wellfound] Full-Stack AI Engineer** @ Early Stage Startup (Match: 90/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/5245205-full-stack-ai-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_Full_Stack_AI_Engineer_a0674b.pdf`
+- **[linkedin] AI ML | GenAI | DS** @ l (Match: 68/100, HM: MODERATE_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4501499738/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_l_AI_ML_GenAI_DS_bcb81c.pdf`
+- **[linkedin] Engr III Cslt-Data Science** @ Verizon (Match: 75/100, HM: MODERATE_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4502652698/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Verizon_Engr_III_Cslt_Data_Scien_755aa3.pdf`
+- **[linkedin] Tech S and T-AI Engineer-ISR-Senior-GDSF02** @ EY (Match: 84/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4503007194/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_EY_Tech_S_and_T_AI_Engineer_230256.pdf`
