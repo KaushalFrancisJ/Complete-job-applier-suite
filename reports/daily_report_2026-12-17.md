@@ -1,7 +1,7 @@
 # Unified Job Suite Report — 2026-12-17
 
 - **Auto-Applied:** 85
-- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 138
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 139
 
 ## Manual-Apply Queue
 - **[linkedin] Senior Agentic AI Application Developer** @ Persistent Systems (Match: 45/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4499978150/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Persistent_Systems_Senior_Agentic_AI_Applic_56cfc0.pdf`
@@ -143,3 +143,4 @@
 - **[career_page] Associate AI Engineer** @ Aaptatt (Match: 85/100, HM: STRONG_FIT 5/5) — [Job Link](https://internshala.com/job/detail/fresher-remote-associate-ai-engineer-job-at-aaptatt1797395763) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Aaptatt_Associate_AI_Engineer_116a2e.pdf`
 - **[linkedin] 3 company alumni work here** @ Posted 19 hours ago
 19 hours ago (Match: 75/100, HM: MODERATE_FIT 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4502156285/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Posted_19_hours_ago_19_h_3_company_alumni_work_he_1d05b3.pdf`
+- **[linkedin] Full Stack Software Engineer** @ VIAVI Solutions (Match: 68/100, HM: MODERATE_FIT 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4502354821/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_VIAVI_Solutions_Full_Stack_Software_Engi_ac7890.pdf`

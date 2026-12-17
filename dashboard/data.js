@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-17T10:24:09.109552+00:00",
+  "updated_at": "2026-12-17T10:37:46.353270+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -17326,6 +17326,46 @@ window.JOB_SUITE_DATA = {
       "notes": "",
       "discovered_at": "2026-12-17T10:24:09.054736+00:00",
       "updated_at": "2026-12-17T10:24:09.054756+00:00"
+    },
+    {
+      "id": "ac7890b2460ba1f3",
+      "platform": "linkedin",
+      "title": "Full Stack Software Engineer",
+      "company": "VIAVI Solutions",
+      "url": "https://www.linkedin.com/jobs/view/4502354821/",
+      "location": "Chennai",
+      "salary_lpa": null,
+      "jd_text": "Overview\n\nWe are looking for a hands-on Technical Lead with strong experience in building and delivering scalable data engineering and Agentic AI solutions on Azure cloud. The ideal candidate will lead a team of AI and data engineers, translate business requirements into detailed technical implementation plans (LLDs), and deliver accurate, reliable, and production-ready data products in a fast-paced and high-pressure environment. This role requires excellent command of cloud-native engineering practices, strong problem-solving skills, and the ability to work collaboratively with cross-geo stakeholders following agile delivery methodologies.\n\nResponsibilities\n\n\nWork in a multidisciplinary Data & AI team to deliver AI\u2011driven solutions for multiple business brands and domains.\nDesign, build, and deploy end\u2011to\u2011end AI solutions, with a strong focus on Generative AI, Agentic AI, and scalable AI pipelines.\nDevelop AI applications using modern frameworks and technologies such as Azure AI Foundry, Azure OpenAI, LangChain, vector databases, and fine\u2011tuned LLMs.\nTranslating business needs into concrete AI solutions in close collaboration with internal business partners and IT teams.\nAct as a bridge between technical AI capabilities and practical business requirements, ensuring measurable business value.\nIdentify and propose new AI opportunities, including intelligent assistants, automated workflows, RAG solutions, and AI agents.\nCome up with architectural framework for a wide range of AI use cases, including search, recommendation systems, document and language processing, and autonomous agents at scale.\nStay up to date with emerging AI trends and technologies and actively share knowledge to strengthen the organization\u2019s AI maturity\n\n\n\nRequirements\n\n\nStrong professional Python & PySpark experience (production grade code, tests, CI/CD, packaging)\nAzure stack - storage, compute, transformation, processing, data engineering and generative AI services\nSolid software architecture skills, be able to design maintainable and modular systems\nComfortable to work with APIs, async code, integrate 3rd party services and tools and collaborate with various external teams\nPractical experience building multi-step or multi-agent systems with a framework such as LangChain, LangGraph, Semantic Kernel, AutoGen/AG2, CrewAI, or an equivalent custom orchestration layer\nSolid understanding of tool/function calling, structured output, and how to design reliable agent-to-tool interfaces\nExperience with prompt engineering: versioning prompts, testing them systematically, understanding failure modes (hallucination, tool misuse, context loss) and mitigating them\nWorking knowledge of context management techniques (chunking, RAG, memory strategies) and their trade-offs \u2014 not necessarily building embeddings/vector infra from scratch, but knowing when and how to use it\nExperience setting up or using LLM observability tooling (e.g. LangSmith, Langfuse, OpenTelemetry-based tracing, Arize, or in-house equivalents) to debug agent runs in production\nExperience designing or running evaluation frameworks for LLM/agent output quality (e.g. LLM-as-judge, golden datasets, regression suites, automated scoring)\nAwareness of cost/latency trade-offs between models and how to design systems that use the right model for the right step\nComfortable reading model provider docs/API changes (OpenAI, Azure OpenAI, Anthropic, etc.) and adapting the system accordingly\n\u2026 more",
+      "status": "MANUAL_QUEUE",
+      "route": "manual",
+      "match_score": 68,
+      "archetype": "GenAI & Agentic AI Engineer",
+      "reasoning": "Strong technical alignment on Python, LangChain/LangGraph multi-agent orchestration, RAG, structured outputs, and LLM-as-judge evaluation, though the JD's Technical Lead scope, Azure stack, and PySpark requirements exceed the candidate's 1.5 YOE AWS-focused background.",
+      "pitch_note": "I am a Senior Associate Software Engineer specializing in production GenAI, RAG pipelines, and multi-agent orchestration with Python, LangGraph, and LangChain. At Payday Suite, I improved RAG accuracy by 40% using metadata-aware PgVector indexing and built an automated LLM-as-a-judge evaluation harness, alongside architecting a LangGraph multi-agent system with structured Pydantic outputs. While my cloud experience is primarily on AWS, my strong foundation in async Python, agentic workflows, and end-to-end delivery equips me to ramp up quickly on VIAVI Solutions' Azure AI stack.",
+      "hiring_manager_audit": {
+        "verdict": "MODERATE_FIT",
+        "audit_score": 3,
+        "key_selling_points": [
+          "Hands-on Agentic AI & Orchestration: Built multi-agent LangGraph/LangChain workflows with structured Pydantic outputs, MCP tool-calling, and fault-tolerant async streaming.",
+          "LLM Evaluation & RAG Rigor: Engineered a custom LLM-as-a-judge evaluation harness (Faithfulness & Answer Relevancy) and boosted production RAG accuracy by 40% via metadata-aware PgVector indexing.",
+          "Full-Cycle Architectural Ownership: Promoted to Senior Associate within 1 year; owned end-to-end module architecture, event-driven cloud pipelines, and enterprise document ingestion.",
+          "Multi-Provider & Cost/Latency Awareness: Practical experience adapting across AWS Bedrock, Groq, and NVIDIA NIM APIs with custom BaseChatModel adapters."
+        ],
+        "gaps_to_address": [
+          "Azure & PySpark Stack: Experience is centered on AWS (Bedrock, SQS, Lambda) and SQL/PgVector rather than Azure AI Foundry, Azure OpenAI, and PySpark.",
+          "Technical Lead Scope: ~1.5+ years of experience with strong individual ownership, but lacks explicit evidence of leading a team of AI/data engineers or authoring formal LLDs.",
+          "LLM Observability & CI/CD: No explicit mention of production tracing tools (LangSmith, Langfuse, OpenTelemetry) or Python packaging/CI/CD test suites."
+        ],
+        "tailoring_instructions": "1. Summary: Position yourself as a Software Engineer & AI Systems Builder specializing in Agentic AI, RAG, and production LLM evaluation, emphasizing ownership and translating requirements into scalable architectures. 2. Experience: Highlight async/event-driven architecture, structured JSON LLM-as-a-judge evaluation, and API/schema design; frame cloud and vector DB skills as transferable to Azure/enterprise data stacks. 3. Projects: Feature the Multi-Agent Job Search Suite (LangGraph, LangChain, Pydantic structured outputs) and NVIDIA NIM Coding Agent (MCP tool-calling, async streaming) to directly mirror the JD's multi-agent and tool-interface requirements. 4. Skills: Surface Python, LangGraph, LangChain, Vector DBs, Structured Outputs, and Async APIs at the top.",
+        "outreach_target": "AI & Data Engineering Lead / Hiring Manager at VIAVI Solutions",
+        "outreach_message": "Hi [Name], I noticed VIAVI's opening in Chennai. I've built production RAG (+40% accuracy), custom LLM-as-a-judge evals, and LangGraph multi-agent systems with MCP & structured outputs. Would love to connect and share how my hands-on Agentic AI experience fits your team!"
+      },
+      "outreach_message": "Hi [Name], I noticed VIAVI's opening in Chennai. I've built production RAG (+40% accuracy), custom LLM-as-a-judge evals, and LangGraph multi-agent systems with MCP & structured outputs. Would love to connect and share how my hands-on Agentic AI experience fits your team!",
+      "tailored_tex_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_VIAVI_Solutions_Full_Stack_Software_Engi_ac7890.tex",
+      "tailored_pdf_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_VIAVI_Solutions_Full_Stack_Software_Engi_ac7890.pdf",
+      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "discovered_at": "2026-12-17T10:37:46.296388+00:00",
+      "updated_at": "2026-12-17T10:37:46.296428+00:00"
     }
   ]
 };
