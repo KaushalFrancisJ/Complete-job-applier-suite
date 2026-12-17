@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-17T16:39:23.439512+00:00",
+  "updated_at": "2026-12-17T16:46:29.799613+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -17135,7 +17135,7 @@ window.JOB_SUITE_DATA = {
       "location": "\u00b7",
       "salary_lpa": null,
       "jd_text": "GCL: D2Introduction to role:\n\nAre you ready to build cloud-native products that accelerate antibody discovery and help bring medicines to patients faster! Join us to turn advanced data and AI into real-world impact by designing end-to-end solutions scientists love to use.\n\nYou will be part of a global, high-calibre team of software, data, and MLOps engineers, architects, product leaders, and scientists building an Augmented Biologics Discovery Platform. You will shape the experience and the architecture, turning complex scientific workflows into intuitive, production-grade software that shortens the path from idea to clinical candidate.\n\nWorking side by side with product, design and scientific users, you will create scalable services, data products and applications in the cloud. How would you design a cohesive, delightful experience that researchers choose every day because it makes their work faster, clearer and more insightful?\n\nAccountabilities\n\n\nFull-Stack Solution Design: Own the design and implementation of scalable, cloud-native applications that meet scientists\u2019 requirements end to end.\nAI/ML Data Products: Deliver production-grade data products that enable and accelerate AI/ML use cases in discovery.\nProduct and UX Innovation: Build novel features that solve long-standing drug discovery problems with experiences that feel seamless and unified.\nCross-Functional Collaboration: Work closely with product, design, data science, and scientific teams to build cutting-edge services and user journeys.\nArchitecture and Data Models: Propose and implement changes to data models, core architecture, and the codebase to improve quality and velocity.\nFull-Stack Delivery: Contribute across all layers of the stack, even where you are less experienced, to move the product forward.\nAgile Ways of Working: Advance modern, agile software practices and help foster a vibrant engineering culture.\nPlatform Reliability: Plan, implement and support core infrastructure to improve scalability, reliability, performance, and availability.\nEngineering Excellence: Champion rigorous practices including code reviews, automated testing, logging, monitoring, and alerting.\nLearning and Mentorship: Stay on top of tech trends, experiment, engage with internal and external communities, and mentor peers.\nCritical Problem Solving: Apply structured analysis and sound judgment to propose robust solutions to engineering challenges. \n\n\nEssential Skills/Experience\n\n\nExperience in designing end-to-end full stack software in cloud\nDeep expertise in Java and Python. Additionally, expertise in other programming languages like C++, Node.js will be advantageous\nExperience in at least one major web development framework from Spring, Flask, Django, and beyond\nStrong front end skills with one of the major front end frameworks from React, Angular or Vue.js\nAdditional front-end skills in CSS as well as some related CSS framework like Bootstrap\nExperience working with relational and/or NoSQL databases and knowledge of query optimization techniques\nProficiency in Linux environments\nDemonstrable high proficiency in data structures and design patterns, as well as associated antipatterns. Be able to defend, compare, and contrast these decisions\nDemonstrable abilities with the coding best practices including testing, code review, and version control\nCI/CD experience with some automation tooling like Jenkins, TravisCI, Github actions, etc.\nExperience of data analysis \u2013 profiling, investigating, interpreting, and documenting data structures\nExcellent teamworking, verbal, and written communication skills\nExperience with Docker and Kubernetes \n\n\nDesirable Skills/Experience\n\n\nFamiliarity with Computational Biology/Bioinformatics concepts\nBasic understanding of Machine Learning concepts and MLOps\nExperience in microservice architecture\nExperience with message queuing (RabbitMQ, SQS, etc.)\nExperience with GitOps for Kubernetes \n\n\nWhy AstraZeneca\n\nHere you will join a fast-moving, digitally ",
-      "status": "MANUAL_QUEUE",
+      "status": "APPLIED",
       "route": "manual",
       "match_score": 75,
       "archetype": "Fullstack AI Engineer",
@@ -17162,9 +17162,9 @@ window.JOB_SUITE_DATA = {
       "outreach_message": "Hi [Name], I'm a Full-Stack & AI Engineer (Python, React/Next.js, AWS) building production RAG data pipelines and event-driven cloud services. Excited by your Augmented Biologics Discovery Platform role\u2014would love to connect and learn more about the team!",
       "tailored_tex_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Posted_19_hours_ago_19_h_3_company_alumni_work_he_1d05b3.tex",
       "tailored_pdf_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Posted_19_hours_ago_19_h_3_company_alumni_work_he_1d05b3.pdf",
-      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "notes": "Marked applied via dashboard",
       "discovered_at": "2026-12-17T09:29:17.337357+00:00",
-      "updated_at": "2026-12-17T09:29:17.337366+00:00"
+      "updated_at": "2026-12-17T16:46:29.799613+00:00"
     },
     {
       "id": "cf710c88c185f822",
