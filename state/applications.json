@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:56:34.836183+00:00",
+  "updated_at": "2026-12-17T10:10:59.861092+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -17280,6 +17280,29 @@
       "notes": "",
       "discovered_at": "2026-12-17T09:42:44.331282+00:00",
       "updated_at": "2026-12-17T09:42:44.331289+00:00"
+    },
+    {
+      "id": "b30d9d60471800a2",
+      "platform": "linkedin",
+      "title": "Junior Engineer",
+      "company": "Valeo",
+      "url": "https://www.linkedin.com/jobs/view/4403766308/",
+      "location": "Chennai",
+      "salary_lpa": null,
+      "jd_text": "Responsibilities\n\n\nCreate and maintain optimal data pipeline architecture\nAssist with assembling large, complex data sets that meet functional / non-functional\n business requirements.\nIdentify, design, and implement internal process improvements: automating manual processes, optimizing data delivery, re-designing infrastructure for greater scalability, etc.\nBuild the infrastructure required for optimal extraction, transformation, and loading of data from a wide variety of data sources and technologies eg. GCP.\nWork with and manage datasets both internal and external, with details of licensing,\n annotation format, classes/tasks, etc.\nWork with stakeholders including the Function owner, architects, Leads, Product, Data and Design teams to assist with data-related technical issues and support their data infrastructure needs.\nWork with data and analytics team to strive for greater functionality in our data systems.\nBuild, grow and retain talent, providing technical leadership and direction\nSupport for robust ML & CI /CD pipelines automation\n\n\nSkills\n\n\nProgramming: Python, Pytorch\nMachine Learning: Classification, regression, clustering, CNNs and RNNs\nExperience building and optimizing \u2018big data\u2019 data pipelines, architectures and data sets\nManipulating, processing and extracting value from large disconnected datasets.\nWorking knowledge of message queuing, stream processing, and highly scalable \u2018big data\u2019 data stores.\nExperience in cloud Automation (GCP/Azure/AWS)\nExperience with use of software design patterns and data structures\nExpertise in python programming and good coding practices\nExcellent analysis & trouble-shooting skills using a structured documented approach\nExcellent communication skills, both written and verbal\nStrong experience in capitalising knowledge & best practices through creation and/or updating of standard\nStrong experience in training and mentoring team members\nConfident, articulate, self-motivated, determined & energetic\nSelf-starter, motivated individual who can work fully autonomously",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 48,
+      "archetype": "Data / ML Infrastructure Engineer",
+      "reasoning": "This role focuses heavily on big data ETL pipelines, dataset annotation management, and classical/deep learning (PyTorch, CNNs, RNNs) on GCP rather than GenAI/RAG, Fullstack, or Backend SWE. While the candidate has Python, AWS SQS, and document ingestion pipeline experience, they lack the core PyTorch, CNN/RNN, and big data engineering background required.",
+      "pitch_note": "I am a Senior Associate Software Engineer with 1.5 years of experience building scalable Python data ingestion pipelines, event-driven AWS SQS/Lambda architectures, and production AI systems. At Payday Suite, I engineered metadata-aware document chunking pipelines and automated evaluation harnesses, demonstrating strong ownership of end-to-end data reliability and cloud automation. I am eager to bring my Python engineering and cloud infrastructure skills to Valeo's data and ML pipeline initiatives.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-17T10:10:59.818910+00:00",
+      "updated_at": "2026-12-17T10:10:59.818939+00:00"
     }
   ]
 }
