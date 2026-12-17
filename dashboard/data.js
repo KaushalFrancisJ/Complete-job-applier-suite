@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-17T12:59:26.558256+00:00",
+  "updated_at": "2026-12-17T16:39:23.439512+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -17461,7 +17461,7 @@ window.JOB_SUITE_DATA = {
       "location": "Chennai",
       "salary_lpa": null,
       "jd_text": "Company Description\n\nAbout Hitachi Solutions India Pvt Ltd:\n\nHitachi Solutions, Ltd., headquartered in Tokyo, Japan, is a core member of Information & Telecommunication Systems Company of Hitachi Group and a recognized leader in delivering proven business and IT strategies and solutions to companies across many industries. The company provides value-driven services throughout the IT life cycle from systems planning to systems integration, operation and maintenance. Hitachi Solutions delivers products and services of superior value to customers worldwide through key subsidiaries in the United States, Europe, China and India. The flagship company in the Hitachi Group's information and communication system solutions business, Hitachi Solutions also offers solutions for social innovation such as smart cities.\n\nOur Competitive Edge\n\nWe work together in a dynamic and rewarding work environment. We have an experienced leadership team, excellent technology and product expertise, and strong relationships with a broad base of customers and partners.\n\nWe offer competitive compensation and benefits package, regular performance review, performance bonuses, and regular trainings.\n\nWhat is it like working here?\n\nWe pride ourselves on being industry leaders and providing an enjoyable work environment where our people can grow personally and professionally. Hitachi is the place people can develop skills they\u2019re excited about. The following are our commitments to employees.\n\n\nWe recognize our profitability and project success comes from our team\u2014great people doing great things. As such, we pursue profitable growth and expanded opportunities for our team.\nWe offer challenging and diverse work across multiple industries and reward creativity and entrepreneurial innovation.\nWe respect, encourage, and support each individual needs to continually learn and grow personally and professionally. We are committed to fostering our people.\nWe listen. Every employee has something important to say that can contribute to enriching our environment.\nWe compensate fairly. And while employees might come for the paycheck, they stay for the people. Our people are the reason we are exceptional. This is something we never forget.\n\n\nJob Description\n\nDevelop AI/LLM components \u2014 prompt engineering with schema-constrained output, LLM API integration (Anthropic/OpenAI/Azure OpenAI), and RAG or classification pipelines that map legacy actions to modern equivalents.\n\nIntegrate the solution with the surrounding ecosystem via REST APIs, webhooks, Azure CLI/Azure AD authentication flows, and MCP server endpoints.\n\nOwn quality through automated workflow validation tests and eval harnesses that score model output fidelity, and document unsupported or manually reviewed conversion cases.\n\nBuild and maintain the parsing/conversion engine (Node.js/TypeScript or Python) that reads XML/JSON-based Nintex workflow definitions and generates equivalent Power Automate flow logic.\n\nAI Developing Skill\n\nCore Programming & Parsing\n\n\nNode.js / TypeScript or Python (framework matching the Agent's stack)\nXML/JSON parsing experience (Nintex NWF is XML-based)\nExperience building parsers, ASTs, or rule engines\nRegex / expression-language conversion experience\n\n\nAI / LLM Engineering\n\n\nPrompt engineering / structured (schema-constrained) output generation\nLLM API integration (Anthropic, OpenAI, Azure OpenAI)\nRAG or classification pipeline experience\nCoding Agent experience via Claude / Github copilot\nEval-harness / model output scoring experience\n\n\nIntegration / Ecosystem\n\n\nMCP (Model Context Protocol) server development\nAzure CLI / Azure AD authentication flows\nREST API integration & webhook handling\n\n\nTesting & Quality\n\n\nTest automation for workflow/flow validation\nApplication level testing best practices\n\n\nNice to Have (General)\n\nSharePoint / M365 admin experience\n\nQualifications\n\nB.E./B.Tech/M.Sc./MCA\n\nAdditional Information\n\nBeware of scams\n\nOur recruiting team may communicate with candidates vi",
-      "status": "MANUAL_QUEUE",
+      "status": "APPLIED",
       "route": "manual",
       "match_score": 86,
       "archetype": "AI / LLM Engineer",
@@ -17488,9 +17488,9 @@ window.JOB_SUITE_DATA = {
       "outreach_message": "Hi! I'm Kaushal, a Senior Associate in Chennai building production RAG pipelines, LLM-as-a-judge eval harnesses, and MCP-enabled coding agents in Python & Node.js. Excited by Hitachi Solutions' AI Developer role\u2014would love to connect and share how my structured-output & eval work fits!",
       "tailored_tex_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Hitachi_Solutions_India__AI_Developer_e3528e.tex",
       "tailored_pdf_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Hitachi_Solutions_India__AI_Developer_e3528e.pdf",
-      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "notes": "Marked applied via dashboard",
       "discovered_at": "2026-12-17T11:42:48.016032+00:00",
-      "updated_at": "2026-12-17T11:42:48.016054+00:00"
+      "updated_at": "2026-12-17T16:39:23.439512+00:00"
     },
     {
       "id": "c111c08e624c0c06",
