@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-17T12:31:33.599318+00:00",
+  "updated_at": "2026-12-17T12:45:42.398988+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -17583,6 +17583,29 @@ window.JOB_SUITE_DATA = {
       "notes": "",
       "discovered_at": "2026-12-17T12:21:00.073153+00:00",
       "updated_at": "2026-12-17T12:21:00.073162+00:00"
+    },
+    {
+      "id": "be600e6a6a26abf1",
+      "platform": "hirist",
+      "title": "Applied AI Engineer - Content Systems",
+      "company": "TrueFan AI",
+      "url": "https://www.hirist.tech/j/truefan-ai-applied-ai-engineer-content-systems-1690373",
+      "location": "Bangalore",
+      "salary_lpa": null,
+      "jd_text": "Applied AI Engineer - Content Systems at TrueFan AI. Skills: 2 - 5 yrs, Gurgaon/Gurugram, Generative AI, Artificial Intelligence, Python, Agentic AI, LLM, +1, Posted today",
+      "status": "APPLIED",
+      "route": "auto",
+      "match_score": 82,
+      "archetype": "Applied AI / Agentic AI Engineer",
+      "reasoning": "Strong alignment with Generative AI, Python, LLMs, and Agentic AI, backed by production RAG pipelines, LLM-as-a-judge evaluation, and multi-agent LangGraph/MCP projects. The 2-5 years experience requirement is slightly above the candidate's 1.5 YOE, but the hands-on GenAI and agentic systems experience makes this a strong fit.",
+      "pitch_note": "I am an Applied AI & Fullstack Engineer with hands-on experience building production RAG pipelines, custom LLM-as-a-judge evaluation harnesses, and event-driven AWS services. Beyond production work, I have architected multi-agent systems using LangGraph and MCP-enabled coding agents in Python with structured outputs and streaming. I would love to bring my experience in Generative AI and agentic workflows to build scalable content systems at TrueFan AI.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "APPLIED",
+      "discovered_at": "2026-12-17T12:45:42.350875+00:00",
+      "updated_at": "2026-12-17T12:45:42.350917+00:00"
     }
   ]
 };

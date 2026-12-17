@@ -1,6 +1,6 @@
 # Unified Job Suite Report — 2026-12-17
 
-- **Auto-Applied:** 85
+- **Auto-Applied:** 86
 - **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 141
 
 ## Manual-Apply Queue
