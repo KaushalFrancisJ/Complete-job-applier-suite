@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-17T11:17:35.129936+00:00",
+  "updated_at": "2026-12-17T11:28:13.996184+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -17428,6 +17428,29 @@ window.JOB_SUITE_DATA = {
       "notes": "",
       "discovered_at": "2026-12-17T11:17:35.093696+00:00",
       "updated_at": "2026-12-17T11:17:35.093705+00:00"
+    },
+    {
+      "id": "a479eece1516c3e2",
+      "platform": "linkedin",
+      "title": "Senior Developer - Azure Full Stack / Custom Business Applications - Husky, Guindy, (Chennai)",
+      "company": "Husky Technologies",
+      "url": "https://www.linkedin.com/jobs/view/4502361799/",
+      "location": "Chennai",
+      "salary_lpa": null,
+      "jd_text": "Optum is a global organization that delivers care, aided by technology to help millions of people live healthier lives. The work you do with our team will directly improve health outcomes by connecting people with the care, pharmacy benefits, data and resources they need to feel their best. Here, you will find a culture guided by inclusion, talented peers, comprehensive benefits and career development opportunities. Come make an impact on the communities we serve as you help us advance health optimization on a global scale. Join us to start Caring. Connecting. Growing together.\n\nPrimary Responsibilities\n\n\nLead the architecture and engineering of enterprise\u2011scale, mission\u2011critical platforms supporting critical business operations. Architect distributed systems with strong emphasis on scalability, resilience, performance, security, and operational excellence\nDesign and evolve microservices\u2011based architectures using Java, Spring Boot, and Spring Cloud, alongside modern front\u2011end frameworks such as React and Angular\nOwn backend architecture and system design, producing high\u2011level and detailed architectural blueprints that guide consistent implementation\nProvide technical and architectural leadership across full\u2011stack and Generative AI initiatives, leveraging React, Node.js, Python, LangChain, and LangGraph\nChampion adoption of modern engineering productivity tools (e.g., GitHub Copilot) to improve developer efficiency, quality, and consistency\nLead, mentor, and grow the engineering organization, fostering technical excellence, career development, and strong team engagement\nPartner closely with product, and business stakeholders to align priorities, translate business needs into technical outcomes, and ensure predictable delivery\nEstablish and enforce engineering best practices, design patterns, and architectural standards across teams\nOwn delivery commitments and quality, ensuring adherence to Agile practices through active participation in design reviews, code reviews, and ceremonies\nStay current on advances in AI, ML, and software engineering, guiding thoughtful, value\u2011driven adoption within the organization\nProvide strategic direction for machine learning solutions and data pipelines when applicable\nEnsure compliance with company policies, employment terms, and organizational directives, maintaining flexibility to adapt to evolving business needs and operating models\nComply with all applicable Company policies, procedures, and business directives, changes including those relating to work location, team assignments, work schedules, and flexible work arrangements\n\n\nRequired Qualifications\n\n\nGraduate degree or equivalent experience\n10+ years of experience with enterprise Java/J2EE applications\n5+ years of React.js experience\nProven experience in AI or LLM application development, evaluation, or operationalization\nDemonstrated experience working with RAG pipelines, tool calling, prompt regression testing, or agent orchestration frameworks\nProven experience with modern frontend development, including React 18, streaming UI patterns, Storybook, and component driven development\nHands-on experience with event-driven architecture, asynchronous processing, and messaging systems such as Kafka, RabbitMQ, or similar\nSolid experience with cloud-native solutions\nProven experience leading and mentoring engineering teams in an offshore or distributed model\nSolid understanding of full stack architectures including JavaScript, React, Redux, Node.js, and Python\nProven solid grasp of system design, architectural decision-making, and software design patterns\nProven exposure to Generative AI systems including GitHub Copilot, LangChain, LangGraph, and agent-based solutions\nProven expertise in relational and NoSQL databases\nProven solid command of CI/CD pipelines including Jenkins, Git, Maven/Gradle, and SonarQube\nProven communication and stakeholder management skills, with the ability to balance technical depth and leadership accountability\n\n\nAt Unite",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 10+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-17T11:28:13.956181+00:00",
+      "updated_at": "2026-12-17T11:28:13.956242+00:00"
     }
   ]
 };
