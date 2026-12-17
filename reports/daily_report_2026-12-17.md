@@ -1,7 +1,7 @@
 # Unified Job Suite Report — 2026-12-17
 
-- **Auto-Applied:** 84
-- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 137
+- **Auto-Applied:** 85
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 138
 
 ## Manual-Apply Queue
 - **[linkedin] Senior Agentic AI Application Developer** @ Persistent Systems (Match: 45/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4499978150/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Persistent_Systems_Senior_Agentic_AI_Applic_56cfc0.pdf`
@@ -141,3 +141,5 @@
 - **[career_page] AI Full Stack Developer** @ Warewe Consultancy Private Limited (Match: 85/100, HM: STRONG_FIT 4/5) — [Job Link](https://internshala.com/job/detail/ai-full-stack-developer-job-in-gurgaon-at-warewe-consultancy-private-limited1797339004) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Warewe_Consultancy_Priva_AI_Full_Stack_Developer_4b2b0d.pdf`
 - **[career_page] Junior Full Stack Developer** @ OST Placement Search Private Limited (Match: 75/100, HM: STRONG_FIT 5/5) — [Job Link](https://internshala.com/job/detail/fresher-remote-junior-full-stack-developer-job-at-ost-placement-search-private-limited1797400469) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_OST_Placement_Search_Pri_Junior_Full_Stack_Develo_976fc3.pdf`
 - **[career_page] Associate AI Engineer** @ Aaptatt (Match: 85/100, HM: STRONG_FIT 5/5) — [Job Link](https://internshala.com/job/detail/fresher-remote-associate-ai-engineer-job-at-aaptatt1797395763) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Aaptatt_Associate_AI_Engineer_116a2e.pdf`
+- **[linkedin] 3 company alumni work here** @ Posted 19 hours ago
+19 hours ago (Match: 75/100, HM: MODERATE_FIT 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4502156285/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Posted_19_hours_ago_19_h_3_company_alumni_work_he_1d05b3.pdf`
