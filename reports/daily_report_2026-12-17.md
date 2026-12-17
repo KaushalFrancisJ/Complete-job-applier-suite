@@ -1,7 +1,7 @@
 # Unified Job Suite Report — 2026-12-17
 
 - **Auto-Applied:** 85
-- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 139
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 140
 
 ## Manual-Apply Queue
 - **[linkedin] Senior Agentic AI Application Developer** @ Persistent Systems (Match: 45/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4499978150/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Persistent_Systems_Senior_Agentic_AI_Applic_56cfc0.pdf`
@@ -144,3 +144,4 @@
 - **[linkedin] 3 company alumni work here** @ Posted 19 hours ago
 19 hours ago (Match: 75/100, HM: MODERATE_FIT 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4502156285/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Posted_19_hours_ago_19_h_3_company_alumni_work_he_1d05b3.pdf`
 - **[linkedin] Full Stack Software Engineer** @ VIAVI Solutions (Match: 68/100, HM: MODERATE_FIT 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4502354821/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_VIAVI_Solutions_Full_Stack_Software_Engi_ac7890.pdf`
+- **[wellfound] Senior Software Engineer (Secrets Manager)** @ Early Stage Startup (Match: 62/100, HM: STRETCH 2/5) — [Job Link](https://wellfound.com/jobs/4881288-senior-software-engineer-secrets-manager) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_Senior_Software_Engineer_62e1f6.pdf`

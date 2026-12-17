@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-17T11:02:39.995920+00:00",
+  "updated_at": "2026-12-17T11:17:35.129936+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -17366,6 +17366,68 @@ window.JOB_SUITE_DATA = {
       "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
       "discovered_at": "2026-12-17T10:37:46.296388+00:00",
       "updated_at": "2026-12-17T10:37:46.296428+00:00"
+    },
+    {
+      "id": "62e1f6899d4316ab",
+      "platform": "wellfound",
+      "title": "Senior Software Engineer (Secrets Manager)",
+      "company": "Early Stage Startup",
+      "url": "https://wellfound.com/jobs/4881288-senior-software-engineer-secrets-manager",
+      "location": "Remote (India)",
+      "salary_lpa": null,
+      "jd_text": "Senior Software Engineer (Secrets Manager) at Early Stage Startup on Wellfound. Compensation: Competitive. Location: Remote (India).",
+      "status": "MANUAL_QUEUE",
+      "route": "manual",
+      "match_score": 62,
+      "archetype": "Backend / Software Engineer",
+      "reasoning": "The role aligns with Software Engineering and Backend development, matching the candidate's experience with cloud architecture, APIs, and databases. However, the 'Senior' title may expect more than 1.5 YOE, and the job description lacks specific technical requirements.",
+      "pitch_note": "I am a Senior Associate Software Engineer with a strong track record of owning end-to-end backend and fullstack systems, including event-driven AWS architectures and tenant-based access control. At Payday Suite, I was promoted within my first year for driving production reliability and designing scalable APIs and database schemas. I would love to bring this ownership mindset and cloud engineering experience to help build your Secrets Manager product from the ground up.",
+      "hiring_manager_audit": {
+        "verdict": "STRETCH",
+        "audit_score": 2,
+        "key_selling_points": [
+          "Experience implementing tenant-based feature access control and dynamic API layers for nested database schemas without redeployment.",
+          "Proven ownership of fullstack module architecture (Node.js, Express.js, Next.js, MySQL) and event-driven AWS pipelines (SQS, Lambda).",
+          "Rapid career progression (promoted to Senior Associate within the first year) demonstrating high ownership suited for an early-stage startup."
+        ],
+        "gaps_to_address": [
+          "Seniority gap: ~1.5 years of professional experience (April 2025\u2013Present) vs. typical Senior Software Engineer expectations.",
+          "Domain gap: No explicit experience with secrets management, KMS, encryption-at-rest/in-transit, HashiCorp Vault, or cryptographic key rotation.",
+          "Systems/Backend stack: Resume emphasizes GenAI/RAG and Node.js/Python rather than security-focused systems languages (e.g., Go, Rust) or infrastructure security."
+        ],
+        "tailoring_instructions": "1. Professional Summary: Reframe from 'Generative AI orchestration' to 'Fullstack & Cloud Systems Engineer' emphasizing access control, reliable event-driven AWS services, and API architecture. 2. Experience: Move 'Dynamic Feature Governance' (tenant-based access control) and 'Cloud Architecture & Reliability' (AWS SQS/Lambda) to the top of the Payday Suite bullets, and de-emphasize RAG/LLM-as-a-judge bullets to 1 concise line. 3. Projects: Keep brief; highlight fault-tolerant architecture and structured validation rather than AI-specific details.",
+        "outreach_target": "Founding Engineer / CTO / Head of Engineering",
+        "outreach_message": "Hi [Name], saw the Senior Software Engineer (Secrets Manager) role. I've built tenant-based access control, AWS SQS/Lambda pipelines, and fullstack APIs at Payday Suite. Would love to connect and learn more about your security architecture!"
+      },
+      "outreach_message": "Hi [Name], saw the Senior Software Engineer (Secrets Manager) role. I've built tenant-based access control, AWS SQS/Lambda pipelines, and fullstack APIs at Payday Suite. Would love to connect and learn more about your security architecture!",
+      "tailored_tex_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Early_Stage_Startup_Senior_Software_Engineer_62e1f6.tex",
+      "tailored_pdf_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Early_Stage_Startup_Senior_Software_Engineer_62e1f6.pdf",
+      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "discovered_at": "2026-12-17T11:17:35.060995+00:00",
+      "updated_at": "2026-12-17T11:17:35.061004+00:00"
+    },
+    {
+      "id": "5739b0e2a24aad19",
+      "platform": "linkedin",
+      "title": "AI/ML Computational Science Sr Analyst",
+      "company": "Accenture in India",
+      "url": "https://www.linkedin.com/jobs/view/4495513739/",
+      "location": "Chennai",
+      "salary_lpa": null,
+      "jd_text": "Skill required: Tech for Operations - Artificial Intelligence (AI)\n\nDesignation: AI/ML Computational Science Sr Analyst\n\nQualifications:Phd/BE/BTech\n\nYears of Experience:5 to 8 years\n\nLanguage - Ability:English(International) - Intermediate\n\nAbout Accenture\n\nAccenture is a global professional services company with leading capabilities in digital, cloud and security.Combining unmatched experience and specialized skills across more than 40 industries, we offer Strategy and Consulting, Technology and Operations services, and Accenture Song\u2014 all powered by the world\u2019s largest network of Advanced Technology and Intelligent Operations centers. Our 784,000 people deliver on the promise of technology and human ingenuity every day, serving clients in more than 120 countries. We embrace the power of change to create value and shared success for our clients, people, shareholders, partners and communities.Visit us at www.accenture.com\n\nWhat would you do? As a part of Knowledge-AI team, you will be involved in building assets by leveraging latest technologies and advance AI techniques. You will be responsible for driving the development of cutting-edge AI solutions using Machine Learning, Deep Learning, NLP, and gen-AI based techniques. You will be involved in applying your expertise in understanding the business processes and develop AI based solutions that can reduce the turnaround time of the overall process. You will be required to leverage existing world class frameworks, employ standard development practices, and design generic product/solutions. The AI innovation team is responsible for building enterprise grade solutions which can benefits users, communities, and society at large which is guided by core Accenture principles that help deliver desired outcomes while engendering trust. The team collaborates with business experts, researchers, and platform engineers to come up with creative and innovative solutions. The candidate applying for this role should be proficient in AI based techniques and should have built multiple techno-commercial solutions involving several AI frameworks and techniques.\n\nWhat are we looking for?\n\n\n Python (Programming Language)\n Machine Learning\n Natural Language Processing (NLP)\n Deep Learning\n GenAI / LLM / Prompt Engineering\n Ability to perform under pressure\n Ability to understand business challenges\n Focus on business outcomes and ability to work with different cross functional teams\n Exposure in developing and deploying AI solutions\n Agile process\n DevOps\n Cloud Technologies\n Good understanding of SQL and No-SQL databases\n Passion for staying current with the emerging technologies in AI and ML Roles and Responsibilities:\n Building AI based solutions for multiple domains\n Understanding of complex business process and developing AI based solution that can reduce AHT and overall process\n Should be involved in implementing goals and objectives set by the leadership\n Providing technical expertise to team members\n Should have exposure working in Agile development setup while flagging concerns at the right time\n Requires transformation mindset, convert ideas to solution which are industry standard compliant.\n Should be aware of the best practices of quality control in and outside your team, which would involve Unit Testing, Integration Testing, User Acceptance Testing, and Stress/Performance Testing.\n Should be well versed with documentation, communication and presentation skills\n\n\u2026 more",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 5+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-17T11:17:35.093696+00:00",
+      "updated_at": "2026-12-17T11:17:35.093705+00:00"
     }
   ]
 };
