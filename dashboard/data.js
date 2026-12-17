@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-17T11:28:13.996184+00:00",
+  "updated_at": "2026-12-17T11:42:48.091868+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -17451,6 +17451,69 @@ window.JOB_SUITE_DATA = {
       "notes": "",
       "discovered_at": "2026-12-17T11:28:13.956181+00:00",
       "updated_at": "2026-12-17T11:28:13.956242+00:00"
+    },
+    {
+      "id": "e3528e947edb0bd9",
+      "platform": "linkedin",
+      "title": "AI Developer",
+      "company": "Hitachi Solutions India Pvt Ltd",
+      "url": "https://www.linkedin.com/jobs/view/4502360884/",
+      "location": "Chennai",
+      "salary_lpa": null,
+      "jd_text": "Company Description\n\nAbout Hitachi Solutions India Pvt Ltd:\n\nHitachi Solutions, Ltd., headquartered in Tokyo, Japan, is a core member of Information & Telecommunication Systems Company of Hitachi Group and a recognized leader in delivering proven business and IT strategies and solutions to companies across many industries. The company provides value-driven services throughout the IT life cycle from systems planning to systems integration, operation and maintenance. Hitachi Solutions delivers products and services of superior value to customers worldwide through key subsidiaries in the United States, Europe, China and India. The flagship company in the Hitachi Group's information and communication system solutions business, Hitachi Solutions also offers solutions for social innovation such as smart cities.\n\nOur Competitive Edge\n\nWe work together in a dynamic and rewarding work environment. We have an experienced leadership team, excellent technology and product expertise, and strong relationships with a broad base of customers and partners.\n\nWe offer competitive compensation and benefits package, regular performance review, performance bonuses, and regular trainings.\n\nWhat is it like working here?\n\nWe pride ourselves on being industry leaders and providing an enjoyable work environment where our people can grow personally and professionally. Hitachi is the place people can develop skills they\u2019re excited about. The following are our commitments to employees.\n\n\nWe recognize our profitability and project success comes from our team\u2014great people doing great things. As such, we pursue profitable growth and expanded opportunities for our team.\nWe offer challenging and diverse work across multiple industries and reward creativity and entrepreneurial innovation.\nWe respect, encourage, and support each individual needs to continually learn and grow personally and professionally. We are committed to fostering our people.\nWe listen. Every employee has something important to say that can contribute to enriching our environment.\nWe compensate fairly. And while employees might come for the paycheck, they stay for the people. Our people are the reason we are exceptional. This is something we never forget.\n\n\nJob Description\n\nDevelop AI/LLM components \u2014 prompt engineering with schema-constrained output, LLM API integration (Anthropic/OpenAI/Azure OpenAI), and RAG or classification pipelines that map legacy actions to modern equivalents.\n\nIntegrate the solution with the surrounding ecosystem via REST APIs, webhooks, Azure CLI/Azure AD authentication flows, and MCP server endpoints.\n\nOwn quality through automated workflow validation tests and eval harnesses that score model output fidelity, and document unsupported or manually reviewed conversion cases.\n\nBuild and maintain the parsing/conversion engine (Node.js/TypeScript or Python) that reads XML/JSON-based Nintex workflow definitions and generates equivalent Power Automate flow logic.\n\nAI Developing Skill\n\nCore Programming & Parsing\n\n\nNode.js / TypeScript or Python (framework matching the Agent's stack)\nXML/JSON parsing experience (Nintex NWF is XML-based)\nExperience building parsers, ASTs, or rule engines\nRegex / expression-language conversion experience\n\n\nAI / LLM Engineering\n\n\nPrompt engineering / structured (schema-constrained) output generation\nLLM API integration (Anthropic, OpenAI, Azure OpenAI)\nRAG or classification pipeline experience\nCoding Agent experience via Claude / Github copilot\nEval-harness / model output scoring experience\n\n\nIntegration / Ecosystem\n\n\nMCP (Model Context Protocol) server development\nAzure CLI / Azure AD authentication flows\nREST API integration & webhook handling\n\n\nTesting & Quality\n\n\nTest automation for workflow/flow validation\nApplication level testing best practices\n\n\nNice to Have (General)\n\nSharePoint / M365 admin experience\n\nQualifications\n\nB.E./B.Tech/M.Sc./MCA\n\nAdditional Information\n\nBeware of scams\n\nOur recruiting team may communicate with candidates vi",
+      "status": "MANUAL_QUEUE",
+      "route": "manual",
+      "match_score": 86,
+      "archetype": "AI / LLM Engineer",
+      "reasoning": "Strong alignment with Kaushal's production experience in Python, Node.js/TypeScript, RAG pipelines, schema-constrained LLM outputs, MCP integration, and custom LLM-as-a-judge evaluation harnesses. Minor gaps are specific to Microsoft ecosystem tooling (Power Automate, Nintex XML, Azure AD/OpenAI), which are easily transferable from his AWS and LLM API background.",
+      "pitch_note": "With 1.5 years of experience as a Senior Associate building production RAG pipelines, schema-constrained LLM integrations, and custom LLM-as-a-judge evaluation harnesses, I am well-equipped to develop Hitachi Solutions' AI-driven workflow conversion engine. My hands-on background in Python, Node.js/TypeScript, REST APIs, and Model Context Protocol (MCP) aligns directly with your architecture and ecosystem integration needs. I look forward to bringing my experience in reliable AI orchestration and automated quality validation to your Chennai team.",
+      "hiring_manager_audit": {
+        "verdict": "STRONG_FIT",
+        "audit_score": 4,
+        "key_selling_points": [
+          "Production LLM-as-a-judge evaluation harness (1-5 structured JSON scoring for Faithfulness & Answer Relevancy) directly matching the JD's eval harness and output fidelity ownership.",
+          "Schema-constrained structured output generation using custom LangChain BaseChatModel with Pydantic outputs and fault-tolerant JSON chunk buffering.",
+          "Hands-on Model Context Protocol (MCP) integration and AI coding agent architecture (NVIDIA NIM Desktop Coding Agent) alongside strong Python and Node.js REST API delivery.",
+          "Enterprise RAG pipeline optimization (+40% accuracy) and event-driven cloud orchestration (AWS SQS/Lambda)."
+        ],
+        "gaps_to_address": [
+          "No explicit mention of Nintex NWF XML parsing, Microsoft Power Automate, or Azure CLI/Azure AD authentication flows; frame transferable JSON/nested-schema rule engine and cloud API integration experience.",
+          "LLM providers listed are AWS Bedrock, Groq, and Nvidia NIM rather than Anthropic or Azure OpenAI; emphasize provider-agnostic LLM API integration (AsyncOpenAI, LangChain).",
+          "ASTs and regex/expression-language conversion are not explicitly highlighted; surface any schema-mapping, parsing, or rule-engine logic from the dynamic form engine."
+        ],
+        "tailoring_instructions": "1. Summary: Emphasize schema-constrained LLM outputs, evaluation harnesses, MCP integration, and Python/Node.js API orchestration. 2. Experience (Payday Suite): Lead with the custom LLM-as-a-judge eval harness and structured JSON validation; reframe the dynamic form engine bullet to highlight nested schema parsing and rule-based mapping. 3. Projects: Highlight Pydantic structured outputs in the Multi-Agent Suite and MCP server/tool integration + JSON stream parsing in the NVIDIA NIM Coding Agent. 4. Skills: Group Python, Node.js/TypeScript, REST APIs, MCP, Structured Outputs, and Eval Harnesses prominently.",
+        "outreach_target": "Engineering Lead / Hiring Manager - AI & Automation at Hitachi Solutions India",
+        "outreach_message": "Hi! I'm Kaushal, a Senior Associate in Chennai building production RAG pipelines, LLM-as-a-judge eval harnesses, and MCP-enabled coding agents in Python & Node.js. Excited by Hitachi Solutions' AI Developer role\u2014would love to connect and share how my structured-output & eval work fits!"
+      },
+      "outreach_message": "Hi! I'm Kaushal, a Senior Associate in Chennai building production RAG pipelines, LLM-as-a-judge eval harnesses, and MCP-enabled coding agents in Python & Node.js. Excited by Hitachi Solutions' AI Developer role\u2014would love to connect and share how my structured-output & eval work fits!",
+      "tailored_tex_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Hitachi_Solutions_India__AI_Developer_e3528e.tex",
+      "tailored_pdf_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Hitachi_Solutions_India__AI_Developer_e3528e.pdf",
+      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "discovered_at": "2026-12-17T11:42:48.016032+00:00",
+      "updated_at": "2026-12-17T11:42:48.016054+00:00"
+    },
+    {
+      "id": "c111c08e624c0c06",
+      "platform": "linkedin",
+      "title": "LTM - Azure Gen AI Engineer",
+      "company": "LTIMindtree",
+      "url": "https://www.linkedin.com/jobs/view/4503483118/",
+      "location": "Chennai",
+      "salary_lpa": null,
+      "jd_text": "Company Description Spirax Group, formerly Spirax-Sarco Engineering, is a global thermal energy and fluid technology solutions Group that plays a key role in enabling the industrial transition to net zero. The Group develops proprietary decarbonisation technologies that electrify boilers and other critical industrial process heating applications, improving efficiency and safety across industries that produce everyday consumables. Its three world-leading Businesses\u2014Steam Thermal Solutions (including Spirax Sarco and Gestra), Electric Thermal Solutions, and Watson-Marlow Fluid Technology Solutions\u2014support sectors ranging from food production and healthcare to aviation, space, and semiconductor manufacturing. Spirax Group is a FTSE 100 company headquartered in Cheltenham, UK, with 37 manufacturing plants, around 10,000 colleagues, and operations in 66 countries serving 110,000 customers. The Group\u2019s purpose is to create sustainable value for all stakeholders by engineering a more efficient, safer, and sustainable world.\n\nHere's the updated JD. Spirax Group is now named as the employer, an \"About us\" paragraph opens the advert, and the \"FTSE 100 industrial group\" line now names the company.\n\nSenior AI Engineer (Agentic AI) | Spirax Group | Chennai, India | \u20b930-60 LPA\n\n\ud83d\udea8 Urgent hire: interviews running now, offers made quickly\n\n\n\n\nWhat you'll do\n\nDesign and build production AI agents, tools and orchestration on Azure AI Foundry and Semantic Kernel\nDesign MCP servers and tools, function calling, state management and prompt version control\nBuild async Python services and APIs, with tests, telemetry and runbooks shipped with every feature\nSet engineering patterns and run code review, and lift the quality of the whole team\nWork with UK architecture and product leads to turn business problems into measurable user outcomes\n\nMust have\n\n7+ years of software engineering, including 2+ years shipping GenAI or RAG solutions to production\nExpert Python, APIs, async services, test automation and Azure\nHands-on Azure AI Foundry, Semantic Kernel or an equivalent orchestration framework\nMCP server and tool design, function calling, state management and prompt/version control\n\nShould have\n\nLangGraph or LangChain, Azure Functions or Container Apps, Dynamics 365 APIs\nExperience leading 4-7 engineers and working with UK-based architecture and product stakeholders\nStrong critical thinking: you reason from evidence, question assumptions and explain trade-offs\nClear, structured spoken English for daily work with UK colleagues\n\nCould have\n\nOpen-source contributions or a technical blog that shows depth in agent engineering\n\nWorking pattern\n\nBased in Chennai (or relocating before you start), hybrid\n3-4 hours of daily overlap with UK hours (typically 13:30-18:30 IST)\n\nPackage\n\n\u20b930-60 LPA CTC, depending on experience\n\nWhy apply now\n\nWe're hiring fast. Shortlisted candidates move straight to a hands-on skills test and a panel interview\nImmediate joiners and candidates on 30-60 days' notice are preferred. If your notice is longer, tell us and we'll discuss a buy-out\nYou'll be a founding engineer on a new team, with real influence over how Spirax Group builds AI\n\nHow we assess\n\nYou'll sit a practical skills test and a technical panel. We look at real code and design reasoning, not certificates. Have one production system ready to talk through: what you built, how big it ran and a problem you fixed.\n\n\ud83d\udc49 Apply now or DM me directly. We review applications daily.\n\n#Hiring #SpiraxGroup #ChennaiJobs #AIEngineer #GenAI #AgenticAI #AzureAI #Python",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 7+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-17T11:42:48.059029+00:00",
+      "updated_at": "2026-12-17T11:42:48.059036+00:00"
     }
   ]
 };
