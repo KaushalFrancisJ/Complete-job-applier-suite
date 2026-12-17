@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:42:48.091868+00:00",
+  "updated_at": "2026-12-17T11:57:19.828998+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -17514,6 +17514,52 @@
       "notes": "",
       "discovered_at": "2026-12-17T11:42:48.059029+00:00",
       "updated_at": "2026-12-17T11:42:48.059036+00:00"
+    },
+    {
+      "id": "51b2e85cf7afa38e",
+      "platform": "wellfound",
+      "title": "Member Of Technical Staff - Backend Engineer",
+      "company": "In officeIndoreBhopalBangalore RuralMore\u20b92L \u2013 \u20b935L \u2022 0.1% \u2013 2.0%",
+      "url": "https://wellfound.com/jobs/5373177-member-of-technical-staff-backend-engineer",
+      "location": "In officeIndoreBhopalBangalore RuralMore\u20b92L \u2013 \u20b935L \u2022 0.1% \u2013 2.0%",
+      "salary_lpa": null,
+      "jd_text": "Member Of Technical Staff - Backend Engineer at In officeIndoreBhopalBangalore RuralMore\u20b92L \u2013 \u20b935L \u2022 0.1% \u2013 2.0% on Wellfound. Compensation: In officeIndoreBhopalBangalore RuralMore\u20b92L \u2013 \u20b935L \u2022 0.1% \u2013 2.0%. Location: In officeIndoreBhopalBangalore RuralMore\u20b92L \u2013 \u20b935L \u2022 0.1% \u2013 2.0%.",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Senior/Lead title: Member Of Technical Staff - Backend Engineer",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-17T11:57:19.744574+00:00",
+      "updated_at": "2026-12-17T11:57:19.744597+00:00"
+    },
+    {
+      "id": "fe52a52da96ee371",
+      "platform": "linkedin",
+      "title": "Agentic AI Engineer",
+      "company": "Lorven Technologies Inc.",
+      "url": "https://www.linkedin.com/jobs/view/4502375388/",
+      "location": "Chennai (On-site)",
+      "salary_lpa": null,
+      "jd_text": "Summary\n\n Position Summary \n\n  \n\n Job Title: Forward Deployed Engineer (Customer) \n\n Full-Time | Client-Facing \n\n Customer \n\nThe Customer Team empowers organizations to build deeper relationships with customers through innovative strategies, advanced analytics, GenAI, transformative technologies, and creative design. We enable Deloitte client service teams to enhance customer experiences and drive sustained growth and customer value creation and capture, through customer and commercial strategies, digital product and innovation, marketing, commerce, sales, and service. We are a team of strategists, data scientists, operators, creatives, designers, engineers, and architects, balancing business strategy, technology, creativity, and ongoing managed services to help solve the biggest problems that impact customers, partners, constituents, and the workforce. We also offer Business Process as a Service, enabling organizations to streamline operations and achieve greater efficiency through scalable, technology-enabled managed insights that guide ongoing transformation and operational excellence.\n\n Your Team \n\nOur Advertising, Marketing & Commerce team focuses on delivering marketing and growth objectives aligned with our clients\u2019 brand values for measurable business growth. We help clients turn business values into measurable growth through creatively driven, personalized content, communications, and experiences that engage and inspire people to act. We implement and operate the technology platforms that enable personalized content, commerce and marketing user-centric experiences. In doing so, we transform our clients\u2019 marketing and engagement operations into modern, data-driven, creatively focused organizations. Our team brings deep experience in creative and digital marketing capabilities by a combination of key focus areas i.e, Brand, Advertising, Experiences, Content, Marketing, Commerce, Products, Data and measurement/analysis.\n\nPosition Summary / Role Overview\n\nAt Deloitte, Forward Deployed Engineers (FDE) don't just build AI solutions, they help clients turn AI ambition into enterprise-scale impact, pairing best-in-class product thinking and engineering, in a pod-based delivery with domain/sector expertise. If you thrive at the intersection of product, engineering, problem-solving, and client impact, this role puts you at the forefront of AI transformations.\n\n Work you'll do \n\nAs a Customer FDE, you will work side by side with senior functional and technical client team members to rapidly prototype and deliver high-impact GenAI-enabled solutions. You will start from the client's business problem and a measurable outcome, then take the solution from pilot to production on the client's own systems, across customer, commercial, and industry-specific use cases. This requires a practitioner who builds working software and engages confidently with senior stakeholders and engineers to bring measurable business impact. Additional responsibilities include:\n\n Client Engagement & Problem Solving \n\n\n Embed directly with client teams to understand pain points, workflows, data landscapes, infrastructure constraints, and strategic goals. \n Diagnose complex business and engineering challenges across legacy systems, modern architectures, and hybrid environments. \n Translate ambiguous requirements into scalable, production-grade solutions across data, APIs, applications, and infrastructure. \n Build trusted relationships with client technical teams and senior stakeholders. \n\n\n Solution Design & Delivery \n\n\n Build end-to-end prototypes and code that deliver a first version of client value spanning full-stack, data-intensive, and API-driven systems (front-end applications, back-end services and microservices, data pipelines, and integration layers), and integrate them with existing client systems. Focus of measurable outcomes. \n Architect and deploy LLM-powered applications, including RAG pipelines, agent-based workflows, and prompt engineering an",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 5+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-17T11:57:19.788774+00:00",
+      "updated_at": "2026-12-17T11:57:19.788786+00:00"
     }
   ]
 }
