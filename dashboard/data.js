@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-17T09:29:17.481092+00:00",
+  "updated_at": "2026-12-17T09:42:44.356992+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -17234,6 +17234,52 @@ window.JOB_SUITE_DATA = {
       "notes": "",
       "discovered_at": "2026-12-17T09:29:17.444929+00:00",
       "updated_at": "2026-12-17T09:29:17.444937+00:00"
+    },
+    {
+      "id": "507af91cbb720ef7",
+      "platform": "linkedin",
+      "title": "(IND) Software Engineer III",
+      "company": "Walmart Global Tech India",
+      "url": "https://www.linkedin.com/jobs/view/4485084648/",
+      "location": "Chennai",
+      "salary_lpa": null,
+      "jd_text": "About Team\n\nSam\u2019s club is a membership-based retail warehouse club owned and operated by Walmart. With more than 600 physical clubs across different geographic region in US, Sam\u2019s Club chain serves more than 50 million US members and is rated among the top retailers in US.\n\nWhat You'll Do\n\nYou will work closely with Product and development teams to understand the requirements, design, architecture and develop software, working closely with senior leads and business team.\n\nJoin our young, highly energetic and dynamic team, and take part in defining the new age e-commerce and in club shopping experience. You will also have challenging opportunities to cross-collaborate with inter- disciplinary product and engineering teams to solve some of the unique challenges\n\nAs a member of the team, you will be expected to code, test and deploy cutting edge solutions at scale, impacting millions of customers worldwide.\n\nCollaborate with senior members of the team to gather requirements, participate in design discussion, code, test and deploy the products to production\n\nInteract with Walmart engineering teams across geographies to leverage expertise and contribute to the tech community.\n\nDevelop and support the product developed e2e.\n\nWhat You'll Bring\n\n\n Bachelor\u2019s degree in computer science or related discipline with 3 to 6 years of core software product development experience.\n Strong computer science fundamentals in algorithms, data structures, databases, operating systems, etc.\n Hands on in developing web applications using REST, Messaging and SOA\n 3 or more years of experience with Java, Databases (SQL, No-SQL), developing APIs.\n Experience with Cloud Computing platforms: Microsoft Azure, Google cloud or similar is a plus\n A self-motivated learner and builder with strong customer focus and obsession to quality\n Experience with dev-ops is a plus (CI/CD, Jenkins, Docker, Kubernetes)\nExperience with popular front-end frameworks like React, Angular, or Next.js, and the ability to create custom components and widgets.\nVery good hands-on experience in Micro Services, Flask/Django, REST API, Python with DSA & Docker technical stack and API design principles, including versioning, authentication, and authorization.\n\n\nAbout Global Tech.\n\nImagine working in an environment where one line of code can make life easier for hundreds of millions of people and put a smile on their face. Thats what we do at Walmart Global Tech. Were a team of 15,000+ software engineers, data scientists and service professionals within Walmart, the worlds largest retailer, delivering innovations that improve how our customers shop and empower our 2.3 million associates. To others, innovation looks like an app, service or some code, but Walmart has always been about people. People are why we innovate, and people power our innovations. Being human-led is our true disruption. We are people-led and tech-empowered. We train our team in the skillsets of the future and bring in experts like you to help us grow. We have roles for those chasing their first opportunity as well as those looking for the opportunity that will define their career. Here, you can kickstart a great career in tech, gain new skills and experience for virtually every industry, or leverage your expertise to innovate at scale, impact millions and reimagine the future of retail\n\nFlexible Work\n\nWalmart\u2019s culture sets us apart, and we know being together helps us innovate, learn and grow great careers. This role is based in our [Bangalore/Chennai] office for daily work, with the flexibility for associates to manage their personal lives.\n\nBelonging\n\nWe aim to create a culture where every associate feels valued for who they are, rooted in respect for the individual. Our goal is to foster a sense of belonging, to create opportunities for all our associates, customers and suppliers, and to be a Walmart for everyone.\n\nAt Walmart, our vision is everyone included. By fostering a workplace culture where everyone is and f",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 45,
+      "archetype": "Fullstack / Backend SWE",
+      "reasoning": "While the role aligns with Fullstack and Backend SWE using Python, Next.js, and REST APIs, it requires 3\u20136 years of experience and 3+ years of Java, whereas the candidate has ~1.5 YOE and no Java listed.",
+      "pitch_note": "I am a Senior Associate Software Engineer based in Chennai with hands-on experience owning end-to-end fullstack modules in Next.js, Node.js, and Python, alongside designing scalable REST APIs and event-driven cloud services on AWS. At Payday Suite, I was promoted within my first year for driving production feature delivery, database schema migrations, and reliable asynchronous processing pipelines. I am excited to bring my strong CS fundamentals and full-cycle engineering ownership to Walmart Global Tech's Sam's Club team.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-17T09:42:44.300137+00:00",
+      "updated_at": "2026-12-17T09:42:44.300153+00:00"
+    },
+    {
+      "id": "0949a2ea1dd2f4db",
+      "platform": "linkedin",
+      "title": "AI Platform Engineering (B2B Integration)",
+      "company": "Talentgigs",
+      "url": "https://www.linkedin.com/jobs/view/4502325468/",
+      "location": "Chennai (Hybrid)",
+      "salary_lpa": null,
+      "jd_text": "We are seeking a highly skilled Full-stack Developer with a strong emphasis on Microservices architecture using SpringBoot. The ideal candidate will have a proven track record of developing scalable web applications and services, demonstrating expertise in both front-end and back-end technologies. You will be responsible for designing, implementing, and maintaining complex applications while ensuring high performance and responsiveness to requests from the front-end.\n\nResponsibilities:\n\nDesign and develop robust microservices using SpringBoot.\nCollaborate with cross-functional teams to define, design, and ship new features.\nMaintain and improve existing applications, ensuring high availability and performance.\nWrite clean, maintainable, and efficient code following best practices.\nParticipate in code reviews and provide constructive feedback to peers.\nImplement and manage CI/CD pipelines for seamless deployment.\nStay updated with emerging technologies and industry trends to enhance development processes.\nDebug and troubleshoot issues across the stack.\n\nMandatory Skills:\n\nStrong expertise in Microservices architecture and SpringBoot framework.\nProficient in front-end technologies such as HTML, CSS, JavaScript, and frameworks like Angular or React.\nExperience with RESTful APIs and web services.\nSolid understanding of database technologies, both SQL and NoSQL.\nFamiliarity with containerization technologies such as Docker and orchestration tools like Kubernetes.\nExperience with version control systems, preferably Git.\nStrong problem-solving skills and ability to work independently as well as in a team.\n\nPreferred Skills:\n\nExperience with cloud platforms such as AWS, Azure, or Google Cloud.\nKnowledge of Agile methodologies and DevOps practices.\nFamiliarity with monitoring and logging tools.\nExperience in developing microservices with Spring Cloud.\n\nQualifications:\n\nBachelor's degree in Computer Science, Information Technology, or a related field.\n5-10 years of relevant work experience in full-stack development.\nProven experience in developing and deploying microservices-based applications.\nStrong communication skills and ability to work collaboratively in a team environment.\n\nIf you are a passionate Full-stack Developer with a strong background in Microservices and SpringBoot, we encourage you to apply and join our dynamic team at TechM-Chennai-ELCOT.\n\n\u2026 more",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 5+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-17T09:42:44.331282+00:00",
+      "updated_at": "2026-12-17T09:42:44.331289+00:00"
     }
   ]
 };
