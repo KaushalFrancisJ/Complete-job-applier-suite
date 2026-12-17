@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:10:59.861092+00:00",
+  "updated_at": "2026-12-17T10:24:09.109552+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -17303,6 +17303,29 @@
       "notes": "",
       "discovered_at": "2026-12-17T10:10:59.818910+00:00",
       "updated_at": "2026-12-17T10:10:59.818939+00:00"
+    },
+    {
+      "id": "badb4a4177656aaa",
+      "platform": "linkedin",
+      "title": "1 connection works here",
+      "company": "Posted 13 minutes ago\n13 minutes ago",
+      "url": "https://www.linkedin.com/jobs/view/4485098011/",
+      "location": "\u00b7",
+      "salary_lpa": null,
+      "jd_text": "Designation \u2013 Senior Consultant \u2013 Product (Senior Full Stack Engineer)\n\nDepartment: Product\n\nRole: Full Time\n\nLocation - Chennai / Hyderabad / Kolkata\n\nExperience: 7+ Years\n\nReports To: Lead Consultant / Head of Product\n\n\n\n\nRole Summary\n\nWe are looking for a Senior Product Consultant (Senior Software Engineer) who thrives in an AI-augmented engineering environment. The role combines strong software engineering fundamentals with modern AI-assisted development practices. You will design, build, deploy and evolve production-grade products while partnering with AI coding tools to maximize engineering velocity and quality.\n\n\n\n\nRequired Qualifications\n\n7+ years of software engineering or product engineering experience.\nStrong object-oriented programming experience in at least one major language (Java, Python, C# or equivalent).\nHands-on experience building production software using AI coding tools such as Cursor, Claude Code, Codex, Antigravity or similar, including practical token/context management.\nAbility to select appropriate AI models based on coding tasks, reasoning complexity, speed and cost.\nStrong understanding of REST APIs, HTTP, internet protocols and API-first design.\nGood knowledge of relational databases and SQL.\nExperience with Git, CI/CD, DevOps practices and modern deployment architectures.\nUnderstanding of full-stack application architecture (frontend, backend and data layers).\nExperience with Agile/Scrum software delivery.\nKnowledge of QA/QE including unit, integration, regression and load testing.\nUnderstanding of software architecture patterns including monoliths, microservices, event-driven and distributed systems.\nWorking knowledge of API gateways and deployment considerations for web, mobile and desktop applications.\nGood understanding of how data flows across networks, authentication, authorization and secure application design.\n\n\n\n\nPreferred Qualifications\n\nExperience with cloud platforms (AWS, Azure or GCP).\nExperience with containerization (Docker/Kubernetes).\nKnowledge of observability, logging and monitoring.\nExperience building SaaS products from idea to production.\nExposure to AI/LLM integration and agentic workflows.\n\n\n\n\nKey Responsibilities\n\nLead end-to-end product development from ideation, architecture, implementation, deployment and continuous improvement.\nDesign scalable, maintainable and secure software solutions.\nUse AI-assisted development tools effectively while maintaining engineering quality.\nMentor engineers in AI-native development practices and modern engineering standards.\nParticipate in architecture reviews and technical decision making.\nCollaborate with Product, Design, QA and DevOps in Agile/Scrum teams.\nOwn code quality, documentation and operational excellence.\n\n\n\n\nSuccess Profile\n\nGrowth mindset and strong ownership.\nComfortable with human pair programming and AI pair programming.\nCan-do attitude with healthy engineering skepticism\u2014uses AI to accelerate delivery while validating correctness rather than blindly accepting outputs.\nStrong communication, mentoring and collaboration skills.\nPassion for continuous learning and improving engineering practices.\n\n\n\n\n\u2026 more",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 7+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-17T10:24:09.054736+00:00",
+      "updated_at": "2026-12-17T10:24:09.054756+00:00"
     }
   ]
 }
