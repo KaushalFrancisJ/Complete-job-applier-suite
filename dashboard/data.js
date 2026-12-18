@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-18T13:03:41.766750+00:00",
+  "updated_at": "2026-12-18T13:03:44.188902+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
