@@ -1,7 +1,7 @@
 # Unified Job Suite Report — 2026-12-18
 
 - **Auto-Applied:** 90
-- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 147
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 148
 
 ## Manual-Apply Queue
 - **[linkedin] Senior Agentic AI Application Developer** @ Persistent Systems (Match: 45/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4499978150/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Persistent_Systems_Senior_Agentic_AI_Applic_56cfc0.pdf`
@@ -153,3 +153,4 @@
 - **[linkedin] AI / ML Engineer** @ Accenture in India (Match: 75/100, HM: MODERATE_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4503742451/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Accenture_in_India_AI_ML_Engineer_4a1dc9.pdf`
 - **[linkedin] Full Stack Developer** @ OnTrac AI (Match: 72/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4503943339/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_OnTrac_AI_Full_Stack_Developer_8360de.pdf`
 - **[linkedin] Posted 3 hours ago** @ · (Match: 84/100, HM: MODERATE_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4503740987/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J__Posted_3_hours_ago_b70595.pdf`
+- **[linkedin] Senior AI Agent Engineer -** @ Nyx Wolves (Match: 82/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4503961651/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Nyx_Wolves_Senior_AI_Agent_Engineer_5aa797.pdf`

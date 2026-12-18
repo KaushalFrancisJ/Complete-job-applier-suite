@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-18T09:39:34.443571+00:00",
+  "updated_at": "2026-12-18T09:54:22.792625+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -18403,6 +18403,46 @@ window.JOB_SUITE_DATA = {
       "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
       "discovered_at": "2026-12-18T09:39:34.416386+00:00",
       "updated_at": "2026-12-18T09:39:34.416393+00:00"
+    },
+    {
+      "id": "5aa7979dcef01464",
+      "platform": "linkedin",
+      "title": "Senior AI Agent Engineer -",
+      "company": "Nyx Wolves",
+      "url": "https://www.linkedin.com/jobs/view/4503961651/",
+      "location": "Chennai (Remote)",
+      "salary_lpa": null,
+      "jd_text": "Company Description\n\nAbout Hitachi Solutions India Pvt Ltd:\n\nHitachi Solutions, Ltd., headquartered in Tokyo, Japan, is a core member of Information & Telecommunication Systems Company of Hitachi Group and a recognized leader in delivering proven business and IT strategies and solutions to companies across many industries. The company provides value-driven services throughout the IT life cycle from systems planning to systems integration, operation and maintenance. Hitachi Solutions delivers products and services of superior value to customers worldwide through key subsidiaries in the United States, Europe, China and India. The flagship company in the Hitachi Group's information and communication system solutions business, Hitachi Solutions also offers solutions for social innovation such as smart cities.\n\nOur Competitive Edge\n\nWe work together in a dynamic and rewarding work environment. We have an experienced leadership team, excellent technology and product expertise, and strong relationships with a broad base of customers and partners.\n\nWe offer competitive compensation and benefits package, regular performance review, performance bonuses, and regular trainings.\n\nWhat is it like working here?\n\nWe pride ourselves on being industry leaders and providing an enjoyable work environment where our people can grow personally and professionally. Hitachi is the place people can develop skills they\u2019re excited about. The following are our commitments to employees.\n\n\nWe recognize our profitability and project success comes from our team\u2014great people doing great things. As such, we pursue profitable growth and expanded opportunities for our team.\nWe offer challenging and diverse work across multiple industries and reward creativity and entrepreneurial innovation.\nWe respect, encourage, and support each individual needs to continually learn and grow personally and professionally. We are committed to fostering our people.\nWe listen. Every employee has something important to say that can contribute to enriching our environment.\nWe compensate fairly. And while employees might come for the paycheck, they stay for the people. Our people are the reason we are exceptional. This is something we never forget.\n\n\nJob Description\n\nDevelop AI/LLM components \u2014 prompt engineering with schema-constrained output, LLM API integration (Anthropic/OpenAI/Azure OpenAI), and RAG or classification pipelines that map legacy actions to modern equivalents.\n\nIntegrate the solution with the surrounding ecosystem via REST APIs, webhooks, Azure CLI/Azure AD authentication flows, and MCP server endpoints.\n\nOwn quality through automated workflow validation tests and eval harnesses that score model output fidelity, and document unsupported or manually reviewed conversion cases.\n\nBuild and maintain the parsing/conversion engine (Node.js/TypeScript or Python) that reads XML/JSON-based Nintex workflow definitions and generates equivalent Power Automate flow logic.\n\nAI Developing Skill\n\nCore Programming & Parsing\n\n\nNode.js / TypeScript or Python (framework matching the Agent's stack)\nXML/JSON parsing experience (Nintex NWF is XML-based)\nExperience building parsers, ASTs, or rule engines\nRegex / expression-language conversion experience\n\n\nAI / LLM Engineering\n\n\nPrompt engineering / structured (schema-constrained) output generation\nLLM API integration (Anthropic, OpenAI, Azure OpenAI)\nRAG or classification pipeline experience\nCoding Agent experience via Claude / Github copilot\nEval-harness / model output scoring experience\n\n\nIntegration / Ecosystem\n\n\nMCP (Model Context Protocol) server development\nAzure CLI / Azure AD authentication flows\nREST API integration & webhook handling\n\n\nTesting & Quality\n\n\nTest automation for workflow/flow validation\nApplication level testing best practices\n\n\nNice to Have (General)\n\nSharePoint / M365 admin experience\n\nQualifications\n\nB.E./B.Tech/M.Sc./MCA\n\nAdditional Information\n\nBeware of scams\n\nOur recruiting team may communicate with candidates vi",
+      "status": "MANUAL_QUEUE",
+      "route": "manual",
+      "match_score": 82,
+      "archetype": "AI Agent & Fullstack Engineer",
+      "reasoning": "Strong technical alignment across Python, Node.js/TypeScript, RAG pipelines, schema-constrained LLM outputs, custom eval harnesses, and MCP integration. Minor gaps exist in Nintex/Power Automate domain specifics and Azure AD/CLI.",
+      "pitch_note": "As a Senior Associate specializing in Fullstack and GenAI engineering, I have built production RAG pipelines, custom LLM-as-a-judge evaluation harnesses, and schema-constrained Pydantic/JSON outputs using Python and Node.js/TypeScript. I also have hands-on experience integrating the Model Context Protocol (MCP), REST APIs, and multi-agent orchestrators via LangGraph and AsyncOpenAI. I am excited to bring my background in reliable AI evaluation and full-cycle feature delivery to build and validate your Nintex-to-Power Automate conversion engine.",
+      "hiring_manager_audit": {
+        "verdict": "STRONG_FIT",
+        "audit_score": 4,
+        "key_selling_points": [
+          "Built a custom LLM-as-a-judge evaluation harness scoring Faithfulness and Answer Relevancy in structured JSON, directly matching the JD's eval-harness and output-fidelity requirement.",
+          "Implemented Model Context Protocol (MCP) tool integration, AsyncOpenAI/NIM streaming with fault-tolerant JSON chunk buffering, and schema-constrained Pydantic outputs via a custom LangChain BaseChatModel.",
+          "Production RAG and metadata-aware document ingestion pipeline (AWS Bedrock Titan + PgVector) that improved chatbot accuracy by 40%.",
+          "Strong Python and Node.js/Next.js fullstack ownership with REST APIs, event-driven pipelines, and rapid promotion to Senior Associate within 1 year."
+        ],
+        "gaps_to_address": [
+          "Seniority & Tenure: ~1.5+ years of post-grad experience (April 2025\u2013Present) for a 'Senior' title; frame via rapid 1-year promotion and end-to-end production ownership.",
+          "XML/AST & Nintex-to-Power Automate: No explicit XML/Nintex NWF parsing, AST/rule-engine, or Power Automate experience; frame dynamic nested-schema form engine and structured document ingestion as transferable.",
+          "Azure Stack: Cloud/LLM experience is AWS (Bedrock, SQS, Lambda), Groq, and Nvidia NIM rather than Azure OpenAI, Azure CLI, and Azure AD auth flows."
+        ],
+        "tailoring_instructions": "1. Professional Summary: Lead with 'AI Agent & Fullstack Engineer' specializing in schema-constrained LLM outputs, MCP server/tool integration, and automated eval harnesses in Python and Node.js.\n2. Experience (Payday Suite): Emphasize the custom LLM-as-a-judge eval harness (structured JSON scoring), metadata-aware document parsing/ingestion pipeline, and REST API/event-driven integration.\n3. Projects: Highlight MCP integration and fault-tolerant JSON streaming in the NVIDIA NIM Coding Agent, and structured Pydantic output generation + LangGraph orchestration in the Multi-Agent Job Search Suite.\n4. Skills: Group Python, Node.js/TypeScript, REST APIs, Structured Outputs (Pydantic/JSON Schema), MCP, RAG, and Eval Harnesses prominently.",
+        "outreach_target": "Hiring Manager / Staff Engineering Lead at Nyx Wolves",
+        "outreach_message": "Hi! I'm an AI & Fullstack Engineer (Python/Node.js) who built production RAG (+40% accuracy), custom LLM-as-a-judge eval harnesses, and MCP-enabled coding agents with schema-constrained outputs. Excited about the Senior AI Agent Engineer role at Nyx Wolves\u2014would love to connect!"
+      },
+      "outreach_message": "Hi! I'm an AI & Fullstack Engineer (Python/Node.js) who built production RAG (+40% accuracy), custom LLM-as-a-judge eval harnesses, and MCP-enabled coding agents with schema-constrained outputs. Excited about the Senior AI Agent Engineer role at Nyx Wolves\u2014would love to connect!",
+      "tailored_tex_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Nyx_Wolves_Senior_AI_Agent_Engineer_5aa797.tex",
+      "tailored_pdf_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Nyx_Wolves_Senior_AI_Agent_Engineer_5aa797.pdf",
+      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "discovered_at": "2026-12-18T09:54:22.760195+00:00",
+      "updated_at": "2026-12-18T09:54:22.760204+00:00"
     }
   ]
 };
