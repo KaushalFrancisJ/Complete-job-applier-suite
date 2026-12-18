@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:48:32.193347+00:00",
+  "updated_at": "2026-12-18T12:01:54.782619+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -20218,6 +20218,31 @@
       "portal_error": "",
       "discovered_at": "2026-12-18T11:35:18.167150+00:00",
       "updated_at": "2026-12-18T11:35:29.389295+00:00"
+    },
+    {
+      "id": "d4fe1f80cd9280f8",
+      "platform": "linkedin",
+      "title": "Sr Engr Cslt-AI/ML Engineering",
+      "company": "Verizon",
+      "url": "https://www.linkedin.com/jobs/view/4495555233/",
+      "location": "Chennai",
+      "salary_lpa": null,
+      "jd_text": "To make electronics, you need chips, wafers, transistors, reticles, and... To make these, you must see, test and manufacture them at scale\u2014faster and better than ever before. That's where KLA comes in. Whether you're early in your career or an experienced professional, you'll solve complex challenges, work alongside brilliant minds and help shape the future of technology.\n\nGroup/Division\n\nThe Semiconductor Products and Customers (Semi PC) business unit designs, builds and sells KLA\u2019s product portfolio to help chip manufacturers meet high-quality standards for technologies like AI, data centers, automotive and electronic devices. Our inspection, metrology, and analytics systems detect and monitor defects across logic and memory chips, specialty semiconductors, wafers, reticles, advanced packaging, process equipment and materials. We also develop technologies for specialty processes, IC substrates, and PCB manufacturing, including etch and deposition, component inspection, and imaging and analytics. The Surfscan\u00ae division develops unpatterned wafer inspection systems that detect nanoscale particles and surface defects early in semiconductor manufacturing. Its systems monitor wafer quality across a wide range of applications, enabling faster issue identification and improved process control.\n\nWhat You'll Do\n\nIn this role, you will play a key part in advancing business priorities by delivering high-impact work across your area of expertise.\n\nJob Description/Preferred Qualifications\n\nRequired skills/Competencies\n\n\nProgramming Languages\nStrong in Python, data structures, and algorithms.\nHands-on with NumPy, Pandas, Scikit-learn for ML prototyping.\n\nMachine Learning Frameworks\nUnderstanding of supervised/unsupervised learning, regularization, feature engineering, model selection, cross-validation, ensemble methods (XGBoost, LightGBM).\n\nDeep Learning Techniques\nProficiency with PyTorch or TensorFlow/Keras\nKnowledge of CNNs, RNNs, LSTMs, Transformers, Attention mechanisms.\nFamiliarity with optimization (Adam, SGD), dropout, batch norm.\n\nLLMs & RAG\nHugging Face Transformers (tokenizers, embeddings, model fine-tuning).\nVector databases (Milvus, FAISS, Pinecone, ElasticSearch).\nPrompt engineering, function/tool calling, JSON schema outputs.\n\nData & Tools\nSQL fundamentals; exposure to data wrangling and pipelines.\nGit/GitHub, Jupyter, basic Docker.\n\n\n\nWhat are we looking for?\n\n\nSolid academic foundation with strong applied ML/DL exposure.\nCuriosity to learn cutting-edge AI and willingness to experiment.\nClear communicator who can explain ML/LLM trade-offs simply.\nStrong problem-solving and ownership mindset.\n\n\n\nMinimum Qualifications\n\nDoctorate (Academic) Degree and 2 years related work experience; Master's Level Degree and related work experience of 5 years; Bachelor's Level Degree and related work experience of 7 years in building AI systems/solutions with Machine Learning, Deep Learning, and LLMs.\n\nAbout KLA\n\nWe provide advanced inspection tools, metrology systems, process solutions, and computational analytics that make electronics possible, tackling complex challenges. From electron and photon optics to machine learning and data analytics, we seek perfection at the most fundamental level of matter in the universe. If you want to make electronics that push industries forward and make the world a better place, join us.\n\nUse of AI Statement \n\nAt KLA, our interviews seek to understand your individual skills, problem-solving approach and authentic thinking. To ensure a fair and consistent evaluation, the use of AI, recording tools or other technologies to generate, suggest or provide responses during interviews\u2014whether virtual or in person\u2014is not permitted unless explicitly approved in advance as part of a reasonable accommodation or invited by the interviewer. Use of these tools may interfere with our ability to evaluate your individual qualifications and affect your candidacy. KLA is committed to advancing innovation through responsible ",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 35,
+      "archetype": "AI/ML Engineer",
+      "reasoning": "The role requires 7+ years of experience with a Bachelor's degree (or 5+ with a Master's / 2+ with a PhD) and deep expertise in classical ML and deep learning (PyTorch/TensorFlow, CNNs, XGBoost), whereas the candidate has 1.5 YOE focused on Fullstack and GenAI/RAG orchestration.",
+      "pitch_note": "I am a Software Engineer with 1.5 years of experience specializing in production GenAI/RAG pipelines, metadata-aware vector retrieval, and structured JSON/tool-calling workflows in Python. At Payday Suite, I improved RAG chatbot accuracy by 40% using PgVector and AWS Bedrock Titan embeddings, and built an automated LLM-as-a-judge evaluation harness. While my background is centered on applied LLM orchestration and fullstack systems rather than classical ML or deep learning model training, I bring strong ownership and rapid execution to AI engineering teams.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "form_draft": [],
+      "portal_error": "",
+      "discovered_at": "2026-12-18T12:01:19.073499+00:00",
+      "updated_at": "2026-12-18T12:01:54.753384+00:00"
     }
   ]
 }
