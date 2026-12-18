@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:09:20.821952+00:00",
+  "updated_at": "2026-12-18T10:21:58.319212+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -18535,6 +18535,52 @@
       "notes": "",
       "discovered_at": "2026-12-18T10:09:20.797628+00:00",
       "updated_at": "2026-12-18T10:09:20.797635+00:00"
+    },
+    {
+      "id": "991d1cbba1040ecb",
+      "platform": "hirist",
+      "title": "Computer Vision AI Developer",
+      "company": "Hirist Recruiter",
+      "url": "https://www.hirist.tech/j/computer-vision-ai-developer-1690545",
+      "location": "Bangalore",
+      "salary_lpa": null,
+      "jd_text": "Computer Vision AI Developer at Hirist Recruiter. Skills: 3 - 6 yrs, Multiple Locations, Machine Learning, Computer Vision, Python, OpenCV, Artificial Intelligence, Posted today",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 25,
+      "archetype": "Computer Vision Engineer",
+      "reasoning": "The role requires 3\u20136 years of experience in Computer Vision and OpenCV, whereas the candidate has 1.5 years of experience focused on Fullstack development and GenAI/RAG systems.",
+      "pitch_note": "I am a Senior Associate Software Engineer specializing in Python, Fullstack development, and production Generative AI systems. While my background centers on enterprise RAG pipelines, AWS cloud architecture, and LLM evaluation rather than Computer Vision, I have a strong track record of rapidly mastering new technical domains and delivering end-to-end AI solutions. I would welcome the opportunity to bring my Python engineering and AI orchestration skills to your team.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-18T10:21:58.258624+00:00",
+      "updated_at": "2026-12-18T10:21:58.258639+00:00"
+    },
+    {
+      "id": "72a0dcf703f9bd84",
+      "platform": "linkedin",
+      "title": "Senior Manager, Software Engineering",
+      "company": "Walmart Global Tech India",
+      "url": "https://www.linkedin.com/jobs/view/4485858248/",
+      "location": "Chennai",
+      "salary_lpa": null,
+      "jd_text": "Exp: 7+ yrs\n\n\n\n\nLocation Option: Chennai - WFO HYBRID \n\n\n\n\nJob Description:\n\n\n\n\nSenior Software Developer \u2013 AI Platform Engineering (B2B Integration)\n\nLocation: Chennai, India (Hybrid / Remote within India)\n\nDepartment: Product Development / AI Engineering\n\nWorking Model: Agile (Scrum)\n\nExperience: 7 \u201314 Years\n\nRole Overview\n\nWe are looking for a highly motivated Senior Software Developer with strong engineering expertise and practical experience in modern AI technologies.\n\nIn this role, you will design and develop enterprise-grade services that combine Java-based microservices, cloud-native architectures, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI-driven workflows.\n\nYou will work closely with software engineers, architects, product owners, and platform teams to deliver scalable, secure, observable, and maintainable solutions for global enterprise customers.\n\nThis position is ideal for developers who enjoy building production-ready systems and applying AI technologies to solve real-world business and integration challenges.\n\nKey Responsibilities\n\nPlatform Development\n\nDesign, develop, and maintain enterprise-grade backend services using Java and Spring Boot.\nBuild scalable microservices and APIs that support AI-enabled platform capabilities.\nDevelop integrations between internal systems, cloud services, and external AI platforms.\nImplement event-driven architectures using Kafka or similar messaging technologies.\nContribute to platform components that support enterprise-scale B2B integration scenarios.\n\nAI Engineering\n\nDevelop AI-powered application features using Large Language Models (LLMs).\nImplement Retrieval-Augmented Generation (RAG) solutions, semantic search, and knowledge retrieval capabilities.\nDesign prompt orchestration, context management, and AI workflow logic.\nIntegrate AI tools, external services, and agent-based workflows into enterprise applications.\nContribute to the implementation of AI governance, guardrails, and responsible AI practices.\nEvaluate and adopt emerging AI frameworks, technologies, and engineering approaches.\n\nCloud & DevOps\n\nDevelop and deploy cloud-native applications on modern cloud platforms.\nBuild and maintain containerized workloads using Docker and Kubernetes.\nContribute to CI/CD pipelines, deployment automation, and release processes.\nSupport platform scalability, reliability, resilience, and operational excellence.\n\nEngineering Excellence\n\nImplement automated testing strategies including unit, integration, and component testing.\nParticipate in architecture discussions, design reviews, and code reviews.\nApply software engineering best practices, clean code principles, and design patterns.\nImplement observability through logging, metrics, tracing, and monitoring.\nTroubleshoot and resolve issues across development, test, and production environments.\nMentor junior team members and contribute to knowledge sharing within the team.\n\nAgile Collaboration\n\nActively participate in Scrum ceremonies and Agile development activities.\nCollaborate with cross-functional teams across engineering, architecture, product management, and operations.\nContribute to continuous improvement initiatives and engineering excellence programs.\n\nRequired Technical Skills\n\nCore Backend Engineering\n\nStrong hands-on experience with Java.\nStrong experience with Spring Boot and enterprise application development.\nSolid understanding of microservice architectures and distributed systems.\nExperience designing and developing REST APIs.\nStrong SQL and relational database knowledge (PostgreSQL, Oracle, or similar).\nExperience with event-driven systems and messaging technologies such as Kafka.\n\nAI & Generative AI\n\nExperience working with AI-assisted development tools such as GitHub Copilot, Claude, or similar solutions.\nExperience building applications that leverage Large Language Models (LLMs).\nPractical knowledge of Retrieval-Augmented Generation (RAG) architectures.\nUnderstanding of prompt engi",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 7+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-18T10:21:58.294910+00:00",
+      "updated_at": "2026-12-18T10:21:58.294916+00:00"
     }
   ]
 }
