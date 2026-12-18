@@ -1,7 +1,7 @@
 # Unified Job Suite Report — 2026-12-18
 
 - **Auto-Applied:** 91
-- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 125
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 127
 
 ## Manual-Apply Queue
 - **[linkedin] Generative AI Engineer** @ Scoutit (Match: 92/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4501458480/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Scoutit_Generative_AI_Engineer_799d2c.pdf`
@@ -110,6 +110,7 @@
 - **[smartrecruiters] Senior AI & Data Engineer** @ Bosch (Match: 70/100, HM: MODERATE_FIT 3/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000162671589-senior-ai-data-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Senior_AI_Data_Engineer_225d5e.pdf`
 - **[wellfound] Software Engineer** @ Early Stage Startup (Match: 70/100, HM: STRONG_FIT 5/5) — [Job Link](https://wellfound.com/jobs/5243205-software-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_Software_Engineer_db0cb5.pdf`
 - **[wellfound] Software Development Engineer (SDE)** @ In officeBengaluru₹8L – ₹16L • 0.0% – 0.1% (Match: 70/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/936512-ai-sde) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_In_officeBengaluru_8L_16_Software_Development_Eng_c75dce.pdf`
+- **[linkedin] Sr Software Engineer** @ PayPal (Match: 68/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4503979424/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_PayPal_Sr_Software_Engineer_7e4892.pdf`
 - **[linkedin] Full Stack Software Engineer** @ VIAVI Solutions (Match: 68/100, HM: MODERATE_FIT 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4502354821/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_VIAVI_Solutions_Full_Stack_Software_Engi_ac7890.pdf`
 - **[career_page] Remote Machine Learning Engineer** @ Scopic (Match: 68/100, HM: MODERATE_FIT 3/5) — [Job Link](https://himalayas.app/companies/scopic/jobs/remote-machine-learning-engineer) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Scopic_Remote_Machine_Learning__4bd7bc.pdf`
 - **[career_page] Senior Software Engineer** @ Collaboration.Ai (Match: 68/100, HM: MODERATE_FIT 3/5) — [Job Link](https://weworkremotely.com/remote-jobs/collaboration-ai-senior-software-engineer-1) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Collaboration_Ai_Senior_Software_Engineer_510094.pdf`
@@ -118,6 +119,7 @@
 - **[ashby] Storage Platform Engineer** @ Supabase (Match: 68/100, HM: STRETCH 3/5) — [Job Link](https://jobs.ashbyhq.com/supabase/463d8cd7-3092-44eb-b80e-8d21008e569e) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Supabase_Storage_Platform_Enginee_a98664.pdf`
 - **[linkedin] AI ML | GenAI | DS** @ l (Match: 68/100, HM: MODERATE_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4501499738/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_l_AI_ML_GenAI_DS_bcb81c.pdf`
 - **[smartrecruiters] Research Engineer – Generative AI and Computer Vision** @ Bosch (Match: 66/100, HM: STRETCH 3/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000155700095-research-engineer-generative-ai-and-computer-vision) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Research_Engineer_Genera_0d69e0.pdf`
+- **[wellfound] Senior Software Engineer (Autofill Coverage)** @ Early Stage Startup (Match: 65/100, HM: MODERATE_FIT 4/5) — [Job Link](https://wellfound.com/jobs/5375988-senior-software-engineer-autofill-coverage) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_Senior_Software_Engineer_a1ddad.pdf`
 - **[wellfound] Senior Software Engineer** @ Early Stage Startup (Match: 65/100, HM: MODERATE_FIT 3/5) — [Job Link](https://wellfound.com/jobs/4287625-senior-software-engineer) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_Senior_Software_Engineer_60993b.pdf`
 - **[linkedin] Sr Gen AI Engineer - 5 years - Immediate Joiners** @ ResourceTree Global Services Pvt Ltd (Match: 65/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4501134262/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_ResourceTree_Global_Serv_Sr_Gen_AI_Engineer_5_yea_f8e374.pdf`
 - **[smartrecruiters] AI Solution Architect** @ Bosch (Match: 65/100, HM: STRETCH 3/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000142723279-ai-solution-architect) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_AI_Solution_Architect_372f4b.pdf`

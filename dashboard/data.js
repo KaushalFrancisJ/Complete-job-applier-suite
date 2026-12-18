@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-18T11:05:35.064100+00:00",
+  "updated_at": "2026-12-18T11:20:33.516129+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -20037,6 +20037,87 @@ window.JOB_SUITE_DATA = {
       "portal_error": "",
       "discovered_at": "2026-12-18T10:53:28.572194+00:00",
       "updated_at": "2026-12-18T10:54:07.332966+00:00"
+    },
+    {
+      "id": "7e4892421a051ca5",
+      "platform": "linkedin",
+      "title": "Sr Software Engineer",
+      "company": "PayPal",
+      "url": "https://www.linkedin.com/jobs/view/4503979424/",
+      "location": "Chennai",
+      "salary_lpa": null,
+      "jd_text": "The Company\nPayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy.\n\nWe operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers.\n\nWe offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade.\n\nOur beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do \u2013 and they push us to ensure we take care of ourselves, each other, and our communities.\n\nJob Summary:\n\nDevelop, implement and maintain advanced AI based monitoring platform with cutting edge big data capability. Your role will involve building scalable monitoring pipelines, ensuring data quality, and fix issues in production environments to drive business insights and improve customer experiences.\n\nJob Description:\n\nEssential Responsibilities: \n\n\nDelivers complete solutions spanning all phases of the Software Development Lifecycle (SDLC) (design, implementation, testing, delivery and operations), based on definitions from more senior roles.\nAdvises immediate management on project-level issues\nGuides junior engineers\nOperates with little day-to-day supervision, making technical decisions based on knowledge of internal conventions and industry best practices\nApplies knowledge of technical best practices in making decisions\n\n\nMinimum Qualifications:\n\n\n3+ years relevant experience and a Bachelor\u2019s degree OR Any equivalent combination of education and experience.\n\n\nAdditional Responsibilities & Preferred Qualifications:\n\nEssential Responsibilities:\n\n\nDelivers complete solutions spanning all phases of the Software Development Lifecycle (SDLC) (design, implementation, testing, delivery and operations), based on definitions from more senior roles.\nAdvises immediate management on project-level issues\nGuides junior engineers\nOperates with little day-to-day supervision, making technical decisions based on knowledge of internal conventions and industry best practices\nApplies knowledge of technical best practices in making decisions \n\n\nMinimum Qualifications:\n\n\nMinimum of 8 years of relevant work experience and a Bachelor's degree or equivalent experience.\nPreferred Qualifications\n\n\nEssential Responsibilities:\n\n\nMonitor, optimize and maintain ETL pipelin",
+      "status": "MANUAL_QUEUE",
+      "route": "manual",
+      "match_score": 68,
+      "archetype": "AI & Backend Software Engineer",
+      "reasoning": "The role aligns well with Kaushal's experience building production AI evaluation harnesses, scalable event-driven pipelines (AWS SQS/Lambda), and full-cycle SDLC ownership in Chennai. The main gap is the 3+ years experience requirement for a Senior Software Engineer title compared to his 1.5 YOE, though his rapid promotion to Senior Associate helps offset this.",
+      "pitch_note": "I am a Senior Associate Software Engineer in Chennai with a track record of owning full-cycle SDLC delivery, from architecting event-driven AWS SQS/Lambda pipelines to building production LLM-as-a-judge evaluation systems. Having earned a promotion within my first year by driving 40% accuracy gains in production AI workflows, I am eager to bring that same ownership and reliability focus to PayPal's AI-based monitoring platform. My background in scalable data ingestion, data quality validation, and production issue resolution aligns directly with your team's mission.",
+      "hiring_manager_audit": {
+        "verdict": "STRETCH",
+        "audit_score": 3,
+        "key_selling_points": [
+          "Production AI data quality & evaluation: Built a custom LLM-as-a-judge evaluation harness (Faithfulness and Answer Relevancy) and metadata-aware PgVector ingestion pipeline, directly supporting AI data quality.",
+          "Scalable event-driven pipelines: Designed asynchronous AWS SQS and Lambda processing pipelines and improved production RAG accuracy by 40%.",
+          "Full-cycle SDLC ownership & fast-track growth: Promoted to Senior Associate within the first year, owning end-to-end architecture, REST APIs, DB migrations, and production releases."
+        ],
+        "gaps_to_address": [
+          "Experience tenure: JD requires 3+ years of relevant experience while current tenure is ~1.8 years (April 2025\u2013Present); frame via rapid promotion to Senior Associate and end-to-end production ownership.",
+          "Big data & monitoring platform specifics: CV focuses on RAG/LLM pipelines and AWS SQS/Lambda rather than big data monitoring stacks; frame automated AI evaluation, event-driven reliability, and production debugging as transferable monitoring and data-quality experience."
+        ],
+        "tailoring_instructions": "1. Professional Summary: Emphasize 'scalable event-driven data pipelines', 'production AI evaluation & data quality', and 'full-cycle SDLC ownership' to mirror the JD. 2. Experience (Payday Suite): Lead with Cloud Architecture & Reliability (AWS SQS/Lambda) and Automated AI Evaluation (data quality/validation) before RAG optimization; highlight any production incident resolution, mentoring of junior engineers, or cross-team technical decisions. 3. Projects: Keep the Multi-Agent Job Search Suite concise and highlight fault-tolerant streaming and structured validation in the NVIDIA NIM Coding Agent to reinforce reliability engineering.",
+        "outreach_target": "Engineering Manager / Staff Engineer (AI & Data Monitoring)",
+        "outreach_message": "Hi [Name], I'm a Senior Associate Engineer building production AI evaluation harnesses and scalable AWS SQS/Lambda pipelines. Your AI-based monitoring platform role at PayPal Chennai aligns closely with my work in data quality and full-cycle SDLC delivery. Would love to connect!"
+      },
+      "outreach_message": "Hi [Name], I'm a Senior Associate Engineer building production AI evaluation harnesses and scalable AWS SQS/Lambda pipelines. Your AI-based monitoring platform role at PayPal Chennai aligns closely with my work in data quality and full-cycle SDLC delivery. Would love to connect!",
+      "tailored_tex_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_PayPal_Sr_Software_Engineer_7e4892.tex",
+      "tailored_pdf_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_PayPal_Sr_Software_Engineer_7e4892.pdf",
+      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "form_draft": [],
+      "portal_error": "",
+      "discovered_at": "2026-12-18T11:17:12.676912+00:00",
+      "updated_at": "2026-12-18T11:19:05.733240+00:00"
+    },
+    {
+      "id": "a1ddad831c2f3d8b",
+      "platform": "wellfound",
+      "title": "Senior Software Engineer (Autofill Coverage)",
+      "company": "Early Stage Startup",
+      "url": "https://wellfound.com/jobs/5375988-senior-software-engineer-autofill-coverage",
+      "location": "Remote (India)",
+      "salary_lpa": null,
+      "jd_text": "Senior Software Engineer (Autofill Coverage) at Early Stage Startup on Wellfound. Compensation: Competitive. Location: Remote (India).",
+      "status": "MANUAL_QUEUE",
+      "route": "manual",
+      "match_score": 65,
+      "archetype": "Software Engineer",
+      "reasoning": "The Senior Software Engineer (Autofill Coverage) role aligns with Kaushal's SWE background, particularly his experience building Playwright-based browser automation and a configurable dynamic form engine. However, the Senior title may be a stretch for 1.5 YOE, and the sparse job description leaves the exact tech stack unspecified.",
+      "pitch_note": "Hi team, I'm Kaushal, a Senior Associate Software Engineer with experience building fullstack web applications, dynamic form engines, and Playwright-based browser automation. I recently architected a multi-agent job application suite handling complex ATS form interactions and conditional routing, which directly translates to improving autofill coverage. I'd love to bring this hands-on automation and fullstack experience to your early-stage team.",
+      "hiring_manager_audit": {
+        "verdict": "MODERATE_FIT",
+        "audit_score": 4,
+        "key_selling_points": [
+          "Direct domain relevance: built a Playwright-based Multi-Agent Job Search & Application Suite automating form-filling and routing across job portals and company ATS career pages.",
+          "Dynamic form & schema expertise: engineered a configurable dynamic form engine and API layer for nested DB schemas without redeployment.",
+          "Production AI evaluation & reliability: built an LLM-as-a-judge evaluation harness (structured JSON scoring) and event-driven AWS SQS/Lambda pipelines.",
+          "Accelerated ownership: promoted to Senior Associate within the first year, owning fullstack modules (Next.js, Node.js, Express.js, MySQL) end-to-end."
+        ],
+        "gaps_to_address": [
+          "Seniority & tenure: ~1.5 years of professional experience (since April 2025) is light for a Senior SWE title; frame around rapid promotion, end-to-end module ownership, and production impact.",
+          "Browser/extension specifics: JD is brief on stack details for 'Autofill Coverage' (e.g., Chrome extensions, DOM heuristics); highlight Playwright ATS automation and dynamic form-mapping skills."
+        ],
+        "tailoring_instructions": "1. Summary: Emphasize fullstack ownership, browser/ATS form automation, and dynamic form engines. 2. Projects: Move 'Multi-Agent Job Search & Application Suite' to the top of Projects and expand on Playwright-based ATS/portal form-filling, field mapping, and conditional auto-apply routing. 3. Experience: Highlight the 'Dynamic Feature Governance' (configurable dynamic form engine) and 'Automated AI Evaluation' bullets prominently to show both form-schema flexibility and automated coverage/accuracy validation.",
+        "outreach_target": "Founding Engineer / Hiring Manager / Engineering Lead",
+        "outreach_message": "Hi! Saw the Senior SWE (Autofill Coverage) role on Wellfound. I've built Playwright-based ATS/form automation & a dynamic form engine, plus production LLM evals. Would love to connect and share how I can help scale your autofill coverage."
+      },
+      "outreach_message": "Hi! Saw the Senior SWE (Autofill Coverage) role on Wellfound. I've built Playwright-based ATS/form automation & a dynamic form engine, plus production LLM evals. Would love to connect and share how I can help scale your autofill coverage.",
+      "tailored_tex_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Early_Stage_Startup_Senior_Software_Engineer_a1ddad.tex",
+      "tailored_pdf_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Early_Stage_Startup_Senior_Software_Engineer_a1ddad.pdf",
+      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "form_draft": [],
+      "portal_error": "",
+      "discovered_at": "2026-12-18T11:16:33.069443+00:00",
+      "updated_at": "2026-12-18T11:20:33.472429+00:00"
     }
   ]
 };
