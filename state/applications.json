@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:40:27.660681+00:00",
+  "updated_at": "2026-12-18T10:54:07.370473+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -20012,6 +20012,31 @@
       "portal_error": "",
       "discovered_at": "2026-12-18T10:40:27.621227+00:00",
       "updated_at": "2026-12-18T10:40:27.633314+00:00"
+    },
+    {
+      "id": "f628ec7aa3937614",
+      "platform": "linkedin",
+      "title": "Full Stack Engineer-III",
+      "company": "Big Bang Boom Solutions Private Limited",
+      "url": "https://www.linkedin.com/jobs/view/4502081538/",
+      "location": "Chennai (On-site)",
+      "salary_lpa": null,
+      "jd_text": "Archer is collaborating with Accenture to connect them with exceptional professionals for this role.\n\nProject Role\n\nAI Infrastructure Architect\n\nProject Role Description\n\nArchitect and build custom Artificial Intelligence (AI) infrastructure/hardware solutions. Optimize AI infrastructure/hardware performance, power consumption, cost and scalability of computational stack. Advise on AI infrastructure technology and vendor evaluation, selection and full stack integration.\n\nMust Have Skills\n\nGenerative AI\n\nGood To Have Skills\n\nMicrosoft Azure Data Services\n\nMinimum\n\n5\n\nYear(s) Of Experience Is Required\n\nEducational Qualification : \n\n15 years full time education\n\nRole Summary / Description\n\nAI Powered Tech Talent\n\nEngineer role in AI LLM Technology Architecture. Hands-on engineering role focused on designing, building, integrating, testing and operationalizing enterprise-grade LLM, GenAI and agentic AI components across active client engagements.\n\nOwn platform-specific engineering on Azure, translating high-level architecture into working, production-quality components for LLM-driven applications, RAG pipelines, multi-agent workflows and AI platform integrations.\n\nBring practical industry experience in banking, insurance, healthcare, public sector, retail or energy to identify domain data, process constraints, controls and adoption risks while designing GenAI solutions that are safe, scalable and relevant.\n\nOperate as a hands-on technical lead or engineering lead, contributing code, design decisions, reusable patterns and engineering documentation.\n\nKey Responsibilities\n\nDesign and build LLM application components including prompts, tools, agents, orchestration flows, memory/context handling, retrieval pipelines and evaluation harnesses.\n\nCreate Foundry-based agents with enterprise tools, knowledge and memory integrate Azure AI Search for RAG implement secure API/tool calls through API Management, Logic Apps and Functions instrument traces, evaluations, guardrails and policy controls for production agents.\n\nImplement data ingestion, parsing, chunking, enrichment, embeddings, vector search and retrieval workflows for structured and unstructured enterprise content.\n\nEngineer safety and control components including PII detection/redaction, prompt-injection defenses, content filters, guardrails, authentication, authorization, lineage and audit logging.\n\nCollaborate with architects, data engineers, product owners and security stakeholders to convert solution designs into tested, observable and maintainable software components.\n\nMaintain technical artifacts such as component designs, integration specifications, deployment runbooks, evaluation results and reusable engineering patterns.\n\nRequired Qualifications\n\nBachelor s degree in Computer Science, Computer Engineering, Data Science, AI/ML, Information Technology or a related engineering discipline.\n\nHands-on coding experience in Python and strong understanding of APIs, distributed systems, CI/CD, testing, observability and secure SDLC practices.\n\nExperience delivering AI/ML or data products in at least one industry domain such as banking, insurance, healthcare, public sector, retail or energy.\n\nRequired Skills/ Experience\n\nHands-on experience with Microsoft Foundry / Azure AI Foundry, Foundry Agent Service, Azure OpenAI models, Azure AI Search, Prompt Flow, Azure Functions, Logic Apps, API Management, Event Grid, Microsoft Fabric, Entra ID, Key Vault, Azure Monitor and Application Insights.\n\nStrong understanding of LLM application architecture patterns including RAG, function/tool calling, agent orchestration, model invocation, prompt engineering, embeddings, vector databases and evaluation metrics.\n\nAbility to implement traditional ML and GenAI components across ingestion, feature/data preparation, model integration, deployment, monitoring and continuous improvement.\n\nPractical knowledge of security, privacy, governance, performance, scalability, reliability and cost controls for prod",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 42,
+      "archetype": "AI Infrastructure / GenAI Architect",
+      "reasoning": "While the candidate's GenAI, RAG, and multi-agent orchestration experience aligns with the core LLM engineering responsibilities, the role requires a minimum of 5 years of experience (vs. 1.5 YOE) and deep hands-on expertise in the Microsoft Azure AI Foundry ecosystem, whereas the candidate's cloud experience is on AWS.",
+      "pitch_note": "I am a Senior Associate Fullstack and GenAI Engineer with hands-on experience building production RAG pipelines, metadata-aware vector ingestion systems, and custom LLM-as-a-judge evaluation harnesses. At Payday Suite, I improved RAG chatbot accuracy by 40% and architected event-driven cloud services alongside a LangGraph multi-agent orchestrator. Although my cloud background is primarily in AWS rather than Azure AI Foundry, my strong foundation in Python, distributed systems, and enterprise GenAI delivery enables me to ramp up quickly on Azure-based LLM architectures.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "form_draft": [],
+      "portal_error": "",
+      "discovered_at": "2026-12-18T10:53:28.572194+00:00",
+      "updated_at": "2026-12-18T10:54:07.332966+00:00"
     }
   ]
 }
