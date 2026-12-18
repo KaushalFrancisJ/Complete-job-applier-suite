@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:13:38.807725+00:00",
+  "updated_at": "2026-12-18T09:39:34.443571+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -18139,6 +18139,270 @@
       "notes": "",
       "discovered_at": "2026-12-18T09:13:38.764179+00:00",
       "updated_at": "2026-12-18T09:13:38.764190+00:00"
+    },
+    {
+      "id": "9e91c1763bd2532b",
+      "platform": "linkedin",
+      "title": "Generative AI Engineer",
+      "company": "Scoutit",
+      "url": "https://www.linkedin.com/jobs/view/4503957712/",
+      "location": "Chennai (Hybrid)",
+      "salary_lpa": null,
+      "jd_text": "We're looking for Python MLGenAI Engineers!\n\n\n\n\nResponsibilities\n\n\n\n\nDesign and develop GenAI applications using Python and enterprise LLM platforms.\nBuild scalable data pipelines for structured and unstructured data processing.\nImplement Retrieval-Augmented Generation (RAG) systems and vector-based search solutions.\nIntegrate LLMs with enterprise applications through APIs and workflows.\nDevelop cloud-native AI services on AWS, Azure, GCP, Databricks (DBRX), or Snowflake.\nCreate agent-based solutions using LangChain and LangGraph.\nEnsure data quality, governance, and security compliance across AI workflows.\nOptimize performance, scalability, and reliability of AI solutions.\n\n\n\n\nSkills and Qualifications\n\n\n\n\n1+ years of experience with Hugging Face, LangChain, OpenAI, Anthropic, Gemini, or open-source LLMs.\nFamiliarity with knowledge graphs and semantic search.\nExperience building production-grade GenAI solutions\nTechnical and Professional Requirements:\nPython, SQL, ETL/ELT, Data Modeling, Data Quality, Cloud-native Development, API Integration, Data Engineering, ETL, Document Processing, Workflow design, knowledge of LLM development, RAG, Prompt Engineering, AI Coding Assistants\n\n\n\n\nPreferred Skills:\n\n\n\n\nAI-Data science\nML Platform\n\n\n\n\n(Note: Relevant applicants will receive an email requesting additional information as part of the next stage. The application process will be completed directly on the team's designated platform, and all subsequent communication and decisions regarding the opportunity are managed by the respective hiring team.)\n\n\u2026 more",
+      "status": "MANUAL_QUEUE",
+      "route": "manual",
+      "match_score": 88,
+      "archetype": "Generative AI Engineer",
+      "reasoning": "Kaushal's 1.5 YOE building production RAG pipelines, metadata-aware PgVector ingestion systems, AWS cloud services, and LangGraph/LangChain multi-agent workflows aligns directly with Scoutit's requirements in Chennai.",
+      "pitch_note": "I am a Senior Associate Software Engineer based in Chennai with 1.5 years of experience building production-grade GenAI systems, including a RAG pipeline where metadata-aware PgVector indexing improved response accuracy by 40%. My background spans Python, AWS (Bedrock, SQS, Lambda), LangChain, and LangGraph, alongside designing custom LLM-as-a-judge evaluation harnesses and multi-agent orchestrators. I would love to bring this hands-on experience in scalable data pipelines and enterprise LLM integration to Scoutit's Generative AI Engineer role.",
+      "hiring_manager_audit": {
+        "verdict": "STRONG_FIT",
+        "audit_score": 4,
+        "key_selling_points": [
+          "Production RAG & Vector Search: Improved RAG chatbot accuracy by 40% using metadata-aware embeddings (AWS Bedrock Titan) and PgVector.",
+          "LangChain & LangGraph Agents: Architected a multi-agent LangGraph orchestrator and custom LangChain BaseChatModel adapter with structured Pydantic outputs.",
+          "Scalable Cloud & Data Pipelines: Built enterprise document ingestion/chunking pipelines and event-driven AWS SQS/Lambda workflows.",
+          "AI Evaluation & Governance: Created an LLM-as-a-judge evaluation harness (Faithfulness & Answer Relevancy) and tenant-based feature access control."
+        ],
+        "gaps_to_address": [
+          "Knowledge Graphs: CV highlights vector/semantic search (PgVector) but lacks explicit knowledge graph experience; frame metadata-aware indexing and relational schema modeling as adjacent.",
+          "Databricks/Snowflake/Azure/GCP: Experience is primarily AWS-native (Bedrock, SQS, Lambda); emphasize transferable cloud-native and ETL/ELT data engineering fundamentals.",
+          "Data Quality & Security Compliance: Explicitly connect the LLM-as-a-judge validation harness and tenant-based access control to enterprise AI governance and quality."
+        ],
+        "tailoring_instructions": "1. Summary: Lead with 'Python & Generative AI Engineer' and highlight production RAG, LangGraph/LangChain agents, and AWS cloud-native pipelines. 2. Experience: Group or emphasize Python, SQL, ETL/document processing, and API integration; frame tenant-based access control and LLM-as-a-judge evaluation under data quality and AI governance. 3. Projects: Keep the Multi-Agent Job Search Suite prominent to showcase LangGraph/LangChain depth, and ensure the NVIDIA NIM Desktop Coding Agent bullet is complete (fix the truncated 'zero-latency' line) to highlight AI Coding Assistant experience.",
+        "outreach_target": "Engineering Lead / Hiring Manager at Scoutit",
+        "outreach_message": "Hi! I'm a GenAI Engineer in Chennai with production experience in RAG (PgVector, AWS Bedrock), LangGraph/LangChain agents, and event-driven AWS pipelines. I'd love to connect and learn more about the Generative AI Engineer role at Scoutit."
+      },
+      "outreach_message": "Hi! I'm a GenAI Engineer in Chennai with production experience in RAG (PgVector, AWS Bedrock), LangGraph/LangChain agents, and event-driven AWS pipelines. I'd love to connect and learn more about the Generative AI Engineer role at Scoutit.",
+      "tailored_tex_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Scoutit_Generative_AI_Engineer_9e91c1.tex",
+      "tailored_pdf_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Scoutit_Generative_AI_Engineer_9e91c1.pdf",
+      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "discovered_at": "2026-12-18T09:29:30.842578+00:00",
+      "updated_at": "2026-12-18T09:29:30.842593+00:00"
+    },
+    {
+      "id": "fd33d7c2874bfddd",
+      "platform": "linkedin",
+      "title": "AI Engineer",
+      "company": "Pantech e Learning",
+      "url": "https://www.linkedin.com/jobs/view/4502048882/",
+      "location": "Chennai (On-site)",
+      "salary_lpa": null,
+      "jd_text": "Company Description Pantech e Learning is an education-focused technology organization that specializes in delivering industry-relevant training and hands-on learning experiences in emerging technologies. The company works closely with academic institutions and professionals to bridge the gap between theoretical knowledge and practical applications in fields such as AI, data science, and software engineering. Pantech e Learning emphasizes applied learning, project-based outcomes, and mentorship to help learners build career-ready skills. Team members collaborate in a dynamic environment that values innovation, continuous improvement, and learner success.\nRole Description The AI Engineer role at Pantech e Learning is a full-time, on-site position based in Chennai. The AI Engineer will design, develop, and deploy AI models and solutions, with a focus on pattern recognition, neural networks, and natural language processing (NLP) applications. Day-to-day responsibilities include researching and prototyping new algorithms, building and optimizing machine learning pipelines, and integrating AI components into software products and learning platforms. The role involves writing clean, efficient code, collaborating with cross-functional teams (such as content developers and platform engineers), and documenting technical work for internal use and educational materials. The AI Engineer will also support performance evaluation, model tuning, and the implementation of best practices in AI development and responsible AI use.\nQualifications\n\n\nStrong foundation in Computer Science, including data structures, algorithms, and software design principles.\nPractical experience with Pattern Recognition and Neural Networks, including building and training machine learning models.\nHands-on skills in Software Development, with proficiency in at least one major programming language commonly used in AI (such as Python, Java, or C++).\nExperience with Natural Language Processing (NLP) techniques and frameworks, and the ability to apply them to real-world problems.\nFamiliarity with machine learning libraries and tools (e.g., TensorFlow, PyTorch, scikit-learn) and version control systems (e.g., Git).\nBachelor\u2019s or higher degree in Computer Science, Artificial Intelligence, Data Science, or a related field, or equivalent practical experience.\nAbility to work on-site in Chennai, collaborate effectively in a team environment, and communicate complex technical concepts clearly.\nExperience with deploying models to production environments, cloud platforms, or edge devices is a plus.\nInterest in educational technology and contributing to learning resources or training programs is beneficial.\n\u2026 more",
+      "status": "MANUAL_QUEUE",
+      "route": "manual",
+      "match_score": 72,
+      "archetype": "AI / NLP Engineer",
+      "reasoning": "Strong alignment in Python, NLP/LLM application development, cloud deployment (AWS), and integrating AI into software products in Chennai. Minor gap in explicit classical ML/deep learning framework experience (PyTorch, TensorFlow, scikit-learn) compared to the candidate's GenAI/RAG focus.",
+      "pitch_note": "As a Senior Associate with 1.5 years of experience in Chennai, I have architected production-grade NLP and RAG pipelines using Python, AWS, and PgVector, improving response accuracy by 40%. My background spans end-to-end AI system integration, automated LLM evaluation, and fullstack product delivery, which aligns well with building and deploying AI solutions into Pantech e Learning's platforms. I am excited to bring my hands-on engineering skills and passion for applied AI to your on-site team.",
+      "hiring_manager_audit": {
+        "verdict": "MODERATE_FIT",
+        "audit_score": 4,
+        "key_selling_points": [
+          "Production NLP & AI Engineering: Improved RAG chatbot accuracy by 40% using metadata-aware embeddings (AWS Bedrock Titan) and PgVector retrieval.",
+          "Evaluation & Pipeline Rigor: Built a custom LLM-as-a-judge evaluation harness (Faithfulness/Answer Relevancy) and event-driven AWS SQS/Lambda pipelines.",
+          "Strong Python & Software Engineering Foundation: Rapid promotion to Senior Associate within 1 year, owning full-stack architecture (Next.js, Node.js, Python) and production releases.",
+          "Location & Collaboration Fit: Based in Chennai (matching the on-site requirement) with experience translating complex AI architectures into structured, documented systems."
+        ],
+        "gaps_to_address": [
+          "Classical ML / Pattern Recognition & Neural Networks: The JD emphasizes Pattern Recognition, Neural Networks, and frameworks like TensorFlow, PyTorch, and scikit-learn, whereas the CV focuses heavily on GenAI, RAG, and LLM orchestration.",
+          "Educational Content & Mentorship Alignment: Pantech e Learning values documenting technical work for educational materials and applied learning; the CV should highlight technical documentation, mentoring, or knowledge-sharing.",
+          "CS Fundamentals & Degree: Ensure the Education section clearly lists the Bachelor's degree in CS/AI/Data Science (or equivalent) to satisfy the baseline qualification."
+        ],
+        "tailoring_instructions": "1. Professional Summary: Reframe to emphasize 'AI Engineer' with strong foundations in NLP, machine learning pipelines, and production deployment alongside GenAI/RAG. 2. Experience Bullets: Highlight similarity scoring algorithms, vector embeddings, and automated performance evaluation/model tuning; add a note on technical documentation or cross-functional collaboration with product/content teams if applicable. 3. Skills Section (if present in LaTeX): Group Python, NLP, Embeddings/Vector Search, and Cloud Deployment (AWS) prominently; only list PyTorch/TensorFlow/scikit-learn if you have genuine hands-on project or coursework experience with them. 4. Location: Keep Chennai, Tamil Nadu prominent to signal immediate on-site availability.",
+        "outreach_target": "AI Engineering Lead / Technical Hiring Manager at Pantech e Learning",
+        "outreach_message": "Hi, I'm Kaushal, a Senior Associate & AI Engineer in Chennai. I've built production RAG pipelines (+40% accuracy), LLM-as-a-judge evals, and Python/AWS AI systems. Excited by Pantech e Learning's applied AI mission\u2014would love to connect regarding the AI Engineer role!"
+      },
+      "outreach_message": "Hi, I'm Kaushal, a Senior Associate & AI Engineer in Chennai. I've built production RAG pipelines (+40% accuracy), LLM-as-a-judge evals, and Python/AWS AI systems. Excited by Pantech e Learning's applied AI mission\u2014would love to connect regarding the AI Engineer role!",
+      "tailored_tex_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Pantech_e_Learning_AI_Engineer_fd33d7.tex",
+      "tailored_pdf_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Pantech_e_Learning_AI_Engineer_fd33d7.pdf",
+      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "discovered_at": "2026-12-18T09:31:30.458650+00:00",
+      "updated_at": "2026-12-18T09:31:30.458658+00:00"
+    },
+    {
+      "id": "4a1dc9f64b8be794",
+      "platform": "linkedin",
+      "title": "AI / ML Engineer",
+      "company": "Accenture in India",
+      "url": "https://www.linkedin.com/jobs/view/4503742451/",
+      "location": "Chennai",
+      "salary_lpa": null,
+      "jd_text": "The Company\nPayPal has been revolutionizing commerce globally for more than 25 years. Creating innovative experiences that make moving money, selling, and shopping simple, personalized, and secure, PayPal empowers consumers and businesses in approximately 200 markets to join and thrive in the global economy.\n\nWe operate a global, two-sided network at scale that connects hundreds of millions of merchants and consumers. We help merchants and consumers connect, transact, and complete payments, whether they are online or in person. PayPal is more than a connection to third-party payment networks. We provide proprietary payment solutions accepted by merchants that enable the completion of payments on our platform on behalf of our customers.\n\nWe offer our customers the flexibility to use their accounts to purchase and receive payments for goods and services, as well as the ability to transfer and withdraw funds. We enable consumers to exchange funds more safely with merchants using a variety of funding sources, which may include a bank account, a PayPal or Venmo account balance, PayPal and Venmo branded credit products, a credit card, a debit card, certain cryptocurrencies, or other stored value products such as gift cards, and eligible credit card rewards. Our PayPal, Venmo, and Xoom products also make it safer and simpler for friends and family to transfer funds to each other. We offer merchants an end-to-end payments solution that provides authorization and settlement capabilities, as well as instant access to funds and payouts. We also help merchants connect with their customers, process exchanges and returns, and manage risk. We enable consumers to engage in cross-border shopping and merchants to extend their global reach while reducing the complexity and friction involved in enabling cross-border trade.\n\nOur beliefs are the foundation for how we conduct business every day. We live each day guided by our core values of Inclusion, Innovation, Collaboration, and Wellness. Together, our values ensure that we work together as one global team with our customers at the center of everything we do \u2013 and they push us to ensure we take care of ourselves, each other, and our communities.\n\nJob Summary:\n\nWhat You Need To Know About The Role-\nAs full stack engineer in the Payouts team, you will work closely with your tech lead and senior engineers to design, build and deliver front-end and back-end features. You will turn well-defined requirements into reliable, well-tested code, contribute to the low-level design (LLD) of your features for your tech lead to review, and keep growing your skills with the support of the team.\n\nMeet our team\n\nOur Payouts team builds the platform and the merchant-facing experiences that businesses use to pay suppliers, creators, sellers and partners around the world, at scale.\n\nYou should thrive in a fast-paced environment and enjoy learning, rapid prototyping and iterative development. You should be passionate about bringing great experiences to life and comfortable working with back-end (Java and Spring Boot), Node.js and front-end (React and Next.js) tech stacks on Amazon Web Services (AWS), along with development frameworks and third-party libraries.\n\nJob Description:\n\nEssential Responsibilities: \n\n\nImplements tasks within the Software Development Lifecycle (SDLC), receiving structure and oversight from more experienced staff\nFollows well-established internal conventions and standard procedures\nUnderstands internal standards & processes an applies them to make technical decisions\nCollaborates with peers, manager, and project lead to gain understanding of tasks and review solutions\nMay contribute to code & design reviews\n\n\nMinimum Qualifications:\n\n\n1+ years relevant experience and a Bachelor\u2019s degree OR Any equivalent combination of education and experience.\n\n\nAdditional Responsibilities & Preferred Qualifications:\n\nYour way to impact\n\nYou will build the features and merchant-facing experiences that help busi",
+      "status": "MANUAL_QUEUE",
+      "route": "manual",
+      "match_score": 75,
+      "archetype": "Fullstack Engineer",
+      "reasoning": "The job description aligns well with Kaushal's fullstack experience in Next.js, Node.js, and AWS, though it also mentions Java/Spring Boot and has a title/company mismatch (listed as AI/ML Engineer at Accenture, but the JD describes a PayPal Fullstack Engineer role).",
+      "pitch_note": "I am a Senior Associate Software Engineer with production experience owning end-to-end fullstack modules using Next.js, Node.js, and AWS. At Payday Suite, I architected scalable REST APIs, database migrations, and event-driven AWS pipelines (SQS and Lambda) while earning a promotion within my first year. I am excited to bring my rapid prototyping and full-cycle delivery skills to build reliable merchant-facing experiences for your team.",
+      "hiring_manager_audit": {
+        "verdict": "MODERATE_FIT",
+        "audit_score": 4,
+        "key_selling_points": [
+          "Direct stack alignment on Next.js, Node.js, Express.js, and REST API/DB schema ownership in production.",
+          "Hands-on AWS event-driven architecture experience (SQS, Lambda) matching the Payouts team's cloud-native scale requirements.",
+          "Proven rapid growth (promoted to Senior Associate within 1 year) and end-to-end SDLC ownership."
+        ],
+        "gaps_to_address": [
+          "JD lists Java and Spring Boot for backend services, which are absent from the candidate's CV; frame Node.js/REST API and backend architecture skills as transferable.",
+          "JD emphasizes Payouts/fintech domain and low-level design (LLD) reviews; highlight enterprise SaaS reliability and schema/API design experience."
+        ],
+        "tailoring_instructions": "1. Summary: Emphasize Fullstack Engineering (Next.js, Node.js, AWS) first, positioning Generative AI as a value-add rather than the primary identity. 2. Experience: Move the 'Fullstack Engineering' and 'Cloud Architecture & Reliability' (AWS SQS/Lambda) bullets to the top of the Payday Suite section, highlighting LLD, API design, database migrations, and production reliability. 3. Projects: Keep concise to maintain a 1-page layout, focusing on system design and backend orchestration.",
+        "outreach_target": "Engineering Manager / Tech Lead - Payouts Team",
+        "outreach_message": "Hi [Name], I'm a Senior Associate with production experience in Next.js, Node.js, and AWS (SQS/Lambda). I'm excited about the Payouts Full Stack Engineer role and would love to connect and share how my end-to-end delivery experience aligns with your team."
+      },
+      "outreach_message": "Hi [Name], I'm a Senior Associate with production experience in Next.js, Node.js, and AWS (SQS/Lambda). I'm excited about the Payouts Full Stack Engineer role and would love to connect and share how my end-to-end delivery experience aligns with your team.",
+      "tailored_tex_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Accenture_in_India_AI_ML_Engineer_4a1dc9.tex",
+      "tailored_pdf_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Accenture_in_India_AI_ML_Engineer_4a1dc9.pdf",
+      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "discovered_at": "2026-12-18T09:33:36.269016+00:00",
+      "updated_at": "2026-12-18T09:33:36.269025+00:00"
+    },
+    {
+      "id": "aabdda706a8f61c8",
+      "platform": "linkedin",
+      "title": "Software Engineer, Fullstack",
+      "company": "PayPal",
+      "url": "https://www.linkedin.com/jobs/view/4503948182/",
+      "location": "Chennai",
+      "salary_lpa": null,
+      "jd_text": "Job Description\n\nJob Summary:\n\nIf you are a Senior Software & AI Engineer who wants to design and build production software, add AI functionality where it creates value, and use modern AI-assisted development tools to deliver faster, Emerson has an exciting opportunity for you. Based at FCEC, you will partner with business and technical teams across Pressure Management (PRM) to turn complex business needs into secure, reliable, and scalable software.\n\nThis is a hands-on senior individual-contributor role. You will independently own complex software initiatives from design through production support, including applications that use generative and agentic AI. You will make and communicate significant technical design decisions and provide technical leadership through expertise, coaching, peer review, and influence rather than people management. You will use approved AI coding assistants such as GitHub Copilot and Claude Code as part of everyday engineering and help others do the same.\n\nIn This Role, Your Responsibilities Will Be:\n\n\nLead the design, development, testing, deployment, and support of production software, including applications, APIs, services, and integrations with business systems and data.\nBuild AI functionality into software solutions, such as generative AI, agentic workflows, retrieval and grounding, and tool or function calling, using approved enterprise AI platforms.\nUse approved AI coding assistants, including GitHub Copilot and Claude Code, to accelerate design, coding, testing, refactoring, and documentation, while validating all AI-generated output for correctness, security, and licensing.\nOwn significant architecture and design decisions for assigned initiatives, evaluate technical alternatives and risks, and develop reusable components and patterns.\nAdvance engineering and DevOps practices through source control standards, automated testing, CI/CD, code review, monitoring, and operational support.\nTranslate complex or ambiguous business needs into technical designs and delivery plans, partnering with business and technical stakeholders and using sound judgment when information or precedent is limited.\nApply Emerson cybersecurity, privacy, responsible-AI, data-handling, and open-source licensing requirements across the software lifecycle, keeping confidential and restricted data out of unapproved tools, and guide teams through production-readiness decisions.\nCoach engineers and colleagues on effective and responsible use of AI-assisted development, review complex work, and promote practices that raise engineering quality across PRM.\n\n\nWho You Are:\n\n\nYou analyze multiple and diverse sources of information to define complex problems accurately before moving to solutions. You make sound decisions, even when information is incomplete or precedent is limited. You relate comfortably with people across levels, functions, cultures, and geographies, adapting your communication to build alignment. You seek new approaches, share expertise, and support the development of others while maintaining accountability for high-quality results.\n\n\nFor This Role, You Will Need:\n\n\nA Bachelor's degree in computer science, software engineering, or a related field, with a minimum of 8 years of related experience (or 6 years with a Master's degree, or equivalent experience).\nStrong software-engineering capability, with experience designing and building secure, maintainable applications, REST APIs, and integrations. Experience with other modern languages is valued.\nDemonstrated experience independently leading the design, development, and production support of complex software solutions.\nExperience with source control, automated testing, CI/CD (Azure DevOps or GitHub Actions), deployment controls, and production observability, and experience building or deploying software on Microsoft Azure.\nHands-on experience using AI coding assistants such as GitHub Copilot, Claude Code, or similar tools in daily development, with sound practices ",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 45,
+      "archetype": "Senior Software & AI Engineer",
+      "reasoning": "While Kaushal's fullstack, GenAI, RAG, and agentic workflow skills align strongly with the technical scope, the role explicitly requires a minimum of 8 years of experience (6 with a Master's) compared to his 1.5 YOE. Additionally, the job metadata (PayPal, Software Engineer, Fullstack) mismatches the JD text (Emerson, Senior Software & AI Engineer).",
+      "pitch_note": "I am a Senior Associate Software Engineer specializing in fullstack development and production Generative AI, with hands-on experience building enterprise RAG pipelines, agentic LangGraph workflows, and REST APIs. At Payday Suite, I improved RAG response accuracy by 40%, engineered PgVector ingestion pipelines on AWS, and owned end-to-end fullstack architecture with Next.js, Node.js, and Python. I am eager to bring my rapid ownership and production AI engineering background to build reliable, scalable software solutions.",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-18T09:34:26.508818+00:00",
+      "updated_at": "2026-12-18T09:34:26.508834+00:00"
+    },
+    {
+      "id": "8360de9e675d7dc3",
+      "platform": "linkedin",
+      "title": "Full Stack Developer",
+      "company": "OnTrac AI",
+      "url": "https://www.linkedin.com/jobs/view/4503943339/",
+      "location": "Chennai (Remote)",
+      "salary_lpa": null,
+      "jd_text": "Job Description\n\nJob Summary:\n\nIf you are a Software & AI Architect who wants to design and build production software, include AI functionality where it creates value, and help set the architectural direction for a business, Emerson has an exciting opportunity for you. Based at FCEC, you will design, develop, and deploy secure, reliable, and scalable software and help set the software and AI architecture direction across the Pressure Management (PRM) business unit.\n\nThis is a hands-on senior individual-contributor role that combines software development with solution and business-unit architecture. You will independently own initiatives from discovery through production support, make and communicate significant design decisions, and provide technical leadership through expertise, architecture and design reviews, and influence across teams rather than people management. You will use approved AI coding assistants such as GitHub Copilot and Claude Code as part of everyday engineering and help others adopt them responsib\n\nIn This Role, Your Responsibilities Will Be:\n\n\nDesign, develop, test, deploy, and support production software, including applications, APIs, services, and integrations with business systems and data.\nHelp set the architectural direction for software and AI across the PRM business unit, including reference architectures, technology and platform choices, and roadmaps, in partnership with Enterprise Architecture, Cybersecurity, and platform owners.\nDefine solution architectures, including component design, data flows, integrations, security, and cloud deployment, and document the trade-offs behind key design decisions.\nInclude AI functionality in software solutions, such as generative AI, agentic workflows, retrieval and grounding, and tool or function calling, using approved enterprise AI platforms.\nUse approved AI coding assistants, including GitHub Copilot and Claude Code, to accelerate design, coding, testing, refactoring, and documentation, while validating all AI-generated output for correctness, security, and licensing.\nBuild reusable components, reference architectures, and engineering standards, and lead architecture and design reviews that raise quality across teams and the business unit.\nTranslate business needs into clear requirements, designs, and delivery plans, assessing value, feasibility, and risk before committing to a solution.\nApply Emerson cybersecurity, privacy, responsible-AI, data-handling, and open-source licensing requirements across the software lifecycle, keeping confidential and restricted data out of unapproved tools, and support production-readiness decisions.\nCoach engineers and colleagues on effective, responsible use of AI-assisted development and on software design and architecture practices.\n\n\nWho You Are:\n\n\nYou think in systems and in strategy. You break down complex and ambiguous problems, define them accurately before moving to solutions, weigh trade-offs among scalability, security, cost, and maintainability, and connect technical choices to business direction. You make sound decisions when information is incomplete, document them so others can build on them, and explain them clearly to technical and non-technical audiences, including senior leaders. You build alignment across levels, functions, and cultures, share your expertise, and stay accountable for high-quality results.\n\n\nFor This Role, You Will Need:\n\n\nA Bachelor's degree in computer science, software engineering, or a related field, with a minimum of 12 years of related experience (or 8 years with a Master's degree, or a PhD with 5 years, or equivalent experience).\nStrong software-engineering capability, with experience designing and building secure, maintainable applications, REST APIs, and integrations. Experience with other modern languages is valued.\nDemonstrated experience independently designing, delivering, and supporting software solutions in production.\nExperience setting architecture direction or standards a",
+      "status": "MANUAL_QUEUE",
+      "route": "manual",
+      "match_score": 72,
+      "archetype": "Fullstack AI Engineer",
+      "reasoning": "Deterministic fallback match based on role title and preferences.",
+      "pitch_note": "Hi team, I'm Kaushal Francis J, a Senior Associate building production RAG systems (+40% accuracy) and fullstack TypeScript/Python services at Payday Suite. I'd love to bring my GenAI and backend experience to OnTrac AI as Full Stack Developer.",
+      "hiring_manager_audit": {
+        "verdict": "STRETCH",
+        "audit_score": 3,
+        "key_selling_points": [
+          "Production Generative AI & RAG architecture: Improved RAG chatbot accuracy by 40% using metadata-aware embeddings in PgVector with AWS Bedrock Titan and built a custom LLM-as-a-judge evaluation harness.",
+          "Agentic workflows & tool calling: Architected a LangGraph multi-agent orchestrator and an MCP-enabled desktop coding agent with fault-tolerant streaming.",
+          "End-to-end fullstack & cloud delivery: Owned Next.js, Node.js, Express.js, and MySQL architecture alongside event-driven AWS SQS/Lambda pipelines.",
+          "Rapid ownership & technical leadership trajectory: Promoted to Senior Associate within one year based on full-cycle feature delivery and production AI evaluation."
+        ],
+        "gaps_to_address": [
+          "Seniority & business-unit architecture scope: The JD targets a senior IC setting reference architectures and roadmaps across a business unit, whereas the candidate has ~1.5 years of post-April 2025 industry experience.",
+          "Enterprise governance & compliance: No explicit mention of cybersecurity, privacy, responsible-AI, or open-source licensing reviews across the SDLC.",
+          "Approved AI coding assistants & coaching: Experience with GitHub Copilot or Claude Code and coaching other engineers on AI-assisted development is not yet highlighted."
+        ],
+        "tailoring_instructions": "1. Professional Summary: Reframe around 'Software & AI Architecture'\u2014emphasize system design trade-offs, reusable components, and end-to-end production ownership. 2. Experience: Lead with the AWS SQS/Lambda event-driven architecture and PgVector/Bedrock RAG system as reference-grade solution architectures; add a bullet or detail on security, tenant-based access control, and design/code reviews. 3. Projects: Highlight the LangGraph orchestrator and MCP tool-calling architecture as production-ready agentic workflows. 4. Skills: Group clearly under Architecture & Cloud, Generative AI & Agents, and Fullstack Engineering.",
+        "outreach_target": "Hiring Manager / Engineering Lead",
+        "outreach_message": "Hi [Name], I saw the Software & AI Architect opening. I've built production RAG pipelines (40% accuracy lift), event-driven AWS services, and multi-agent LangGraph workflows. Would love to connect and share how my fullstack + AI architecture experience aligns!"
+      },
+      "outreach_message": "Hi [Name], I saw the Software & AI Architect opening. I've built production RAG pipelines (40% accuracy lift), event-driven AWS services, and multi-agent LangGraph workflows. Would love to connect and share how my fullstack + AI architecture experience aligns!",
+      "tailored_tex_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_OnTrac_AI_Full_Stack_Developer_8360de.tex",
+      "tailored_pdf_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_OnTrac_AI_Full_Stack_Developer_8360de.pdf",
+      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "discovered_at": "2026-12-18T09:37:06.449026+00:00",
+      "updated_at": "2026-12-18T09:37:06.449034+00:00"
+    },
+    {
+      "id": "224c534ecb5848f7",
+      "platform": "linkedin",
+      "title": "Lead Analyst, AI Engineer",
+      "company": "KLA",
+      "url": "https://www.linkedin.com/jobs/view/4503932779/",
+      "location": "Chennai",
+      "salary_lpa": null,
+      "jd_text": "Job Description\n\nTitle: Senior Developer - Azure Full Stack / Custom Business Applications - Husky, Guindy, (Chennai)\n\nId: 21372\n\nType: FullTime\n\nLocation:  Chennai, India\n\nAt Husky TechnologiesTM, our success is based on your success. Our ability to keep our customers in the lead is based on building the strongest team possible.\n\nHusky TechnologiesTM has a strong foundation built on innovation, close customer relationships and a unique culture and values. We are dedicated to offering our customers the highest quality products and services and are looking for people with the inspiration and talent to develop with us as we pursue our ambitious growth strategy. We are a leader in developing state-of-the-art technology and it is this technology base that uniquely positions us to serve customers who seek differentiation through solutions that provide speed, flexibility and maximum productivity. This capability is at the core of our mission and competitive strategy.\n\nHusky TechnologiesTM offers a wealth of opportunity for personal growth and development. Most importantly, Husky Technologies TM offers an opportunity to work with \u2013 and be challenged by \u2013 a team of great people. Our success is possible because of the creativity, intelligence and passion of our people around the world and their desire to lead change. At the same time, we are not afraid to expect a lot and strive for leadership in all of our key markets. We are a company taking on new challenges and for the right people this means exceptional career development opportunities, the chance to be part of a team that is the best in the world at what we do and the experience that comes from working in an environment that demands constant transformation and innovation.\n\nHusky TechnologiesTM is an exciting company with tremendous potential. We have a great team and great expectations. If you are attracted to bold goals, believe in uncompromising honesty, support mutual respect, care about environmental responsibility, have a passion for excellence and a desire to make a positive contribution \u2013 then we want you to join the Husky TechnologiesTM team!\n\nJob Description\n\nDo you want to build custom business applications that directly support and improve how the company operates every day \u2014from launching new capabilities to keeping critical systems stable and evolving?\n\nAs Senior Developer in our Custom Business Applications team, you\u2019ll work hands-on across an Azure full-stack to design, implement, and evolve applications that support core business processes. You\u2019ll own complex implementations at component and module level, ensure high quality and reliability, and help keep business-critical systems stable while they continue to evolve.\n\nThis role is ideal for an experienced engineer who enjoys turning business requirements into robust, production-ready software, solving nontrivial technical problems, and contributing to a healthy codebase.\n\nIf you want your work to have direct impact on real business operations, this role lets you see the results of your code every day.\n\nResponsibilities\n\nTechnical Implementation\n\n\nUnderstand and implement solutions based on the defined LLD (low level design).\nOwn complex implementations at component/module level.\nEnsure correctness, performance, security, and maintainability of delivered solutions.\nMake sound technical decisions within assigned scope, escalating broader design concerns as needed.\n\n\nDelivery & Execution Excellence\n\n\nTranslate approved requirements and designs into working software.\nBreak down assigned features into actionable tasks.\nProvide reliable estimates for owned work.\nDeliver high-quality increments aligned with sprint goals.\nProactively resolve technical issues within assigned scope.\n\n\nQuality, Standards & Engineering Practices\n\n\nWrite code that is reliable, readable, and maintainable, and follow the team\u2019s agreed standards and best practices\nParticipate in meaningful code reviews.\nEnsure adherence to DoR (Definition of Rea",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Senior/Lead title: Lead Analyst, AI Engineer",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-18T09:37:06.497394+00:00",
+      "updated_at": "2026-12-18T09:37:06.497408+00:00"
+    },
+    {
+      "id": "0f95d3cbc17ac0d8",
+      "platform": "linkedin",
+      "title": "Senior Developer - Azure Full Stack / Custom Business Applications - Husky, Guindy, (Chennai)",
+      "company": "Husky Technologies",
+      "url": "https://www.linkedin.com/jobs/view/4502055566/",
+      "location": "Chennai",
+      "salary_lpa": null,
+      "jd_text": "Exp: 7+ yrs\n\n\n\n\nLocation Option: Chennai - WFO HYBRID \n\n\n\n\nJob Description:\n\n\n\n\nSenior Software Developer \u2013 AI Platform Engineering (B2B Integration)\n\nLocation: Chennai, India (Hybrid / Remote within India)\n\nDepartment: Product Development / AI Engineering\n\nWorking Model: Agile (Scrum)\n\nExperience: 7 \u201314 Years\n\nRole Overview\n\nWe are looking for a highly motivated Senior Software Developer with strong engineering expertise and practical experience in modern AI technologies.\n\nIn this role, you will design and develop enterprise-grade services that combine Java-based microservices, cloud-native architectures, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), and AI-driven workflows.\n\nYou will work closely with software engineers, architects, product owners, and platform teams to deliver scalable, secure, observable, and maintainable solutions for global enterprise customers.\n\nThis position is ideal for developers who enjoy building production-ready systems and applying AI technologies to solve real-world business and integration challenges.\n\nKey Responsibilities\n\nPlatform Development\n\nDesign, develop, and maintain enterprise-grade backend services using Java and Spring Boot.\nBuild scalable microservices and APIs that support AI-enabled platform capabilities.\nDevelop integrations between internal systems, cloud services, and external AI platforms.\nImplement event-driven architectures using Kafka or similar messaging technologies.\nContribute to platform components that support enterprise-scale B2B integration scenarios.\n\nAI Engineering\n\nDevelop AI-powered application features using Large Language Models (LLMs).\nImplement Retrieval-Augmented Generation (RAG) solutions, semantic search, and knowledge retrieval capabilities.\nDesign prompt orchestration, context management, and AI workflow logic.\nIntegrate AI tools, external services, and agent-based workflows into enterprise applications.\nContribute to the implementation of AI governance, guardrails, and responsible AI practices.\nEvaluate and adopt emerging AI frameworks, technologies, and engineering approaches.\n\nCloud & DevOps\n\nDevelop and deploy cloud-native applications on modern cloud platforms.\nBuild and maintain containerized workloads using Docker and Kubernetes.\nContribute to CI/CD pipelines, deployment automation, and release processes.\nSupport platform scalability, reliability, resilience, and operational excellence.\n\nEngineering Excellence\n\nImplement automated testing strategies including unit, integration, and component testing.\nParticipate in architecture discussions, design reviews, and code reviews.\nApply software engineering best practices, clean code principles, and design patterns.\nImplement observability through logging, metrics, tracing, and monitoring.\nTroubleshoot and resolve issues across development, test, and production environments.\nMentor junior team members and contribute to knowledge sharing within the team.\n\nAgile Collaboration\n\nActively participate in Scrum ceremonies and Agile development activities.\nCollaborate with cross-functional teams across engineering, architecture, product management, and operations.\nContribute to continuous improvement initiatives and engineering excellence programs.\n\nRequired Technical Skills\n\nCore Backend Engineering\n\nStrong hands-on experience with Java.\nStrong experience with Spring Boot and enterprise application development.\nSolid understanding of microservice architectures and distributed systems.\nExperience designing and developing REST APIs.\nStrong SQL and relational database knowledge (PostgreSQL, Oracle, or similar).\nExperience with event-driven systems and messaging technologies such as Kafka.\n\nAI & Generative AI\n\nExperience working with AI-assisted development tools such as GitHub Copilot, Claude, or similar solutions.\nExperience building applications that leverage Large Language Models (LLMs).\nPractical knowledge of Retrieval-Augmented Generation (RAG) architectures.\nUnderstanding of prompt engi",
+      "status": "FILTERED_OUT",
+      "route": "skip",
+      "match_score": 0,
+      "archetype": "",
+      "reasoning": "Requires 7+ YOE (targeting <=3 YOE)",
+      "pitch_note": "",
+      "hiring_manager_audit": {},
+      "outreach_message": "",
+      "tailored_tex_path": "",
+      "tailored_pdf_path": "",
+      "notes": "",
+      "discovered_at": "2026-12-18T09:37:06.550563+00:00",
+      "updated_at": "2026-12-18T09:37:06.550638+00:00"
+    },
+    {
+      "id": "b7059576c3b89db7",
+      "platform": "linkedin",
+      "title": "Posted 3 hours ago",
+      "company": "\u00b7",
+      "url": "https://www.linkedin.com/jobs/view/4503740987/",
+      "location": "Be an early applicant",
+      "salary_lpa": null,
+      "jd_text": "Job Description\n\nAs a Forward Deployed Engineer (FDE) on Rocketlane's AI Implementation team, you will own the technical success of our strategic customers as they adopt Nitro AI agents. You'll embed with customer teams - running discovery, designing agent workflows, configuring integrations, engineering prompts, and shipping production-grade apps and agents that drive measurable outcomes. This is a hands-on, high-ownership role that sits at the intersection of engineering, product, and customer success. You'll understand customer workflows, orchestrate agents, write code, debug live issues, and translate what you learn in the field into product improvements that shape the future of Nitro. If \"professional services consultant\" feels too removed from the keyboard and \"pure product engineer\" feels too removed from the customer, this role is built for you. You'll be a founding member of our AI-first Professional Services org - someone who thrives in ambiguity, loves solving puzzles, and is energised by seeing their work live in production within weeks, not quarters. The candidate will have responsibilities across the following functions: Customer-Embedded Agent Deployment: - Own end-to-end deployment of Nitro AI agents for enterprise customers - from discovery and solution design to configuration, go-live, and ongoing optimisation. Lead technical discovery sessions with customer stakeholders (Services leaders, IT, Operations, Revenue teams) to map business workflows to Nitro agent capabilities. - Design agent architectures that solve real delivery problems: migration agents, workforce agents, documentation agents and custom workflows tailored to each customer's environment. - Build and deploy custom integrations between Nitro and customer systems (CRM, HRMS, ERP, Finance tools, data warehouses, internal APIs). Hands-On Engineering: - Write production-grade code/ scripts to extend, customise, or integrate Nitro agents into customer workflows. - Engineer prompts, design evaluation frameworks, and tune agent behaviour for customer-specific data, terminology, and edge cases. - Build data pipelines and connectors to feed agents with the right context - SOWs, project history, customer communications, and structured delivery data. - Debug live agent behaviour in customer environments, perform root-cause analysis on complex system interactions, and ship fixes fast. Trusted Technical Advisor: - Serve as the technical point of contact for strategic accounts throughout their Nitro implementation journey. - Guide customers toward best-practice implementations - and push back when needed. - Your job is to advise, not just execute requirements. - Translate customer pain into clear problem statements, then into shipped solutions. - Our model is simple: spend time understanding customer workflows, then build agents. Product Feedback Loop: - Be the voice of the customer inside Rocketlane. - Surface patterns, edge cases, and feature gaps to our Product and Engineering teams. - Prototype and validate new agent capabilities in the field before they become full product investments. - Contribute to internal playbooks, reusable agent templates, and scaled enablement content so every FDE engagement makes the next one faster. Pre-Sales and POC Support: - Partner with Sales and Solutions teams on high-stakes enterprise deals - building rapid POCs, running technical validations, and proving the business case for Nitro. - Represent Rocketlane's technical depth in customer executive conversations, demos, and architecture reviews. The core requirements for the job include the following: Engineering and Technical Depth: - 3-5 years of hands-on software engineering/product management experience, with the ability to write production-grade code in at least one of Python, TypeScript/JavaScript, or similar. - Strong command of REST APIs, webhooks, OAuth/auth flows, and enterprise integration patterns - you can read API docs, test endpoints, and ship integrations wi",
+      "status": "MANUAL_QUEUE",
+      "route": "manual",
+      "match_score": 84,
+      "archetype": "Forward Deployed AI Engineer",
+      "reasoning": "Kaushal's hands-on experience building production RAG pipelines, custom LLM-as-a-judge evaluation harnesses, LangGraph multi-agent systems, and API integrations aligns closely with Rocketlane's FDE role. While the role has a strong customer-facing and pre-sales component, the core technical requirements around agent workflows, data connectors, and prompt engineering are a direct match.",
+      "pitch_note": "I am a Senior Associate Software Engineer specializing in production Generative AI, having built enterprise RAG pipelines, custom LLM-as-a-judge evaluation harnesses, and LangGraph multi-agent orchestrators. At Payday Suite, I owned full-cycle feature delivery from backend data ingestion and event-driven AWS pipelines to Next.js/Node.js APIs, improving RAG accuracy by 40% in production. I thrive in high-ownership environments and am excited to bring my hands-on agent architecture and integration skills directly to Rocketlane's strategic customers.",
+      "hiring_manager_audit": {
+        "verdict": "MODERATE_FIT",
+        "audit_score": 4,
+        "key_selling_points": [
+          "Production RAG accuracy +40% with contextual metadata indexing",
+          "End-to-end fullstack ownership (Next.js, Node.js, FastAPI, PostgreSQL/MySQL)",
+          "Custom LLM-as-a-judge evaluation harness + AWS SQS/Lambda pipelines"
+        ],
+        "gaps_to_address": [
+          "Highlight scale/latency metrics and relevant domain keywords from JD"
+        ],
+        "tailoring_instructions": "Emphasize AI/GenAI or Fullstack bullets matching the JD keywords.",
+        "outreach_target": "Engineering Manager / Tech Lead",
+        "outreach_message": "Hi! I'm Kaushal, Senior Associate building production RAG & fullstack systems. Applied for Posted 3 hours ago at \u00b7\u2014would love to connect!"
+      },
+      "outreach_message": "Hi! I'm Kaushal, Senior Associate building production RAG & fullstack systems. Applied for Posted 3 hours ago at \u00b7\u2014would love to connect!",
+      "tailored_tex_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J__Posted_3_hours_ago_b70595.tex",
+      "tailored_pdf_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J__Posted_3_hours_ago_b70595.pdf",
+      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "discovered_at": "2026-12-18T09:39:34.416386+00:00",
+      "updated_at": "2026-12-18T09:39:34.416393+00:00"
     }
   ]
 }

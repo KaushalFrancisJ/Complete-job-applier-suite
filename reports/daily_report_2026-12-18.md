@@ -1,7 +1,7 @@
 # Unified Job Suite Report — 2026-12-18
 
 - **Auto-Applied:** 90
-- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 142
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 147
 
 ## Manual-Apply Queue
 - **[linkedin] Senior Agentic AI Application Developer** @ Persistent Systems (Match: 45/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4499978150/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Persistent_Systems_Senior_Agentic_AI_Applic_56cfc0.pdf`
@@ -148,3 +148,8 @@
 16 hours ago (Match: 82/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4495004222/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Posted_16_hours_ago_16_h_5_company_alumni_work_he_1aeffd.pdf`
 - **[linkedin] 9 school alumni work here** @ Posted 2 hours ago
 2 hours ago (Match: 72/100, HM: MODERATE_FIT 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4493918887/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Posted_2_hours_ago_2_hou_9_school_alumni_work_her_e8d842.pdf`
+- **[linkedin] Generative AI Engineer** @ Scoutit (Match: 88/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4503957712/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Scoutit_Generative_AI_Engineer_9e91c1.pdf`
+- **[linkedin] AI Engineer** @ Pantech e Learning (Match: 72/100, HM: MODERATE_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4502048882/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Pantech_e_Learning_AI_Engineer_fd33d7.pdf`
+- **[linkedin] AI / ML Engineer** @ Accenture in India (Match: 75/100, HM: MODERATE_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4503742451/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Accenture_in_India_AI_ML_Engineer_4a1dc9.pdf`
+- **[linkedin] Full Stack Developer** @ OnTrac AI (Match: 72/100, HM: STRETCH 3/5) — [Job Link](https://www.linkedin.com/jobs/view/4503943339/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_OnTrac_AI_Full_Stack_Developer_8360de.pdf`
+- **[linkedin] Posted 3 hours ago** @ · (Match: 84/100, HM: MODERATE_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4503740987/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J__Posted_3_hours_ago_b70595.pdf`
