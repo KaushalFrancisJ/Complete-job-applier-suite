@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T12:25:43.322636+00:00",
+  "updated_at": "2026-12-21T12:26:00.081038+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -21384,7 +21384,7 @@
       "location": "\u00b7",
       "salary_lpa": null,
       "jd_text": "The hands-on builder of the AI-augmented enterprise, operating in a 1 to 3 person Frontier pod. Applies agentic AI, prompt engineering and AI-driven delivery to build, ship and operate AI-native systems end to end, spanning software, infrastructure, data, quality and operations. Specifies intent for AI coding agents, validates and integrates their output, orchestrates agent pipelines, and stands behind what the pod builds in production. A full-stack generalist who reaches for an AI tool first. The pod is accountable for a measured customer outcome, not just working code: the Frontier Engineer validates AI outputs in the domain context and owns what is built, permanently, in production.\n\u2026 more",
-      "status": "MANUAL_QUEUE",
+      "status": "APPLIED",
       "route": "manual",
       "match_score": 88,
       "archetype": "Frontier AI / Fullstack Engineer",
@@ -21411,11 +21411,11 @@
       "outreach_message": "Hi! I saw the Frontier Engineer role\u2014my background aligns closely: I've built LangGraph agentic pipelines, MCP coding agents, and LLM-as-a-judge evals, plus owned full-stack Next.js/AWS services in production. Would love to connect and share how I can contribute to a Frontier pod.",
       "tailored_tex_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Posted_35_minutes_ago_35_22_company_alumni_work_h_e9529b.tex",
       "tailored_pdf_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Posted_35_minutes_ago_35_22_company_alumni_work_h_e9529b.pdf",
-      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "notes": "Marked applied via dashboard",
       "form_draft": [],
       "portal_error": "",
       "discovered_at": "2026-12-21T11:36:26.893511+00:00",
-      "updated_at": "2026-12-21T11:43:18.849464+00:00"
+      "updated_at": "2026-12-21T12:26:00.068260+00:00"
     },
     {
       "id": "38872acc72bc70e4",
