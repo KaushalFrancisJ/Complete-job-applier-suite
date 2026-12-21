@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-21T10:44:36.423056+00:00",
+  "updated_at": "2026-12-21T10:53:24.174236+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -7710,7 +7710,7 @@ window.JOB_SUITE_DATA = {
       "location": "Remote (India)",
       "salary_lpa": null,
       "jd_text": "Full-Stack AI Engineer at Early Stage Startup on Wellfound. Compensation: Competitive. Location: Remote (India).",
-      "status": "MANUAL_QUEUE",
+      "status": "APPLIED",
       "route": "manual",
       "match_score": 90,
       "archetype": "Fullstack AI Engineer",
@@ -7736,11 +7736,11 @@ window.JOB_SUITE_DATA = {
       "outreach_message": "Hi [Name], saw the Full-Stack AI Engineer role on Wellfound. I've built production RAG pipelines (+40% accuracy), LLM-as-a-judge evals, and full-stack Next.js/Node.js systems at Payday Suite, plus LangGraph/MCP agents. Would love to connect!",
       "tailored_tex_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Early_Stage_Startup_Full_Stack_AI_Engineer_a0674b.tex",
       "tailored_pdf_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Early_Stage_Startup_Full_Stack_AI_Engineer_a0674b.pdf",
-      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "notes": "Marked applied via dashboard",
       "form_draft": [],
       "portal_error": "",
       "discovered_at": "2026-12-16T04:03:51.495017+00:00",
-      "updated_at": "2026-12-16T04:03:51.495017+00:00"
+      "updated_at": "2026-12-21T10:53:24.174041+00:00"
     },
     {
       "id": "dc4fa69d7dfe8ce4",
