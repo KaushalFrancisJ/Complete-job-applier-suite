@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-21T12:43:34.320787+00:00",
+  "updated_at": "2026-12-21T12:51:04.011980+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -20295,7 +20295,7 @@ window.JOB_SUITE_DATA = {
       "location": "Remote (worldwide)",
       "salary_lpa": null,
       "jd_text": "",
-      "status": "MANUAL_QUEUE",
+      "status": "APPLIED",
       "route": "manual",
       "match_score": 85,
       "archetype": "AI / LLM Applications Engineer",
@@ -20321,11 +20321,11 @@ window.JOB_SUITE_DATA = {
       "outreach_message": "Hi! Saw the AI Engineer (LLM Applications) role at Wansom AI. I've built production RAG pipelines (+40% accuracy), custom LLM-as-a-judge evals, and LangGraph multi-agent systems. Would love to connect and share how I can contribute!",
       "tailored_tex_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Wansom_AI_AI_Engineer_LLM_Applicat_eddf6e.tex",
       "tailored_pdf_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Wansom_AI_AI_Engineer_LLM_Applicat_eddf6e.pdf",
-      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "notes": "Marked applied via dashboard",
       "form_draft": [],
       "portal_error": "",
       "discovered_at": "2026-12-21T11:07:52.818038+00:00",
-      "updated_at": "2026-12-21T11:10:54.187943+00:00"
+      "updated_at": "2026-12-21T12:51:03.998089+00:00"
     },
     {
       "id": "31de6513fad7772a",
