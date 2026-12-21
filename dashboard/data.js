@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-21T12:51:38.965930+00:00",
+  "updated_at": "2026-12-21T12:53:43.039485+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -10124,11 +10124,11 @@ window.JOB_SUITE_DATA = {
       "location": "Bangalore, India",
       "salary_lpa": null,
       "jd_text": "",
-      "status": "MANUAL_QUEUE",
-      "route": "manual",
+      "status": "FILTERED_OUT",
+      "route": "skip",
       "match_score": 85,
       "archetype": "Fullstack AI Engineer",
-      "reasoning": "Kaushal's production experience combining Next.js/Node.js fullstack development with enterprise RAG pipelines (PgVector, AWS Bedrock), event-driven AWS services, and LLM evaluation directly aligns with a Full stack AI Engineer role. Note that the job description is minimal, so specific stack or seniority requirements beyond the title cannot be verified.",
+      "reasoning": "Rejected via dashboard review",
       "pitch_note": "I am a Senior Associate specializing in fullstack engineering and production Generative AI, with hands-on experience building end-to-end modules in Next.js, Node.js, and Python alongside enterprise RAG pipelines on PgVector and AWS Bedrock. At Payday Suite, I improved production RAG accuracy by 40% through metadata-aware embeddings, built an automated LLM-as-a-judge evaluation harness, and architected event-driven AWS SQS/Lambda workflows. I would love to bring this blend of fullstack product ownership and reliable AI orchestration to Celonis's engineering team in Bangalore.",
       "hiring_manager_audit": {
         "verdict": "STRONG_FIT",
@@ -10151,11 +10151,11 @@ window.JOB_SUITE_DATA = {
       "outreach_message": "Hi [Name], I'm a Fullstack AI Engineer (Next.js/Node, Python, AWS) who boosted production RAG accuracy by 40% and built LLM-as-a-judge evals & LangGraph agents. Excited about Celonis's Full stack AI Engineer role in Bangalore\u2014would love to connect!",
       "tailored_tex_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Celonis_Full_stack_AI_Engineer_2f4edf.tex",
       "tailored_pdf_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Celonis_Full_stack_AI_Engineer_2f4edf.pdf",
-      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "notes": "Rejected via dashboard review",
       "form_draft": [],
       "portal_error": "",
       "discovered_at": "2026-12-16T05:01:55.123618+00:00",
-      "updated_at": "2026-12-16T05:01:55.123618+00:00"
+      "updated_at": "2026-12-21T12:53:43.016441+00:00"
     },
     {
       "id": "024d7e900d63b961",
