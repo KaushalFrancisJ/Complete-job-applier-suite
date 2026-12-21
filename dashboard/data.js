@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-21T12:30:44.259869+00:00",
+  "updated_at": "2026-12-21T12:36:53.922904+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -17733,11 +17733,11 @@ window.JOB_SUITE_DATA = {
       "location": "Chennai",
       "salary_lpa": null,
       "jd_text": "We're looking for Python MLGenAI Engineers!\n\n\n\n\nResponsibilities\n\n\n\n\nDesign and develop GenAI applications using Python and enterprise LLM platforms.\nBuild scalable data pipelines for structured and unstructured data processing.\nImplement Retrieval-Augmented Generation (RAG) systems and vector-based search solutions.\nIntegrate LLMs with enterprise applications through APIs and workflows.\nDevelop cloud-native AI services on AWS, Azure, GCP, Databricks (DBRX), or Snowflake.\nCreate agent-based solutions using LangChain and LangGraph.\nEnsure data quality, governance, and security compliance across AI workflows.\nOptimize performance, scalability, and reliability of AI solutions.\n\n\n\n\nSkills and Qualifications\n\n\n\n\n1+ years of experience with Hugging Face, LangChain, OpenAI, Anthropic, Gemini, or open-source LLMs.\nFamiliarity with knowledge graphs and semantic search.\nExperience building production-grade GenAI solutions\nTechnical and Professional Requirements:\nPython, SQL, ETL/ELT, Data Modeling, Data Quality, Cloud-native Development, API Integration, Data Engineering, ETL, Document Processing, Workflow design, knowledge of LLM development, RAG, Prompt Engineering, AI Coding Assistants\n\n\n\n\nPreferred Skills:\n\n\n\n\nAI-Data science\nML Platform\n\n\n\n\n(Note: Relevant applicants will receive an email requesting additional information as part of the next stage. The application process will be completed directly on the team's designated platform, and all subsequent communication and decisions regarding the opportunity are managed by the respective hiring team.)\n\n\u2026 more",
-      "status": "MANUAL_QUEUE",
-      "route": "manual",
+      "status": "FILTERED_OUT",
+      "route": "skip",
       "match_score": 88,
       "archetype": "GenAI / RAG Engineer",
-      "reasoning": "Strong alignment with the Python ML/GenAI Engineer requirements, backed by 1.5 YOE building production RAG pipelines, document ingestion into PgVector, AWS Bedrock/SQS/Lambda services, and LangChain/LangGraph agentic workflows. Located in Chennai and meets the 1+ years of experience threshold.",
+      "reasoning": "Rejected via dashboard review",
       "pitch_note": "I am a Senior Associate Software Engineer based in Chennai with 1.5 years of experience architecting production-grade GenAI applications, including a metadata-aware RAG pipeline on PgVector and AWS Bedrock that improved response accuracy by 40%. My background spans building event-driven cloud services on AWS (SQS, Lambda), custom LLM-as-a-judge evaluation harnesses, and multi-agent orchestrators using LangChain and LangGraph. I would welcome the opportunity to bring this end-to-end Python and GenAI engineering expertise to Deloitte's Forward Deployed Engineering team.",
       "hiring_manager_audit": {
         "verdict": "STRONG_FIT",
@@ -17760,11 +17760,11 @@ window.JOB_SUITE_DATA = {
       "outreach_message": "Hi [Name], I noticed Deloitte Chennai's Python ML/GenAI Engineer (FDE) opening. I've built production RAG pipelines (40% accuracy gain) on AWS Bedrock/PgVector, LangGraph agents, and event-driven SQS/Lambda services. Would love to connect!",
       "tailored_tex_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Deloitte_Forward_Deployed_Enginee_c1ee26.tex",
       "tailored_pdf_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Deloitte_Forward_Deployed_Enginee_c1ee26.pdf",
-      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "notes": "Rejected via dashboard review",
       "form_draft": [],
       "portal_error": "",
       "discovered_at": "2026-12-17T08:56:29.219857+00:00",
-      "updated_at": "2026-12-17T08:56:29.219865+00:00"
+      "updated_at": "2026-12-21T12:36:53.892097+00:00"
     },
     {
       "id": "8fa1a2ff090b2dc8",
