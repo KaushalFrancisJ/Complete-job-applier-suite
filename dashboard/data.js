@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-21T11:49:59.332066+00:00",
+  "updated_at": "2026-12-21T11:59:25.751022+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -20253,7 +20253,7 @@ window.JOB_SUITE_DATA = {
       "location": "\u00b7",
       "salary_lpa": null,
       "jd_text": "We're looking for Python MLGenAI Engineers!\n\n\n\n\nResponsibilities\n\n\n\n\nDesign and develop GenAI applications using Python and enterprise LLM platforms.\nBuild scalable data pipelines for structured and unstructured data processing.\nImplement Retrieval-Augmented Generation (RAG) systems and vector-based search solutions.\nIntegrate LLMs with enterprise applications through APIs and workflows.\nDevelop cloud-native AI services on AWS, Azure, GCP, Databricks (DBRX), or Snowflake.\nCreate agent-based solutions using LangChain and LangGraph.\nEnsure data quality, governance, and security compliance across AI workflows.\nOptimize performance, scalability, and reliability of AI solutions.\nBe a team player and work across teams.\n\n\n\n\nSkills and Qualifications\n\n\n\n\n1+ years of experience with Hugging Face, LangChain, OpenAI, Anthropic, Gemini, or open-source LLMs.\nFamiliarity with knowledge graphs and semantic search.\nExperience building production-grade GenAI solutions\nTechnical and Professional Requirements:\nPython, SQL, ETL/ELT, Data Modeling, Data Quality, Cloud-native Development, API Integration, Data Engineering, ETL, Document Processing, Workflow design, knowledge of LLM development, RAG, Prompt Engineering, AI Coding Assistants\n\n\n\n\nPreferred Skills:\n\n\n\n\nAI-Data science\nML Platform\n\n\n\n\n(Note: Relevant applicants will receive an email requesting additional information as part of the next stage. The application process will be completed directly on the team's designated platform, and all subsequent communication and decisions regarding the opportunity are managed by the respective hiring team.)\n\n\u2026 more",
-      "status": "MANUAL_QUEUE",
+      "status": "APPLIED",
       "route": "manual",
       "match_score": 90,
       "archetype": "GenAI / RAG Engineer",
@@ -20280,11 +20280,11 @@ window.JOB_SUITE_DATA = {
       "outreach_message": "Hi [Name], I'm a Senior Associate (GenAI & Fullstack) with 1+ yr building production RAG pipelines (PgVector, AWS Bedrock), LangGraph agents, and event-driven AWS services. Excited about your Python MLGenAI Engineer role\u2014would love to connect!",
       "tailored_tex_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Posted_30_minutes_ago_30_7_school_alumni_work_her_3931e2.tex",
       "tailored_pdf_path": "C:\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Posted_30_minutes_ago_30_7_school_alumni_work_her_3931e2.pdf",
-      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "notes": "Marked applied via dashboard",
       "form_draft": [],
       "portal_error": "",
       "discovered_at": "2026-12-21T11:03:12.223170+00:00",
-      "updated_at": "2026-12-21T11:09:41.769906+00:00"
+      "updated_at": "2026-12-21T11:59:25.750870+00:00"
     },
     {
       "id": "eddf6e193c29fd8e",
