@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-21T12:51:04.011980+00:00",
+  "updated_at": "2026-12-21T12:51:38.965930+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -10741,11 +10741,11 @@ window.JOB_SUITE_DATA = {
       "location": "Remote, Global",
       "salary_lpa": null,
       "jd_text": "",
-      "status": "MANUAL_QUEUE",
-      "route": "manual",
+      "status": "FILTERED_OUT",
+      "route": "skip",
       "match_score": 85,
       "archetype": "AI Tooling / Fullstack AI Engineer",
-      "reasoning": "The role directly aligns with Kaushal's core experience in building production AI tooling, MCP integrations, LLM-as-a-judge evaluation harnesses, and PgVector-backed RAG pipelines using Python, TypeScript, and Next.js.",
+      "reasoning": "Rejected via dashboard review",
       "pitch_note": "I am a Senior Associate Software Engineer specializing in Fullstack Development and AI Tooling, with hands-on production experience building PgVector RAG pipelines, custom LLM-as-a-judge evaluation harnesses, and MCP-enabled coding agents. At Payday Suite, I improved RAG accuracy by 40% through metadata-aware embeddings and owned end-to-end fullstack modules in Next.js, Node.js, and Python. I would love to bring my experience in developer-facing AI tooling and Postgres vector workflows to Supabase's Remote AI Tooling team.",
       "hiring_manager_audit": {
         "verdict": "STRONG_FIT",
@@ -10768,11 +10768,11 @@ window.JOB_SUITE_DATA = {
       "outreach_message": "Hi! I'm Kaushal, a Senior Associate Engineer building production PgVector RAG pipelines, custom LLM-as-a-judge evals, and MCP-powered AI coding tools in Next.js/Node.js & Python. Excited about Supabase's AI Tooling role\u2014would love to connect and share my work.",
       "tailored_tex_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Supabase_Software_Engineer_AI_Too_e84be9.tex",
       "tailored_pdf_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Supabase_Software_Engineer_AI_Too_e84be9.pdf",
-      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "notes": "Rejected via dashboard review",
       "form_draft": [],
       "portal_error": "",
       "discovered_at": "2026-12-16T05:24:52.795761+00:00",
-      "updated_at": "2026-12-16T05:24:52.795761+00:00"
+      "updated_at": "2026-12-21T12:51:38.953222+00:00"
     },
     {
       "id": "fa4416b0e2fccc40",
