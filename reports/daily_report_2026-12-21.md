@@ -1,15 +1,12 @@
 # Unified Job Suite Report — 2026-12-21
 
-- **Auto-Applied:** 108
-- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 135
+- **Auto-Applied:** 109
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 132
 
 ## Manual-Apply Queue
 - **[smartrecruiters] Generative AI & Agent Systems Engineer** @ Bosch (Match: 88/100, HM: STRONG_FIT 4/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000163675569-generative-ai-agent-systems-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Generative_AI_Agent_Syst_7e3653.pdf`
-- **[wellfound] Junior Full-Stack Engineer** @ MaxHome.ai (Match: 88/100, HM: STRONG_FIT 5/5) — [Job Link](https://wellfound.com/jobs/4718598-junior-full-stack-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_MaxHome_ai_Junior_Full_Stack_Engine_ab261a.pdf`
-- **[career_page] AI Engineer (LLM Applications)** @ Wansom AI (Match: 85/100, HM: STRONG_FIT 4/5) — [Job Link](https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Wansom_AI_AI_Engineer_LLM_Applicat_eddf6e.pdf`
 - **[smartrecruiters] Gen AI Specialist** @ Bosch (Match: 85/100, HM: STRONG_FIT 4/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000161725173-gen-ai-specialist) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Gen_AI_Specialist_36edad.pdf`
 - **[smartrecruiters] GenAI/Agentic AI specialists** @ Bosch (Match: 85/100, HM: STRONG_FIT 4/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000166471249-genai-agentic-ai-specialists) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_GenAI_Agentic_AI_special_933991.pdf`
-- **[ashby] Software Engineer - AI Tooling** @ Supabase (Match: 85/100, HM: STRONG_FIT 4/5) — [Job Link](https://jobs.ashbyhq.com/supabase/0055f731-cffa-4c74-9c00-8abfa579873d) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Supabase_Software_Engineer_AI_Too_e84be9.pdf`
 - **[greenhouse] Full stack AI Engineer** @ Celonis (Match: 85/100, HM: STRONG_FIT 4/5) — [Job Link](https://job-boards.greenhouse.io/celonis/jobs/7885808003?gh_jid=7885808003) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Celonis_Full_stack_AI_Engineer_2f4edf.pdf`
 - **[wellfound] AI Forward Deployed Engineer (AI FDE)** @ Early Stage Startup (Match: 85/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/4851930-ai-forward-deployed-engineer-ai-fde) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_AI_Forward_Deployed_Engi_33bc89.pdf`
 - **[cutshort] Full-stack Engineer** @ Mako IT Lab Private Limited (Match: 85/100, HM: STRONG_FIT 4/5) — [Job Link](https://cutshort.io/job/Full-stack-Engineer-Chennai-Mako-IT-Lab-Private-Limited-BhDgg7RX) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Mako_IT_Lab_Private_Limi_Full_stack_Engineer_53b6ef.pdf`
