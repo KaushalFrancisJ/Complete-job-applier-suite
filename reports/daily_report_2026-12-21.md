@@ -1,7 +1,7 @@
 # Unified Job Suite Report — 2026-12-21
 
-- **Auto-Applied:** 101
-- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 141
+- **Auto-Applied:** 102
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 142
 
 ## Manual-Apply Queue
 - **[linkedin] Generative AI Engineer** @ Scoutit (Match: 92/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4501458480/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Scoutit_Generative_AI_Engineer_799d2c.pdf`
@@ -36,6 +36,7 @@
 - **[smartrecruiters] Gen AI Specialist** @ Bosch (Match: 80/100, HM: STRONG_FIT 4/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000161724733-gen-ai-specialist) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Gen_AI_Specialist_bc04cb.pdf`
 - **[wellfound] AI Engineer** @ Early Stage Startup (Match: 80/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/4901349-ai-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_AI_Engineer_28da90.pdf`
 - **[wellfound] AI Engineer** @ Early Stage Startup (Match: 80/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/5062654-ai-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_AI_Engineer_6e395d.pdf`
+- **[linkedin] Software Engineer (AI Training)** @ Alignerr (Match: 78/100, HM: STRONG_FIT 5/5) — [Job Link](https://www.linkedin.com/jobs/view/4504546819/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Alignerr_Software_Engineer_AI_Tra_2640fb.pdf`
 - **[linkedin] Founding Software Engineer** @ Roe & Trulla (Match: 78/100, HM: MODERATE_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4504519394/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Roe_Trulla_Founding_Software_Engine_c8ae45.pdf`
 - **[linkedin] Junior Full Stack Developer (MERN Stack)** @ Prosperity Wealth Management Pvt. Ltd. (India) (Match: 78/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4503644755/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Prosperity_Wealth_Manage_Junior_Full_Stack_Develo_7b68d4.pdf`
 - **[linkedin] AI Technical Lead** @ Kumaran Systems (Match: 78/100, HM: STRONG_FIT 5/5) — [Job Link](https://www.linkedin.com/jobs/view/4503656438/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Kumaran_Systems_AI_Technical_Lead_a1f062.pdf`
