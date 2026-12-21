@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import logging
+import os
 import subprocess
 import threading
 import time
@@ -47,8 +48,23 @@ class JobRecord:
     tailored_tex_path: str = ""
     tailored_pdf_path: str = ""
     notes: str = ""
+    form_draft: List[Dict[str, Any]] = field(default_factory=list)
+    portal_error: str = ""
     discovered_at: str = field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
     updated_at: str = field(default_factory=lambda: datetime.now(timezone.utc).isoformat())
+
+
+def sort_records_priority(records: List[JobRecord]) -> List[JobRecord]:
+    """Sort jobs by highest match_score first, then newest discovered/updated timestamp first."""
+    return sorted(
+        records,
+        key=lambda r: (
+            int(r.match_score or 0),
+            r.discovered_at or r.updated_at or "",
+            r.updated_at or "",
+        ),
+        reverse=True,
+    )
 
 
 _GIT_SYNC_LOCK = threading.Lock()
@@ -217,6 +233,7 @@ class StateManager:
         )
         self.records: Dict[str, JobRecord] = {}
         self._known_urls: set[str] = set()
+        self._dirty_ids: set[str] = set()
         self.load()
 
     def register_save_hook(self, hook: Callable[[], None]) -> None:
@@ -324,25 +341,34 @@ class StateManager:
         finally:
             _GIT_SYNC_LOCK.release()
 
-    def load(self) -> None:
-        self.state_path.parent.mkdir(parents=True, exist_ok=True)
+    def _read_disk_records(self) -> Dict[str, JobRecord]:
         if not self.state_path.exists():
-            self.records = {}
-            self._known_urls = set()
-            return
+            return {}
         try:
             raw = json.loads(self.state_path.read_text(encoding="utf-8"))
             items = raw.get("applications", raw) if isinstance(raw, dict) else raw
             if isinstance(items, dict):
                 items = list(items.values())
+            loaded: Dict[str, JobRecord] = {}
             for item in items:
                 rec = JobRecord(**{k: v for k, v in item.items() if k in JobRecord.__dataclass_fields__})
-                self.records[rec.id] = rec
-                if rec.url:
-                    self._known_urls.add(rec.url.split("?")[0].rstrip("/").lower())
+                loaded[rec.id] = rec
+            return loaded
         except Exception:
-            self.records = {}
-            self._known_urls = set()
+            return {}
+
+    def _rebuild_known_urls(self) -> None:
+        self._known_urls = {
+            rec.url.split("?")[0].rstrip("/").lower()
+            for rec in self.records.values()
+            if rec.url
+        }
+
+    def load(self) -> None:
+        self.state_path.parent.mkdir(parents=True, exist_ok=True)
+        self.records = self._read_disk_records()
+        self._rebuild_known_urls()
+        self._dirty_ids = set()
 
     def is_known(self, job_id: str, url: str = "") -> bool:
         if job_id in self.records:
@@ -356,22 +382,40 @@ class StateManager:
     def upsert(self, record: JobRecord) -> None:
         record.updated_at = datetime.now(timezone.utc).isoformat()
         self.records[record.id] = record
+        self._dirty_ids.add(record.id)
         if record.url:
             self._known_urls.add(record.url.split("?")[0].rstrip("/").lower())
 
     def save(self, trigger_hooks: bool = True) -> None:
         self.state_path.parent.mkdir(parents=True, exist_ok=True)
+        disk_records = self._read_disk_records()
+        merged = dict(disk_records)
+        for jid in self._dirty_ids:
+            local_rec = self.records.get(jid)
+            if local_rec is None:
+                continue
+            disk_rec = merged.get(jid)
+            if disk_rec is None or local_rec.updated_at >= disk_rec.updated_at:
+                merged[jid] = local_rec
+        self.records = merged
+        self._rebuild_known_urls()
+        self._dirty_ids = set()
+
         payload = {
             "updated_at": datetime.now(timezone.utc).isoformat(),
             "applications": [asdict(r) for r in self.records.values()],
         }
-        self.state_path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+        state_tmp = self.state_path.with_suffix(".json.tmp")
+        state_tmp.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+        os.replace(state_tmp, self.state_path)
 
         self.dashboard_data_path.parent.mkdir(parents=True, exist_ok=True)
-        self.dashboard_data_path.write_text(
+        dash_tmp = self.dashboard_data_path.with_suffix(".js.tmp")
+        dash_tmp.write_text(
             f"window.JOB_SUITE_DATA = {json.dumps(payload, indent=2)};\n",
             encoding="utf-8",
         )
+        os.replace(dash_tmp, self.dashboard_data_path)
 
         if trigger_hooks:
             for hook in self.on_save_hooks:
@@ -385,8 +429,21 @@ class StateManager:
         if not rec:
             return None
         rec.status = "APPLIED"
+        rec.portal_error = ""
         if notes:
             rec.notes = notes
+        self.upsert(rec)
+        self.save()
+        return rec
+
+    def reject_job(self, job_id: str, reason: str = "Rejected via dashboard") -> Optional[JobRecord]:
+        rec = self.records.get(job_id)
+        if not rec:
+            return None
+        rec.status = "FILTERED_OUT"
+        rec.route = "skip"
+        rec.reasoning = reason
+        rec.notes = reason
         self.upsert(rec)
         self.save()
         return rec

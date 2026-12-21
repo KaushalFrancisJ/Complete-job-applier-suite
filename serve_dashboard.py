@@ -4,11 +4,15 @@ from __future__ import annotations
 
 import json
 import mimetypes
+from dataclasses import asdict
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
-from src.state.state_manager import StateManager
+from src.engine import load_config
+from src.error_log import read_error_logs
+from src.portal_applier import prepare_portal_form, submit_portal_form
+from src.state.state_manager import StateManager, sort_records_priority
 
 ROOT_DIR = Path(__file__).resolve().parent
 
@@ -46,13 +50,17 @@ class DashboardHandler(BaseHTTPRequestHandler):
             return
         if req_path == "/api/state":
             mgr = StateManager(ROOT_DIR / "state" / "applications.json", ROOT_DIR / "dashboard" / "data.js")
+            sorted_recs = sort_records_priority(list(mgr.records.values()))
             self._send_json(
                 200,
                 {
                     "counts": mgr.summary_counts(),
-                    "applications": [vars(r) for r in mgr.records.values()],
+                    "applications": [asdict(r) for r in sorted_recs],
                 },
             )
+            return
+        if req_path == "/api/errors":
+            self._send_json(200, {"errors": read_error_logs(limit=200, days=7)})
             return
         if req_path.startswith("/resumes/") or req_path.startswith("/templates/"):
             rel = req_path.lstrip("/")
@@ -63,20 +71,79 @@ class DashboardHandler(BaseHTTPRequestHandler):
 
         self.send_error(404, "Not found")
 
+    def _read_json_body(self) -> dict:
+        length = int(self.headers.get("Content-Length", "0"))
+        raw = self.rfile.read(length).decode("utf-8") if length else "{}"
+        return json.loads(raw)
+
     def do_POST(self) -> None:
         parsed = urlparse(self.path)
+        payload = self._read_json_body()
+        mgr = StateManager(ROOT_DIR / "state" / "applications.json", ROOT_DIR / "dashboard" / "data.js")
+
         if parsed.path == "/api/mark_applied":
-            length = int(self.headers.get("Content-Length", "0"))
-            raw = self.rfile.read(length).decode("utf-8") if length else "{}"
-            payload = json.loads(raw)
             job_id = payload.get("id", "")
             notes = payload.get("notes", "Marked applied via dashboard")
-            mgr = StateManager(ROOT_DIR / "state" / "applications.json", ROOT_DIR / "dashboard" / "data.js")
             rec = mgr.mark_applied(job_id, notes=notes)
             if rec is None:
                 self._send_json(404, {"ok": False, "error": "Job ID not found"})
                 return
             self._send_json(200, {"ok": True, "id": rec.id, "status": rec.status})
+            return
+
+        if parsed.path == "/api/reject_job":
+            job_id = payload.get("id", "")
+            reason = payload.get("reason", "Rejected via dashboard")
+            rec = mgr.reject_job(job_id, reason=reason)
+            if rec is None:
+                self._send_json(404, {"ok": False, "error": "Job ID not found"})
+                return
+            self._send_json(200, {"ok": True, "id": rec.id, "status": rec.status})
+            return
+
+        if parsed.path == "/api/prepare_form":
+            job_id = payload.get("id", "")
+            rec = mgr.records.get(job_id)
+            if rec is None:
+                self._send_json(404, {"ok": False, "error": "Job ID not found"})
+                return
+            cfg = load_config(ROOT_DIR / "config.json")
+            ok, fields, msg = prepare_portal_form(rec, cfg)
+            if ok:
+                rec.form_draft = fields
+                rec.status = "REVIEW_PENDING"
+                rec.portal_error = ""
+                rec.notes = msg
+            else:
+                rec.status = "ACTION_REQUIRED"
+                rec.portal_error = msg
+                rec.notes = msg
+            mgr.upsert(rec)
+            mgr.save()
+            self._send_json(200 if ok else 422, {"ok": ok, "status": rec.status, "message": msg, "form_draft": rec.form_draft})
+            return
+
+        if parsed.path == "/api/submit_form":
+            job_id = payload.get("id", "")
+            rec = mgr.records.get(job_id)
+            if rec is None:
+                self._send_json(404, {"ok": False, "error": "Job ID not found"})
+                return
+            form_draft = payload.get("form_draft", rec.form_draft or [])
+            rec.form_draft = form_draft
+            cfg = load_config(ROOT_DIR / "config.json")
+            ok, msg = submit_portal_form(rec, cfg, form_draft)
+            if ok:
+                rec.status = "APPLIED"
+                rec.portal_error = ""
+                rec.notes = msg
+            else:
+                rec.status = "ACTION_REQUIRED"
+                rec.portal_error = msg
+                rec.notes = msg
+            mgr.upsert(rec)
+            mgr.save()
+            self._send_json(200 if ok else 422, {"ok": ok, "status": rec.status, "message": msg})
             return
 
         self.send_error(404, "Not found")

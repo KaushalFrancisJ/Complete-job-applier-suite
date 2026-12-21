@@ -8,7 +8,7 @@
     "current_role": "Senior Associate",
     "current_company": "Payday Suite - 4i apps solutions",
     "current_ctc_lpa": 4.75,
-    "expected_ctc_lpa": 11.0,
+    "expected_ctc_lpa": "7.5-8.5",
     "notice_period": "1 Month",
     "relocate_flexible": true,
     "academics": {
@@ -31,7 +31,7 @@
     "base_resume_pdf": "templates/resume_base.pdf"
   },
   "preferences": {
-    "expected_ctc_lpa": 11.0,
+    "expected_ctc_lpa": 7.5,
     "allow_undisclosed_ctc": true,
     "currency": "INR",
     "locations": {

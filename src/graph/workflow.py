@@ -38,6 +38,8 @@ class JobPipelineState(TypedDict, total=False):
     jd_text: str
     raw_ref: Any
     dry_run: bool
+    eval_only: bool
+    skip_eval: bool
 
     # Pipeline outputs
     filtered_out: bool
@@ -53,11 +55,41 @@ class JobPipelineState(TypedDict, total=False):
     notes: str
 
 
+def _extract_jd_max_lpa(jd_l: str) -> Optional[float]:
+    """Best-effort parse of explicit INR LPA or monthly stipend from JD text."""
+    # Match patterns like "3 - 6 LPA", "4.5 LPA", "up to 8 LPA"
+    lpa_matches = [
+        float(m.group(1))
+        for m in re.finditer(r"\b(\d{1,2}(?:\.\d{1,2})?)\s*(?:lpa|lakhs?\s*(?:per\s*annum|p\.?a\.?))\b", jd_l)
+    ]
+    if lpa_matches:
+        return max(lpa_matches)
+    # Match monthly stipend like "₹ 15,000 /month" or "25000 per month"
+    monthly_matches = [
+        float(m.group(1).replace(",", ""))
+        for m in re.finditer(r"(?:rs\.?|inr|₹)\s*(\d{4,6}(?:,\d{3})*)\s*(?:/|\s*per\s*)\s*(?:month|mo)\b", jd_l)
+    ]
+    if monthly_matches:
+        return round((max(monthly_matches) * 12.0) / 100000.0, 2)
+    return None
+
+
 def _deterministic_prefilter(state: JobPipelineState, config: Dict[str, Any]) -> Dict[str, Any]:
     title_l = (state.get("title") or "").lower()
     jd_l = (state.get("jd_text") or "").lower()
     loc_l = (state.get("location") or "").lower()
+    url_l = (state.get("url") or "").lower()
+    plat_l = (state.get("platform") or "").lower()
     prefs = config.get("preferences", {})
+
+    # 0. Exclude Internshala (typically low-CTC / internship / stipend roles below expected CTC)
+    if "internshala" in url_l or "internshala" in plat_l or "internshala" in jd_l:
+        return {
+            "filtered_out": True,
+            "filter_reason": "Excluded platform/source: Internshala (below expected CTC)",
+            "route": "skip",
+            "status": "FILTERED_OUT",
+        }
 
     # 1. Excluded roles / keywords
     for kw in prefs.get("exclude_keywords", []):
@@ -75,9 +107,11 @@ def _deterministic_prefilter(state: JobPipelineState, config: Dict[str, Any]) ->
             if country.lower() in loc_l and "india" not in loc_l and "remote" not in loc_l:
                 return {"filtered_out": True, "filter_reason": f"Non-India location: {state.get('location')}", "route": "skip", "status": "FILTERED_OUT"}
 
-    # 3. Minimum salary check
+    # 3. Minimum salary check (explicit salary_lpa or parsed from JD)
     expected_ctc = float(prefs.get("expected_ctc_lpa", 11.0))
     salary = state.get("salary_lpa")
+    if salary is None or salary <= 0:
+        salary = _extract_jd_max_lpa(jd_l)
     if salary is not None and salary > 0 and salary < expected_ctc:
         return {"filtered_out": True, "filter_reason": f"Salary {salary} LPA < {expected_ctc} LPA", "route": "skip", "status": "FILTERED_OUT"}
 
@@ -320,10 +354,21 @@ def build_job_graph(config: Dict[str, Any], cv_text: str, applier_fn: Any = None
     def record_skip_node(state: JobPipelineState) -> Dict[str, Any]:
         return {"status": state.get("status", "FILTERED_OUT")}
 
-    def route_after_prefilter(state: JobPipelineState) -> Literal["evaluate", "record_skip"]:
-        return "record_skip" if state.get("filtered_out") else "evaluate"
+    def route_after_prefilter(state: JobPipelineState) -> Literal["evaluate", "auto_apply", "hm_audit", "record_skip"]:
+        if state.get("filtered_out"):
+            return "record_skip"
+        if state.get("skip_eval"):
+            r = state.get("route", "skip")
+            if r == "auto":
+                return "auto_apply"
+            if r == "manual":
+                return "hm_audit"
+            return "record_skip"
+        return "evaluate"
 
-    def route_after_eval(state: JobPipelineState) -> Literal["auto_apply", "hm_audit", "record_skip"]:
+    def route_after_eval(state: JobPipelineState) -> Literal["auto_apply", "hm_audit", "record_skip", "__end__"]:
+        if state.get("eval_only"):
+            return END
         r = state.get("route", "skip")
         if r == "auto":
             return "auto_apply"

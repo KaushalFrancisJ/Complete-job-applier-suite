@@ -11,10 +11,11 @@ from typing import Any, Dict, Optional
 
 from src.applier import UnifiedAutoApplier
 from src.discovery.unified_discovery import DiscoveredJob, UnifiedDiscoveryEngine
+from src.error_log import log_error
 from src.graph.workflow import build_job_graph
 from src.legacy_bridge import legacy_src_context
 from src.observability import trace_span
-from src.state.state_manager import JobRecord, StateManager
+from src.state.state_manager import JobRecord, StateManager, sort_records_priority
 
 logger = logging.getLogger(__name__)
 
@@ -67,6 +68,7 @@ class UnifiedJobSuiteEngine:
     ) -> Dict[str, int]:
         if not dry_run:
             self.state_mgr.sync_from_remote()
+        self.state_mgr.load()
 
         driver = None
         if not dry_run:
@@ -94,8 +96,10 @@ class UnifiedJobSuiteEngine:
                 applier = UnifiedAutoApplier(self.config, self.state_mgr, driver=driver)
                 graph = build_job_graph(self.config, self.cv_text, applier_fn=applier.apply)
 
-                processed = 0
-                for job in jobs[:max_jobs]:
+                # Phase 1: Prefilter + evaluate all discovered jobs first
+                evaluated: list[tuple[DiscoveredJob, Dict[str, Any], str]] = []
+                for job in jobs:
+                    disc_ts = getattr(job, "discovered_at", "") or datetime.now(timezone.utc).isoformat()
                     init_state = {
                         "job_id": job.id,
                         "platform": job.platform,
@@ -107,7 +111,39 @@ class UnifiedJobSuiteEngine:
                         "jd_text": job.jd_text,
                         "raw_ref": job.raw_ref,
                         "dry_run": dry_run,
+                        "eval_only": True,
                     }
+                    try:
+                        eval_state = graph.invoke(init_state)
+                    except Exception as exc:
+                        log_error(
+                            "sweep.evaluate",
+                            f"Evaluation failed: {exc}",
+                            job_id=job.id,
+                            platform=job.platform,
+                            title=job.title,
+                            company=job.company,
+                            url=job.url,
+                            exc=exc,
+                        )
+                        continue
+                    evaluated.append((job, eval_state, disc_ts))
+
+                # Phase 2: Sort by highest match_score first, then newest discovered_at first
+                evaluated.sort(
+                    key=lambda item: (
+                        int((item[1].get("evaluation") or {}).get("match_score", 0)),
+                        item[2],
+                    ),
+                    reverse=True,
+                )
+
+                # Phase 3: Apply / tailor top-ranked jobs up to max_jobs
+                processed = 0
+                for job, eval_state, disc_ts in evaluated[:max_jobs]:
+                    exec_state = dict(eval_state)
+                    exec_state["eval_only"] = False
+                    exec_state["skip_eval"] = True
                     with trace_span(
                         f"process_job:{job.platform}",
                         {
@@ -118,11 +154,38 @@ class UnifiedJobSuiteEngine:
                             "job.url": job.url,
                         },
                     ) as job_span:
-                        final_state = graph.invoke(init_state)
+                        try:
+                            final_state = graph.invoke(exec_state)
+                        except Exception as exc:
+                            log_error(
+                                "sweep.process",
+                                f"Pipeline execution failed: {exc}",
+                                job_id=job.id,
+                                platform=job.platform,
+                                title=job.title,
+                                company=job.company,
+                                url=job.url,
+                                exc=exc,
+                            )
+                            final_state = {
+                                **exec_state,
+                                "status": "ACTION_REQUIRED",
+                                "notes": f"Pipeline error: {exc}",
+                            }
                         eval_data = final_state.get("evaluation", {})
                         final_status = final_state.get("status", "FILTERED_OUT")
                         final_route = final_state.get("route", "skip")
                         final_notes = str(final_state.get("notes", ""))
+                        if final_status == "ACTION_REQUIRED":
+                            log_error(
+                                "sweep.action_required",
+                                final_notes or "Action required during job application",
+                                job_id=job.id,
+                                platform=job.platform,
+                                title=job.title,
+                                company=job.company,
+                                url=job.url,
+                            )
                         if job_span is not None:
                             job_span.set_attribute("job.status", final_status)
                             job_span.set_attribute("job.route", final_route)
@@ -149,6 +212,8 @@ class UnifiedJobSuiteEngine:
                             tailored_tex_path=str(final_state.get("tailored_tex_path", "")),
                             tailored_pdf_path=str(final_state.get("tailored_pdf_path", "")),
                             notes=final_notes,
+                            portal_error=final_notes if final_status == "ACTION_REQUIRED" else "",
+                            discovered_at=disc_ts,
                         )
                         self.state_mgr.upsert(record)
                         self.state_mgr.save(trigger_hooks=False)
@@ -174,7 +239,7 @@ class UnifiedJobSuiteEngine:
         today = datetime.now(timezone.utc).date().isoformat()
         report_path = reports_dir / f"daily_report_{today}.md"
 
-        manual = self.state_mgr.get_by_status("MANUAL_QUEUE")
+        manual = sort_records_priority(self.state_mgr.get_by_status("MANUAL_QUEUE"))
         applied = self.state_mgr.get_by_status("APPLIED")
         lines = [
             f"# Unified Job Suite Report — {today}",

@@ -5,71 +5,149 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Complete Job Applier Suite</title>
   <style>
-    :root { --bg:#0b0f17; --card:#121826; --border:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --green:#22c55e; --amber:#f59e0b; }
+    :root { --bg:#0b0f17; --card:#121826; --border:#1e293b; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --green:#22c55e; --amber:#f59e0b; --red:#ef4444; --purple:#a855f7; }
     * { box-sizing:border-box; }
-    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); padding:24px; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); padding:24px; max-width:1280px; margin-inline:auto; }
     h1 { margin:0 0 6px; font-size:22px; }
     .sub { color:var(--muted); margin-bottom:20px; font-size:14px; }
-    .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; margin-bottom:22px; }
-    .stat { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:14px; }
-    .stat .val { font-size:24px; font-weight:700; color:var(--accent); }
-    .stat .lbl { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; }
-    .tabs { display:flex; gap:8px; margin-bottom:16px; }
-    .tab { background:var(--card); border:1px solid var(--border); color:var(--text); padding:8px 14px; border-radius:8px; cursor:pointer; }
-    .tab.active { border-color:var(--accent); color:var(--accent); }
+    .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:10px; margin-bottom:18px; }
+    .stat { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:12px; cursor:pointer; }
+    .stat:hover { border-color:var(--accent); }
+    .stat .val { font-size:22px; font-weight:700; color:var(--accent); }
+    .stat.warn .val { color:var(--red); }
+    .stat.review .val { color:var(--purple); }
+    .stat.ok .val { color:var(--green); }
+    .stat .lbl { font-size:11px; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; }
+    .controls { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px; align-items:center; }
+    input[type="text"], select, textarea { background:#0f172a; color:var(--text); border:1px solid #334155; border-radius:6px; padding:7px 10px; font-size:13px; }
+    input[type="text"] { min-width:240px; flex:1; }
+    .tabs { display:flex; gap:8px; margin-bottom:16px; flex-wrap:wrap; }
+    .tab { background:var(--card); border:1px solid var(--border); color:var(--text); padding:8px 12px; border-radius:8px; cursor:pointer; font-size:13px; }
+    .tab.active { border-color:var(--accent); color:var(--accent); font-weight:600; }
     .list { display:grid; gap:12px; }
     .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:16px; }
     .row { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap; }
     .badge { display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:600; background:#1e293b; color:var(--accent); }
     .badge.manual { color:var(--amber); }
     .badge.applied { color:var(--green); }
+    .badge.action { color:var(--red); border:1px solid rgba(239,68,68,.4); }
+    .badge.review { color:var(--purple); border:1px solid rgba(168,85,247,.4); }
     .meta { color:var(--muted); font-size:13px; margin:6px 0; }
-    .audit { background:#0f172a; border:1px solid var(--border); border-radius:8px; padding:10px 12px; margin-top:10px; font-size:13px; }
-    .actions { display:flex; gap:8px; margin-top:12px; flex-wrap:wrap; }
+    .error-box { background:rgba(239,68,68,.1); border:1px solid rgba(239,68,68,.35); color:#fecaca; border-radius:8px; padding:10px 12px; margin-top:10px; font-size:13px; }
+    .audit { background:#0f172a; border:1px solid var(--border); border-radius:8px; padding:10px 12px; margin-top:10px; font-size:13px; line-height:1.45; }
+    .form-box { background:#0f172a; border:1px solid rgba(168,85,247,.4); border-radius:8px; padding:12px; margin-top:12px; }
+    .form-grid { display:grid; gap:10px; margin-top:8px; }
+    .field-row { display:grid; gap:4px; }
+    .field-row label { font-size:12px; color:var(--muted); }
+    .field-row input, .field-row textarea, .field-row select { width:100%; }
+    .actions { display:flex; gap:8px; margin-top:12px; flex-wrap:wrap; align-items:center; }
     button, a.btn { background:#1e293b; color:var(--text); border:1px solid #334155; padding:6px 12px; border-radius:6px; font-size:13px; text-decoration:none; cursor:pointer; }
     button.primary { background:#0284c7; border-color:#0284c7; color:#fff; }
+    button.approve { background:#16a34a; border-color:#16a34a; color:#fff; font-weight:600; }
+    button.danger { background:#991b1b; border-color:#dc2626; color:#fff; }
+    button:disabled { opacity:0.6; cursor:not-allowed; }
+    .toast { position:fixed; bottom:20px; right:20px; background:#0f172a; border:1px solid var(--accent); padding:10px 16px; border-radius:8px; font-size:13px; display:none; z-index:99; }
+    pre { white-space:pre-wrap; word-break:break-word; font-size:12px; color:#cbd5e1; margin:6px 0 0; }
   </style>
 </head>
 <body>
   <h1>Complete Job Applier Suite</h1>
-  <div class="sub">LangGraph Orchestrator • AgyBridge + LaTeX Resume Engine + Career-Ops Scanners</div>
+  <div class="sub">LangGraph HITL Orchestrator • Semi-Auto Career Portal Review • Daily Error Logs • Sorted by Match Score ↓, Newest ↓</div>
+
   <div class="stats" id="stats"></div>
-  <div class="tabs">
-    <button class="tab active" onclick="setTab('MANUAL_QUEUE', this)">Manual-Apply Queue (Custom LaTeX + HM Audit)</button>
-    <button class="tab" onclick="setTab('APPLIED', this)">Auto-Applied</button>
-    <button class="tab" onclick="setTab('ALL', this)">All Jobs</button>
+
+  <div class="controls">
+    <input type="text" id="searchBox" placeholder="Search title, company, location, notes..." oninput="renderList()" />
+    <select id="platformFilter" onchange="renderList()"><option value="">All Platforms</option></select>
+    <select id="scoreFilter" onchange="renderList()">
+      <option value="0">All Scores</option>
+      <option value="85">Match >= 85</option>
+      <option value="75">Match >= 75</option>
+      <option value="60">Match >= 60</option>
+    </select>
+    <button onclick="loadAll()">Refresh</button>
   </div>
+
+  <div class="tabs" id="tabs">
+    <button class="tab" data-tab="REVIEW_PENDING" onclick="setTab('REVIEW_PENDING', this)">Form Review (Semi-Auto)</button>
+    <button class="tab" data-tab="ACTION_REQUIRED" onclick="setTab('ACTION_REQUIRED', this)">Action Required</button>
+    <button class="tab active" data-tab="MANUAL_QUEUE" onclick="setTab('MANUAL_QUEUE', this)">Manual Queue</button>
+    <button class="tab" data-tab="QUOTA_EXHAUSTED" onclick="setTab('QUOTA_EXHAUSTED', this)">Quota Exhausted</button>
+    <button class="tab" data-tab="APPLIED" onclick="setTab('APPLIED', this)">Applied</button>
+    <button class="tab" data-tab="FILTERED_OUT" onclick="setTab('FILTERED_OUT', this)">Filtered Out</button>
+    <button class="tab" data-tab="ALL" onclick="setTab('ALL', this)">All Jobs</button>
+    <button class="tab" data-tab="ERRORS" onclick="setTab('ERRORS', this)">Daily Error Log</button>
+  </div>
+
   <div class="list" id="list"></div>
+  <div class="toast" id="toast"></div>
 
   <script>
     let allApps = [];
+    let allErrors = [];
+    let counts = {};
     let currentTab = 'MANUAL_QUEUE';
 
-    async function loadState() {
-      const res = await fetch('/api/state');
-      const data = await res.json();
-      allApps = data.applications || [];
-      renderStats(data.counts || {});
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.style.display = 'block';
+      setTimeout(() => { t.style.display = 'none'; }, 3500);
+    }
+
+    function esc(s) {
+      return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    }
+
+    async function loadAll() {
+      const [stateRes, errRes] = await Promise.all([fetch('/api/state'), fetch('/api/errors')]);
+      const stateData = await stateRes.json();
+      const errData = await errRes.json();
+      allApps = (stateData.applications || []).slice().sort((a, b) => {
+        const diff = (b.match_score || 0) - (a.match_score || 0);
+        if (diff !== 0) return diff;
+        return String(b.discovered_at || b.updated_at || '').localeCompare(String(a.discovered_at || a.updated_at || ''));
+      });
+      counts = stateData.counts || {};
+      allErrors = errData.errors || [];
+      populatePlatformFilter();
+      renderStats();
       renderList();
     }
 
-    function renderStats(counts) {
+    function populatePlatformFilter() {
+      const sel = document.getElementById('platformFilter');
+      const cur = sel.value;
+      const plats = Array.from(new Set(allApps.map(a => a.platform).filter(Boolean))).sort();
+      sel.innerHTML = '<option value="">All Platforms</option>' + plats.map(p => `<option value="${esc(p)}">${esc(p)}</option>`).join('');
+      if (plats.includes(cur)) sel.value = cur;
+    }
+
+    function renderStats() {
       const items = [
-        ['Manual Queue', counts.MANUAL_QUEUE || 0],
-        ['Auto-Applied', counts.APPLIED || 0],
-        ['Quota Exhausted', counts.QUOTA_EXHAUSTED || 0],
-        ['Filtered Out', counts.FILTERED_OUT || 0],
-        ['Total Tracked', allApps.length]
+        ['Form Review', counts.REVIEW_PENDING || 0, 'review', 'REVIEW_PENDING'],
+        ['Action Required', counts.ACTION_REQUIRED || 0, 'warn', 'ACTION_REQUIRED'],
+        ['Manual Queue', counts.MANUAL_QUEUE || 0, '', 'MANUAL_QUEUE'],
+        ['Applied', counts.APPLIED || 0, 'ok', 'APPLIED'],
+        ['Quota Exhausted', counts.QUOTA_EXHAUSTED || 0, '', 'QUOTA_EXHAUSTED'],
+        ['Filtered Out', counts.FILTERED_OUT || 0, '', 'FILTERED_OUT'],
+        ['Daily Errors', allErrors.length, allErrors.length ? 'warn' : '', 'ERRORS'],
+        ['Total Tracked', allApps.length, '', 'ALL']
       ];
-      document.getElementById('stats').innerHTML = items.map(([l, v]) =>
-        `<div class="stat"><div class="val">${v}</div><div class="lbl">${l}</div></div>`
+      document.getElementById('stats').innerHTML = items.map(([l, v, cls, tab]) =>
+        `<div class="stat ${cls}" onclick="jumpTab('${tab}')"><div class="val">${v}</div><div class="lbl">${l}</div></div>`
       ).join('');
+    }
+
+    function jumpTab(tab) {
+      const btn = document.querySelector(`.tab[data-tab="${tab}"]`);
+      if (btn) setTab(tab, btn);
     }
 
     function setTab(tab, btn) {
       currentTab = tab;
       document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
+      if (btn) btn.classList.add('active');
       renderList();
     }
 
@@ -85,51 +163,182 @@
 
     async function markApplied(id) {
       await fetch('/api/mark_applied', {
-        method: 'POST',
-        headers: {'Content-Type': 'application/json'},
+        method: 'POST', headers: {'Content-Type': 'application/json'},
         body: JSON.stringify({ id })
       });
-      await loadState();
+      showToast('Marked as APPLIED');
+      await loadAll();
+    }
+
+    async function rejectJob(id) {
+      await fetch('/api/reject_job', {
+        method: 'POST', headers: {'Content-Type': 'application/json'},
+        body: JSON.stringify({ id, reason: 'Rejected via dashboard review' })
+      });
+      showToast('Job rejected / moved to Filtered Out');
+      await loadAll();
+    }
+
+    async function prepareForm(id, btn) {
+      if (btn) { btn.disabled = true; btn.textContent = 'Extracting Form...'; }
+      try {
+        const res = await fetch('/api/prepare_form', {
+          method: 'POST', headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({ id })
+        });
+        const data = await res.json();
+        showToast(data.message || (data.ok ? 'Form ready for review' : 'Action required'));
+        await loadAll();
+        if (data.ok) jumpTab('REVIEW_PENDING');
+      } finally {
+        if (btn) { btn.disabled = false; btn.textContent = 'Prepare Semi-Auto Form'; }
+      }
+    }
+
+    async function submitForm(id, btn) {
+      const container = document.getElementById(`form-${id}`);
+      const job = allApps.find(a => a.id === id);
+      if (!job || !container) return;
+      const inputs = container.querySelectorAll('[data-field-idx]');
+      const draft = (job.form_draft || []).map(f => ({...f}));
+      inputs.forEach(el => {
+        const idx = Number(el.getAttribute('data-field-idx'));
+        if (draft[idx]) draft[idx].value = el.value;
+      });
+      if (btn) { btn.disabled = true; btn.textContent = 'Submitting...'; }
+      try {
+        const res = await fetch('/api/submit_form', {
+          method: 'POST', headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({ id, form_draft: draft })
+        });
+        const data = await res.json();
+        showToast(data.message || (data.ok ? 'Submitted!' : 'Submission failed'));
+        await loadAll();
+      } finally {
+        if (btn) { btn.disabled = false; btn.textContent = 'Approve & Submit'; }
+      }
+    }
+
+    function copyText(txt) {
+      navigator.clipboard.writeText(txt || '');
+      showToast('Copied to clipboard');
+    }
+
+    function badgeClass(status) {
+      if (status === 'APPLIED') return 'applied';
+      if (status === 'ACTION_REQUIRED') return 'action';
+      if (status === 'REVIEW_PENDING') return 'review';
+      if (status === 'MANUAL_QUEUE') return 'manual';
+      return '';
+    }
+
+    function renderErrors() {
+      if (!allErrors.length) {
+        document.getElementById('list').innerHTML = '<div class="card">No errors logged in the last 7 days.</div>';
+        return;
+      }
+      document.getElementById('list').innerHTML = allErrors.map(e => `
+        <div class="card">
+          <div class="row">
+            <div>
+              <strong>${esc(e.source)}</strong> — ${esc(e.title || 'Pipeline')} ${e.company ? '@ ' + esc(e.company) : ''}
+              ${e.platform ? `<span class="badge action">${esc(e.platform)}</span>` : ''}
+            </div>
+            <div class="meta">${esc((e.timestamp || '').replace('T', ' ').slice(0, 19))} UTC</div>
+          </div>
+          <div class="error-box">${esc(e.message)}</div>
+          ${e.exception ? `<pre>${esc(e.exception)}</pre>` : ''}
+          ${e.url ? `<div class="actions"><a class="btn" href="${esc(e.url)}" target="_blank">Open Job URL</a></div>` : ''}
+        </div>
+      `).join('');
     }
 
     function renderList() {
-      const filtered = currentTab === 'ALL' ? allApps : allApps.filter(a => a.status === currentTab);
+      if (currentTab === 'ERRORS') { renderErrors(); return; }
+
+      const q = (document.getElementById('searchBox').value || '').toLowerCase();
+      const plat = document.getElementById('platformFilter').value;
+      const minScore = Number(document.getElementById('scoreFilter').value || 0);
+
+      const filtered = allApps.filter(a => {
+        if (currentTab !== 'ALL' && a.status !== currentTab) return false;
+        if (plat && a.platform !== plat) return false;
+        if ((a.match_score || 0) < minScore) return false;
+        if (q) {
+          const hay = `${a.title} ${a.company} ${a.location} ${a.notes} ${a.reasoning}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
       if (!filtered.length) {
-        document.getElementById('list').innerHTML = '<div class="card">No jobs in this view yet. Run <code>uv run python run.py --once</code>.</div>';
+        document.getElementById('list').innerHTML = '<div class="card">No jobs match the current tab and filters.</div>';
         return;
       }
-      document.getElementById('list').innerHTML = filtered.map(a => {
+
+      document.getElementById('list').innerHTML = filtered.slice(0, 200).map(a => {
         const hm = a.hiring_manager_audit || {};
         const pdfUrl = pdfHref(a.tailored_pdf_path);
+        const ts = (a.discovered_at || a.updated_at || '').replace('T', ' ').slice(0, 16);
+        const draft = a.form_draft || [];
         return `
           <div class="card">
             <div class="row">
               <div>
-                <strong>${a.title}</strong> @ ${a.company}
-                <span class="badge ${a.status === 'MANUAL_QUEUE' ? 'manual' : a.status === 'APPLIED' ? 'applied' : ''}">${a.platform} • ${a.status}</span>
+                <strong>${esc(a.title)}</strong> @ ${esc(a.company)}
+                <span class="badge ${badgeClass(a.status)}">${esc(a.platform)} • ${esc(a.status)}</span>
               </div>
-              <div class="badge">Match ${a.match_score}/100</div>
+              <div class="badge">Match ${a.match_score || 0}/100</div>
             </div>
-            <div class="meta">${a.location || 'India/Remote'} • ${a.reasoning || a.notes || ''}</div>
+            <div class="meta">
+              ${esc(a.location || 'India/Remote')}
+              ${a.salary_lpa ? ` • ${a.salary_lpa} LPA` : ''}
+              ${ts ? ` • ${esc(ts)} UTC` : ''}
+              <br/>${esc(a.reasoning || a.notes || '')}
+            </div>
+            ${a.portal_error ? `<div class="error-box"><strong>Needs Attention:</strong> ${esc(a.portal_error)}</div>` : ''}
             ${hm.verdict ? `
               <div class="audit">
-                <strong>Hiring Manager Audit:</strong> ${hm.verdict} (${hm.audit_score || '-'}/5)<br/>
-                <strong>Selling Points:</strong> ${(hm.key_selling_points || []).join(' | ')}<br/>
-                ${a.outreach_message ? `<strong>Outreach (&lt;=300c):</strong> ${a.outreach_message}` : ''}
+                <strong>Hiring Manager Audit:</strong> ${esc(hm.verdict)} (${hm.audit_score || '-'}/5)<br/>
+                <strong>Selling Points:</strong> ${esc((hm.key_selling_points || []).join(' | '))}<br/>
+                ${a.outreach_message ? `<strong>Outreach:</strong> ${esc(a.outreach_message)} <button onclick='copyText(${JSON.stringify(a.outreach_message)})'>Copy</button>` : ''}
+              </div>
+            ` : ''}
+            ${draft.length ? `
+              <div class="form-box" id="form-${esc(a.id)}">
+                <strong>Semi-Auto Form Values (${draft.length} fields) — Review &amp; Edit Before Submit</strong>
+                <div class="form-grid">
+                  ${draft.map((f, idx) => `
+                    <div class="field-row">
+                      <label>${esc(f.label)} ${f.required ? '*' : ''} <small>(${esc(f.field_type)})</small></label>
+                      ${f.field_type === 'textarea'
+                        ? `<textarea rows="2" data-field-idx="${idx}">${esc(f.value)}</textarea>`
+                        : `<input type="text" data-field-idx="${idx}" value="${esc(f.value)}" />`}
+                    </div>
+                  `).join('')}
+                </div>
+                <div class="actions">
+                  <button class="approve" onclick="submitForm('${esc(a.id)}', this)">Approve &amp; Submit</button>
+                  <button class="danger" onclick="rejectJob('${esc(a.id)}')">Reject</button>
+                </div>
               </div>
             ` : ''}
             <div class="actions">
-              <a class="btn" href="${a.url}" target="_blank">Open Job Posting</a>
-              ${pdfUrl ? `<a class="btn" href="${pdfUrl}" target="_blank">Open Custom 1-Page LaTeX PDF</a>` : ''}
-              ${a.status === 'MANUAL_QUEUE' ? `<button class="primary" onclick="markApplied('${a.id}')">Mark Applied</button>` : ''}
+              <a class="btn" href="${esc(a.url)}" target="_blank">Open Job Posting</a>
+              ${pdfUrl ? `<a class="btn" href="${esc(pdfUrl)}" target="_blank">Open 1-Page LaTeX PDF</a>` : ''}
+              ${['MANUAL_QUEUE', 'ACTION_REQUIRED', 'QUOTA_EXHAUSTED'].includes(a.status)
+                ? `<button class="primary" onclick="prepareForm('${esc(a.id)}', this)">Prepare Semi-Auto Form</button>
+                   <button onclick="markApplied('${esc(a.id)}')">Mark Applied</button>
+                   <button class="danger" onclick="rejectJob('${esc(a.id)}')">Reject</button>`
+                : ''}
             </div>
           </div>
         `;
       }).join('');
     }
 
-    loadState();
-    setInterval(loadState, 15000);
+    loadAll();
+    setInterval(loadAll, 20000);
   </script>
 </body>
 </html>

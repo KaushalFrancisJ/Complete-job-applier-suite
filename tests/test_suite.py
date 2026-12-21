@@ -6,10 +6,11 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from src.engine import load_config, load_cv_text
-from src.graph.workflow import build_job_graph
+from src.error_log import log_error, read_error_logs
+from src.graph.workflow import _deterministic_prefilter, build_job_graph
 from src.llm.schemas import TailoredResumeContent
 from src.resume.latex_builder import fact_check_tailored_content, get_pdf_page_count
-from src.state.state_manager import generate_job_id
+from src.state.state_manager import JobRecord, generate_job_id, sort_records_priority
 from src.watcher import UnifiedWatcherDaemon
 
 
@@ -90,6 +91,75 @@ class TestUnifiedSuite(unittest.TestCase):
         out_window = datetime(2026, 12, 14, 23, 30, tzinfo=tz)
         self.assertTrue(daemon.is_within_active_window(in_window))
         self.assertFalse(daemon.is_within_active_window(out_window))
+
+    def test_prefilter_blocks_internshala_and_low_salary(self) -> None:
+        res_internshala = _deterministic_prefilter(
+            {
+                "platform": "career_page",
+                "title": "AI Engineer",
+                "url": "https://internshala.com/job/detail/ai-engineer-123",
+                "jd_text": "Python and FastAPI role",
+            },
+            self.config,
+        )
+        self.assertTrue(res_internshala.get("filtered_out"))
+
+        res_low_ctc = _deterministic_prefilter(
+            {
+                "platform": "career_page",
+                "title": "Backend Engineer",
+                "url": "https://example.com/jobs/1",
+                "jd_text": "Compensation: 4 - 6 LPA for Python backend developer.",
+            },
+            self.config,
+        )
+        self.assertTrue(res_low_ctc.get("filtered_out"))
+
+    def test_sort_records_priority_score_then_newest(self) -> None:
+        r1 = JobRecord(id="1", platform="a", title="A", company="C", url="u1", match_score=80, discovered_at="2026-12-18T10:00:00+00:00")
+        r2 = JobRecord(id="2", platform="a", title="B", company="C", url="u2", match_score=90, discovered_at="2026-12-18T08:00:00+00:00")
+        r3 = JobRecord(id="3", platform="a", title="C", company="C", url="u3", match_score=80, discovered_at="2026-12-18T12:00:00+00:00")
+        ordered = sort_records_priority([r1, r2, r3])
+        self.assertEqual([r.id for r in ordered], ["2", "3", "1"])
+
+    def test_daily_error_log_roundtrip(self) -> None:
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as tmp:
+            log_error("portal.submit", "CAPTCHA detected", job_id="j1", platform="ashby", reports_dir=Path(tmp))
+            entries = read_error_logs(reports_dir=Path(tmp))
+            self.assertEqual(len(entries), 1)
+            self.assertEqual(entries[0]["job_id"], "j1")
+            self.assertEqual(entries[0]["source"], "portal.submit")
+
+    def test_state_manager_save_preserves_concurrent_dashboard_actions(self) -> None:
+        import tempfile
+        from src.state.state_manager import StateManager
+
+        with tempfile.TemporaryDirectory() as tmp:
+            state_path = Path(tmp) / "applications.json"
+            dash_path = Path(tmp) / "data.js"
+
+            init_mgr = StateManager(state_path=state_path, dashboard_data_path=dash_path, on_save_hooks=[])
+            init_mgr.upsert(JobRecord(id="j1", platform="linkedin", title="AI Eng", company="A", url="u1", status="MANUAL_QUEUE"))
+            init_mgr.upsert(JobRecord(id="j2", platform="linkedin", title="BE Eng", company="B", url="u2", status="MANUAL_QUEUE"))
+            init_mgr.save(trigger_hooks=False)
+
+            watcher_mgr = StateManager(state_path=state_path, dashboard_data_path=dash_path, on_save_hooks=[])
+            dash_mgr = StateManager(state_path=state_path, dashboard_data_path=dash_path, on_save_hooks=[])
+
+            # Dashboard user marks j1 applied and rejects j2 while watcher is mid-sweep
+            dash_mgr.mark_applied("j1", notes="Applied manually")
+            dash_mgr.reject_job("j2", reason="Rejected via dashboard")
+
+            # Watcher upserts a newly discovered job j3 and saves
+            watcher_mgr.upsert(JobRecord(id="j3", platform="wellfound", title="ML Eng", company="C", url="u3", status="APPLIED"))
+            watcher_mgr.save(trigger_hooks=False)
+
+            reloaded = StateManager(state_path=state_path, dashboard_data_path=dash_path, on_save_hooks=[])
+            self.assertEqual(reloaded.records["j1"].status, "APPLIED")
+            self.assertEqual(reloaded.records["j2"].status, "FILTERED_OUT")
+            self.assertEqual(reloaded.records["j3"].status, "APPLIED")
 
 
 if __name__ == "__main__":
