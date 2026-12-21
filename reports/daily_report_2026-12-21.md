@@ -1,13 +1,14 @@
 # Unified Job Suite Report — 2026-12-21
 
 - **Auto-Applied:** 102
-- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 142
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 143
 
 ## Manual-Apply Queue
 - **[linkedin] Generative AI Engineer** @ Scoutit (Match: 92/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4501458480/) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Scoutit_Generative_AI_Engineer_799d2c.pdf`
 - **[linkedin] 7 school alumni work here** @ Posted 30 minutes ago
 30 minutes ago (Match: 90/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4503645737/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Posted_30_minutes_ago_30_7_school_alumni_work_her_3931e2.pdf`
 - **[wellfound] Full-Stack AI Engineer** @ Early Stage Startup (Match: 90/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/5245205-full-stack-ai-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_Full_Stack_AI_Engineer_a0674b.pdf`
+- **[linkedin] Senior Software Engineer (Full Stack, Python)** @ Hyring® (Match: 88/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4504597518/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Hyring_Senior_Software_Engineer_238f4f.pdf`
 - **[linkedin] 22 company alumni work here** @ Posted 35 minutes ago
 35 minutes ago (Match: 88/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4504581320/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Posted_35_minutes_ago_35_22_company_alumni_work_h_e9529b.pdf`
 - **[linkedin] Generative AI Engineer** @ Scoutit (Match: 88/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4503957712/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Scoutit_Generative_AI_Engineer_9e91c1.pdf`
