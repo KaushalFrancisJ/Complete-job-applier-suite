@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T12:54:09.302208+00:00",
+  "updated_at": "2026-12-21T12:54:22.768674+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -11467,11 +11467,11 @@
       "location": "bengaluru, India",
       "salary_lpa": null,
       "jd_text": "",
-      "status": "MANUAL_QUEUE",
-      "route": "manual",
+      "status": "FILTERED_OUT",
+      "route": "skip",
       "match_score": 85,
       "archetype": "GenAI / Agentic AI Engineer",
-      "reasoning": "The role directly aligns with the candidate's production experience in Generative AI, RAG pipelines, and multi-agent orchestration using LangGraph, LangChain, and MCP. Although the job description is minimal, the title strongly matches his core AI engineering and evaluation background.",
+      "reasoning": "Rejected via dashboard review",
       "pitch_note": "I am a Senior Associate with hands-on production experience building enterprise RAG pipelines, metadata-aware PgVector ingestion systems, and custom LLM-as-a-judge evaluation harnesses. Beyond production AI services on AWS, I have architected multi-agent systems using LangGraph, LangChain, and the Model Context Protocol (MCP) for autonomous workflow orchestration. I would welcome the opportunity to bring this practical GenAI and agentic systems expertise to Bosch's team in Bengaluru.",
       "hiring_manager_audit": {
         "verdict": "STRONG_FIT",
@@ -11494,11 +11494,11 @@
       "outreach_message": "Hi [Name], I'm Kaushal, a Senior Associate building production RAG (+40% accuracy), LLM-as-a-judge evals, and LangGraph/MCP agentic systems. I'd love to connect and learn more about the GenAI/Agentic AI Specialist role at Bosch Bengaluru!",
       "tailored_tex_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Bosch_GenAI_Agentic_AI_special_933991.tex",
       "tailored_pdf_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Bosch_GenAI_Agentic_AI_special_933991.pdf",
-      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "notes": "Rejected via dashboard review",
       "form_draft": [],
       "portal_error": "",
       "discovered_at": "2026-12-16T05:33:11.111231+00:00",
-      "updated_at": "2026-12-16T05:33:11.111231+00:00"
+      "updated_at": "2026-12-21T12:54:22.751884+00:00"
     },
     {
       "id": "c31d8187dbfa975e",
@@ -12177,11 +12177,11 @@
       "location": "bengaluru, India",
       "salary_lpa": null,
       "jd_text": "",
-      "status": "MANUAL_QUEUE",
-      "route": "manual",
+      "status": "FILTERED_OUT",
+      "route": "skip",
       "match_score": 85,
       "archetype": "GenAI Engineer",
-      "reasoning": "The Gen AI Specialist role at Bosch directly aligns with Kaushal's production experience in enterprise RAG pipelines, LLM-as-a-judge evaluation, and multi-agent orchestration. Although the job description is brief, his strong Python, AWS Bedrock, PgVector, and LangGraph background makes him a compelling fit.",
+      "reasoning": "Rejected via dashboard review",
       "pitch_note": "I am a Senior Associate specializing in Generative AI and fullstack engineering, with production experience architecting enterprise RAG pipelines using AWS Bedrock and PgVector that improved chatbot accuracy by 40%. I also built a custom LLM-as-a-judge evaluation harness and multi-agent LangGraph workflows to ensure reliable, validated AI outputs. I would love to bring this hands-on GenAI orchestration and production delivery expertise to Bosch's Gen AI Specialist role in Bengaluru.",
       "hiring_manager_audit": {
         "verdict": "STRONG_FIT",
@@ -12204,11 +12204,11 @@
       "outreach_message": "Hi [Name], I'm Kaushal, a Senior Associate building production RAG pipelines (40% accuracy lift), LLM-as-a-judge evals, and LangGraph multi-agent systems. I'd love to connect regarding the Gen AI Specialist role at Bosch Bengaluru!",
       "tailored_tex_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Bosch_Gen_AI_Specialist_36edad.tex",
       "tailored_pdf_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Bosch_Gen_AI_Specialist_36edad.pdf",
-      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "notes": "Rejected via dashboard review",
       "form_draft": [],
       "portal_error": "",
       "discovered_at": "2026-12-16T05:55:51.090887+00:00",
-      "updated_at": "2026-12-16T05:55:51.090887+00:00"
+      "updated_at": "2026-12-21T12:54:10.648874+00:00"
     },
     {
       "id": "6780f454413ce4e6",
