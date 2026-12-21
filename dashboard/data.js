@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-21T12:54:22.768674+00:00",
+  "updated_at": "2026-12-21T12:55:06.035698+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -7485,11 +7485,11 @@ window.JOB_SUITE_DATA = {
       "location": "Remote (India)",
       "salary_lpa": null,
       "jd_text": "AI Forward Deployed Engineer (AI FDE) at Early Stage Startup on Wellfound. Compensation: Competitive. Location: Remote (India).",
-      "status": "MANUAL_QUEUE",
-      "route": "manual",
+      "status": "FILTERED_OUT",
+      "route": "skip",
       "match_score": 85,
       "archetype": "AI Forward Deployed Engineer",
-      "reasoning": "The candidate's hands-on experience building production RAG pipelines, LLM-as-a-judge evaluation harnesses, and end-to-end fullstack systems aligns strongly with an AI Forward Deployed Engineer role. Their ability to ship fast and own full-cycle feature delivery fits an early-stage startup environment.",
+      "reasoning": "Rejected via dashboard review",
       "pitch_note": "I am a Senior Associate with production experience architecting enterprise RAG pipelines, metadata-aware PgVector ingestion, and custom LLM-as-a-judge evaluation systems. Having owned full-cycle feature delivery across Next.js, Node.js, and AWS event-driven services, I thrive in fast-paced environments where engineering meets real-world deployment. I would love to bring this end-to-end AI and fullstack execution to your team as an AI Forward Deployed Engineer.",
       "hiring_manager_audit": {
         "verdict": "STRONG_FIT",
@@ -7511,11 +7511,11 @@ window.JOB_SUITE_DATA = {
       "outreach_message": "Hi, I'm Kaushal, a Senior Associate building production RAG pipelines (40% accuracy lift), LLM-as-a-judge evals, and LangGraph/MCP agents. Excited about the AI FDE role\u2014I love shipping end-to-end AI systems fast. Would love to connect!",
       "tailored_tex_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Early_Stage_Startup_AI_Forward_Deployed_Engi_33bc89.tex",
       "tailored_pdf_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Early_Stage_Startup_AI_Forward_Deployed_Engi_33bc89.pdf",
-      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "notes": "Rejected via dashboard review",
       "form_draft": [],
       "portal_error": "",
       "discovered_at": "2026-12-16T03:58:54.251188+00:00",
-      "updated_at": "2026-12-16T03:58:54.251188+00:00"
+      "updated_at": "2026-12-21T12:55:06.023081+00:00"
     },
     {
       "id": "b19c7a8cdffcb5ed",
