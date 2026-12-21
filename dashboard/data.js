@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-21T12:41:51.416486+00:00",
+  "updated_at": "2026-12-21T12:43:34.320787+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -343,11 +343,11 @@ window.JOB_SUITE_DATA = {
       "location": "Bengaluru (Bangalore Urban)",
       "salary_lpa": null,
       "jd_text": "Building AI-native property platforms. Looking for a Full-Stack Engineer with 1-2 years experience in TypeScript, React/Next.js, Node.js or Python FastAPI backends, and SQL/Redis caching.",
-      "status": "MANUAL_QUEUE",
-      "route": "manual",
+      "status": "FILTERED_OUT",
+      "route": "skip",
       "match_score": 88,
       "archetype": "Fullstack AI Engineer",
-      "reasoning": "Kaushal's 1.5 YOE owning end-to-end Next.js, Node.js, Python, and SQL architectures\u2014combined with production GenAI/RAG experience\u2014aligns directly with MaxHome.ai's AI-native full-stack requirements. Redis caching is the only minor gap, which is easily bridgeable given his backend and cloud background.",
+      "reasoning": "Rejected via dashboard review",
       "pitch_note": "I am a Senior Associate with 1.5 years of experience owning full-stack product architectures using Next.js, Node.js, Python, and SQL, alongside production Generative AI and RAG pipelines. At Payday Suite, I led end-to-end module delivery and improved RAG chatbot accuracy by 40% through metadata-aware indexing and automated LLM evaluation. I would love to bring this blend of full-stack ownership and AI-native engineering to help scale MaxHome.ai's property platform.",
       "hiring_manager_audit": {
         "verdict": "STRONG_FIT",
@@ -370,11 +370,11 @@ window.JOB_SUITE_DATA = {
       "outreach_message": "Hi! I'm Kaushal, a Full-Stack & AI Engineer (Next.js, Node.js, SQL, RAG/LangGraph) with 1.5+ yrs exp. Excited about MaxHome.ai's AI-native property platform and would love to connect regarding the Junior Full-Stack Engineer role in Bengaluru.",
       "tailored_tex_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_MaxHome_ai_Junior_Full_Stack_Engine_ab261a.tex",
       "tailored_pdf_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_MaxHome_ai_Junior_Full_Stack_Engine_ab261a.pdf",
-      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "notes": "Rejected via dashboard review",
       "form_draft": [],
       "portal_error": "",
       "discovered_at": "2026-12-15T02:48:00.841944+00:00",
-      "updated_at": "2026-12-15T02:48:00.841944+00:00"
+      "updated_at": "2026-12-21T12:43:34.307598+00:00"
     },
     {
       "id": "1cd2f166124057b2",
