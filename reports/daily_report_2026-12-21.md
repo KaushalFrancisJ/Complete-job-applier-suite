@@ -1,12 +1,10 @@
 # Unified Job Suite Report — 2026-12-21
 
-- **Auto-Applied:** 107
-- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 137
+- **Auto-Applied:** 108
+- **Manual-Apply Queue (Audited + Custom LaTeX PDF):** 135
 
 ## Manual-Apply Queue
-- **[linkedin] -Forward Deployed Engineer -Software Engineer II** @ Deloitte (Match: 88/100, HM: STRONG_FIT 4/5) — [Job Link](https://www.linkedin.com/jobs/view/4502341102/) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Deloitte_Forward_Deployed_Enginee_c1ee26.pdf`
 - **[smartrecruiters] Generative AI & Agent Systems Engineer** @ Bosch (Match: 88/100, HM: STRONG_FIT 4/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000163675569-generative-ai-agent-systems-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Generative_AI_Agent_Syst_7e3653.pdf`
-- **[wellfound] AI Engineer, Agents** @ Early Stage Startup (Match: 88/100, HM: STRONG_FIT 4/5) — [Job Link](https://wellfound.com/jobs/5199965-ai-engineer-agents) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Early_Stage_Startup_AI_Engineer_Agents_fa0c00.pdf`
 - **[wellfound] Junior Full-Stack Engineer** @ MaxHome.ai (Match: 88/100, HM: STRONG_FIT 5/5) — [Job Link](https://wellfound.com/jobs/4718598-junior-full-stack-engineer) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_MaxHome_ai_Junior_Full_Stack_Engine_ab261a.pdf`
 - **[career_page] AI Engineer (LLM Applications)** @ Wansom AI (Match: 85/100, HM: STRONG_FIT 4/5) — [Job Link](https://himalayas.app/companies/wansom-ai/jobs/ai-engineer-llm-applications) | PDF: `C:\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Wansom_AI_AI_Engineer_LLM_Applicat_eddf6e.pdf`
 - **[smartrecruiters] Gen AI Specialist** @ Bosch (Match: 85/100, HM: STRONG_FIT 4/5) — [Job Link](https://jobs.smartrecruiters.com/BoschGroup/744000161725173-gen-ai-specialist) | PDF: `C:\Personal\Project\Complete-job-applier-suite\resumes\Kaushal_Francis_J_Bosch_Gen_AI_Specialist_36edad.pdf`
