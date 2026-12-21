@@ -1,5 +1,5 @@
 window.JOB_SUITE_DATA = {
-  "updated_at": "2026-12-21T12:53:43.039485+00:00",
+  "updated_at": "2026-12-21T12:54:09.302208+00:00",
   "applications": [
     {
       "id": "64169664f5ade827",
@@ -11750,11 +11750,11 @@ window.JOB_SUITE_DATA = {
       "location": "bangalore, India",
       "salary_lpa": null,
       "jd_text": "",
-      "status": "MANUAL_QUEUE",
-      "route": "manual",
+      "status": "FILTERED_OUT",
+      "route": "skip",
       "match_score": 88,
       "archetype": "Generative AI & Agent Systems Engineer",
-      "reasoning": "The role directly aligns with Kaushal's production experience in Generative AI, RAG pipelines, LLM evaluation, and multi-agent orchestration using LangGraph, LangChain, and MCP. Although the job description is brief, the title and domain are an exact match for his core strengths.",
+      "reasoning": "Rejected via dashboard review",
       "pitch_note": "I am a Senior Associate Software Engineer specializing in Generative AI and multi-agent orchestration, with production experience building metadata-aware RAG pipelines on PgVector and AWS Bedrock that improved chatbot accuracy by 40%. Beyond production AI evaluation harnesses, I have architected LangGraph multi-agent systems and MCP-enabled coding agents with fault-tolerant streaming. I would love to bring this hands-on agentic engineering experience to Bosch's Generative AI & Agent Systems team in Bangalore.",
       "hiring_manager_audit": {
         "verdict": "STRONG_FIT",
@@ -11778,11 +11778,11 @@ window.JOB_SUITE_DATA = {
       "outreach_message": "Hi [Name], I'm a GenAI & Agent Systems Engineer (LangGraph, MCP, production RAG + LLM-as-a-judge evals on AWS Bedrock). Saw the GenAI & Agent Systems Engineer role at Bosch Bangalore and would love to connect and share how my multi-agent and enterprise RAG work aligns.",
       "tailored_tex_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Bosch_Generative_AI_Agent_Syst_7e3653.tex",
       "tailored_pdf_path": "C:\\Personal\\Project\\Complete-job-applier-suite\\resumes\\Kaushal_Francis_J_Bosch_Generative_AI_Agent_Syst_7e3653.pdf",
-      "notes": "Tailored 1-page LaTeX PDF compiled (1 page).",
+      "notes": "Rejected via dashboard review",
       "form_draft": [],
       "portal_error": "",
       "discovered_at": "2026-12-16T05:48:26.159030+00:00",
-      "updated_at": "2026-12-16T05:48:26.159030+00:00"
+      "updated_at": "2026-12-21T12:54:09.289358+00:00"
     },
     {
       "id": "fd309bc5810062f4",
