@@ -55,10 +55,11 @@ class JobRecord:
 
 
 def sort_records_priority(records: List[JobRecord]) -> List[JobRecord]:
-    """Sort jobs by highest match_score first, then newest discovered/updated timestamp first."""
+    """Sort jobs by newest date first, then highest match_score, then newest timestamp."""
     return sorted(
         records,
         key=lambda r: (
+            (r.discovered_at or r.updated_at or "")[:10],
             int(r.match_score or 0),
             r.discovered_at or r.updated_at or "",
             r.updated_at or "",

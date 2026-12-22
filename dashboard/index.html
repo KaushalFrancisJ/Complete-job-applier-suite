@@ -104,9 +104,13 @@
       const stateData = await stateRes.json();
       const errData = await errRes.json();
       allApps = (stateData.applications || []).slice().sort((a, b) => {
-        const diff = (b.match_score || 0) - (a.match_score || 0);
-        if (diff !== 0) return diff;
-        return String(b.discovered_at || b.updated_at || '').localeCompare(String(a.discovered_at || a.updated_at || ''));
+        const tsA = String(a.discovered_at || a.updated_at || '');
+        const tsB = String(b.discovered_at || b.updated_at || '');
+        const dateCmp = tsB.slice(0, 10).localeCompare(tsA.slice(0, 10));
+        if (dateCmp !== 0) return dateCmp;
+        const scoreDiff = (b.match_score || 0) - (a.match_score || 0);
+        if (scoreDiff !== 0) return scoreDiff;
+        return tsB.localeCompare(tsA);
       });
       counts = stateData.counts || {};
       allErrors = errData.errors || [];

@@ -115,12 +115,13 @@ class TestUnifiedSuite(unittest.TestCase):
         )
         self.assertTrue(res_low_ctc.get("filtered_out"))
 
-    def test_sort_records_priority_score_then_newest(self) -> None:
+    def test_sort_records_priority_date_then_score(self) -> None:
         r1 = JobRecord(id="1", platform="a", title="A", company="C", url="u1", match_score=80, discovered_at="2026-12-18T10:00:00+00:00")
         r2 = JobRecord(id="2", platform="a", title="B", company="C", url="u2", match_score=90, discovered_at="2026-12-18T08:00:00+00:00")
         r3 = JobRecord(id="3", platform="a", title="C", company="C", url="u3", match_score=80, discovered_at="2026-12-18T12:00:00+00:00")
-        ordered = sort_records_priority([r1, r2, r3])
-        self.assertEqual([r.id for r in ordered], ["2", "3", "1"])
+        r4 = JobRecord(id="4", platform="a", title="D", company="C", url="u4", match_score=70, discovered_at="2026-12-19T06:00:00+00:00")
+        ordered = sort_records_priority([r1, r2, r3, r4])
+        self.assertEqual([r.id for r in ordered], ["4", "2", "3", "1"])
 
     def test_daily_error_log_roundtrip(self) -> None:
         import tempfile

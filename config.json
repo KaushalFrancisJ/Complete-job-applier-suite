@@ -113,7 +113,7 @@
     "output_dir": "resumes"
   },
   "git_sync": {
-    "enabled": true,
+    "enabled": false,
     "remote": "origin",
     "branch": "main"
   },
