@@ -13,6 +13,88 @@ from src.platforms.base import RawJob
 
 logger = logging.getLogger("discovery")
 
+_LINKEDIN_NOISE_PATTERNS = (
+    "results",
+    "filter",
+    "how promoted",
+    "alumni",
+    "connection",
+    "posted ",
+    "applicant",
+    "promoted",
+    "easy apply",
+    "actively reviewing",
+    "be an early applicant",
+    "no response insights",
+    "minutes ago",
+    "hours ago",
+    "days ago",
+    "weeks ago",
+    "months ago",
+)
+
+
+def _is_linkedin_noise_text(text: str) -> bool:
+    """Return True if text is LinkedIn UI metadata/badge noise rather than a job title or company."""
+    cleaned = re.sub(r"\s+", " ", (text or "")).strip()
+    if not cleaned or cleaned in {"·", "•", "-", "|", "—"}:
+        return True
+    low = cleaned.lower()
+    if any(pat in low for pat in _LINKEDIN_NOISE_PATTERNS):
+        return True
+    if re.fullmatch(r"\d+\s+(?:school\s+)?alumni.*", low):
+        return True
+    return False
+
+
+def _extract_linkedin_job_id(href: str, data_id: str = "") -> str:
+    """Extract numeric LinkedIn job ID from href or data attributes."""
+    combined = f"{href or ''} {data_id or ''}"
+    m = re.search(r"(?:currentJobId=|/jobs/view/|jobPosting:)(\d+)", combined)
+    if m:
+        return m.group(1)
+    m_num = re.search(r"\b(\d{8,12})\b", combined)
+    return m_num.group(1) if m_num else ""
+
+
+def _parse_linkedin_card_metadata(card: dict) -> tuple[str, str, str]:
+    """Parse (title, company, location) from a LinkedIn card dict, filtering metadata noise."""
+    raw_lines = [
+        re.sub(r"\(Verified job\)", "", re.sub(r"\s+", " ", ln), flags=re.IGNORECASE).strip()
+        for ln in (card.get("lines") or [])
+    ]
+    clean_lines = [ln for ln in raw_lines if ln and not _is_linkedin_noise_text(ln)]
+
+    title_raw = re.sub(r"\(Verified job\)", "", re.sub(r"\s+", " ", (card.get("titleRaw") or "")), flags=re.IGNORECASE).strip()
+    company_raw = re.sub(r"\s+", " ", (card.get("companyRaw") or "")).strip()
+    location_raw = re.sub(r"\s+", " ", (card.get("locationRaw") or "")).strip()
+
+    title = title_raw if (title_raw and not _is_linkedin_noise_text(title_raw)) else (clean_lines[0] if clean_lines else "")
+
+    company = ""
+    if company_raw and not _is_linkedin_noise_text(company_raw) and company_raw != title:
+        company = company_raw
+    else:
+        for ln in clean_lines:
+            if ln != title and not _is_linkedin_noise_text(ln):
+                company = ln
+                break
+    if not company:
+        company = "LinkedIn Company"
+
+    location = ""
+    if location_raw and not _is_linkedin_noise_text(location_raw) and location_raw not in (title, company):
+        location = location_raw
+    else:
+        for ln in clean_lines:
+            if ln not in (title, company) and not _is_linkedin_noise_text(ln):
+                location = ln
+                break
+    if not location:
+        location = "India"
+
+    return title, company, location
+
 
 class JobDiscoveryEngine:
     def __init__(self, config: dict, state_mgr=None):
@@ -952,21 +1034,73 @@ class JobDiscoveryEngine:
                 except Exception as nav_e:
                     logger.warning(f"[Discovery] LinkedIn navigation warning: {nav_e}")
 
-                raw_cards = page.locator("main div[data-display-contents='true'] p span[aria-hidden='true']").evaluate_all(
-                    """spans => spans.map(span => {
-                        const card = span.parentElement?.parentElement?.parentElement || span.closest("li") || span.closest("div[data-display-contents='true']");
-                        const ps = card ? Array.from(card.querySelectorAll("p")).map(p => (p.innerText || "").trim()).filter(Boolean) : [];
-                        const link = span.closest("a") || (card ? card.querySelector("a[href*='/jobs/view/'], a[href*='currentJobId='], a[href]") : null);
-                        const idHost = span.closest("[data-job-id], [data-occludable-job-id], [data-entity-urn]") || (card ? card.querySelector("[data-job-id], [data-occludable-job-id], [data-entity-urn]") : null);
-                        const dataId = idHost ? (idHost.getAttribute("data-job-id") || idHost.getAttribute("data-occludable-job-id") || idHost.getAttribute("data-entity-urn") || "") : "";
-                        return {
-                            titleRaw: (span.innerText || "").trim(),
-                            lines: ps,
-                            cardText: card ? (card.innerText || "").toLowerCase() : "",
-                            href: link ? (link.getAttribute("href") || "") : "",
-                            dataId: dataId
+                raw_cards = page.evaluate(
+                    """() => {
+                        const root = document.querySelector("main") || document;
+                        const seenEls = new Set();
+                        const cards = [];
+
+                        const addCard = (el) => {
+                            if (!el || seenEls.has(el)) return;
+                            seenEls.add(el);
+                            cards.push(el);
                         };
-                    })"""
+
+                        // 1. Prefer explicit job-card containers
+                        root.querySelectorAll(
+                            "li[data-occludable-job-id], div[data-job-id], div[data-view-name='job-card'], li.jobs-search-results__list-item, div.job-card-container"
+                        ).forEach(addCard);
+
+                        // 2. Fallback: anchor on job links and walk to nearest single-card container
+                        if (cards.length === 0) {
+                            root.querySelectorAll("a[href*='/jobs/view/'], a[href*='currentJobId=']").forEach(a => {
+                                const card = a.closest("li") || a.closest("div[data-display-contents='true']") || a.parentElement;
+                                if (card && card.querySelectorAll("a[href*='/jobs/view/'], a[href*='currentJobId=']").length <= 2) {
+                                    addCard(card);
+                                }
+                            });
+                        }
+
+                        // 3. Final fallback: non-nested div[data-display-contents='true'] blocks with >= 2 paragraphs
+                        if (cards.length === 0) {
+                            root.querySelectorAll("div[data-display-contents='true']").forEach(div => {
+                                if (div.querySelector("div[data-display-contents='true']")) return;
+                                const ps = Array.from(div.querySelectorAll("p")).map(p => (p.innerText || "").trim()).filter(Boolean);
+                                if (ps.length >= 2) addCard(div);
+                            });
+                        }
+
+                        return cards.map((card, idx) => {
+                            card.setAttribute("data-applier-card-idx", String(idx));
+                            const titleEl = card.querySelector(
+                                "a.job-card-list__title--link, a.job-card-container__link, .artdeco-entity-lockup__title a, .artdeco-entity-lockup__title span[aria-hidden='true'], p span[aria-hidden='true']"
+                            );
+                            const companyEl = card.querySelector(
+                                ".artdeco-entity-lockup__subtitle, .job-card-container__primary-description, .job-card-container__company-name"
+                            );
+                            const locationEl = card.querySelector(
+                                ".job-card-container__metadata-wrapper li, .artdeco-entity-lockup__caption"
+                            );
+                            const ps = Array.from(card.querySelectorAll("p")).map(p => (p.innerText || "").split("\\n")[0].trim()).filter(Boolean);
+                            const link = card.querySelector("a[href*='/jobs/view/'], a[href*='currentJobId='], a[href]");
+                            const idHost = card.matches("[data-job-id], [data-occludable-job-id], [data-entity-urn]")
+                                ? card
+                                : card.querySelector("[data-job-id], [data-occludable-job-id], [data-entity-urn]");
+                            const dataId = idHost
+                                ? (idHost.getAttribute("data-job-id") || idHost.getAttribute("data-occludable-job-id") || idHost.getAttribute("data-entity-urn") || "")
+                                : "";
+                            return {
+                                cardIdx: idx,
+                                titleRaw: titleEl ? (titleEl.innerText || "").split("\\n")[0].trim() : "",
+                                companyRaw: companyEl ? (companyEl.innerText || "").split("\\n")[0].trim() : "",
+                                locationRaw: locationEl ? (locationEl.innerText || "").split("\\n")[0].trim() : "",
+                                lines: ps,
+                                cardText: (card.innerText || "").toLowerCase(),
+                                href: link ? (link.getAttribute("href") || "") : "",
+                                dataId: dataId
+                            };
+                        });
+                    }"""
                 )
                 linkedin_start = time.time()
                 d_page = None
@@ -977,22 +1111,59 @@ class JobDiscoveryEngine:
                     "[data-testid='expandable-text-box'], div[data-view-name='job-details']"
                 )
 
+                def _extract_detail_metadata(target_page) -> tuple[str, str, str]:
+                    try:
+                        meta = target_page.evaluate(
+                            """() => {
+                                const pick = (sels) => {
+                                    for (const s of sels) {
+                                        const el = document.querySelector(s);
+                                        if (el && (el.innerText || "").trim()) {
+                                            return el.innerText.split("\\n")[0].trim();
+                                        }
+                                    }
+                                    return "";
+                                };
+                                const title = pick([
+                                    ".job-details-jobs-unified-top-card__job-title h1",
+                                    ".job-details-jobs-unified-top-card__job-title",
+                                    ".jobs-unified-top-card__job-title",
+                                    "h1.top-card-layout__title",
+                                    "h1.t-24",
+                                    "main h1"
+                                ]);
+                                const company = pick([
+                                    ".job-details-jobs-unified-top-card__company-name a",
+                                    ".job-details-jobs-unified-top-card__company-name",
+                                    ".jobs-unified-top-card__company-name a",
+                                    ".topcard__org-name-link",
+                                    "a[href*='/company/']"
+                                ]);
+                                const location = pick([
+                                    ".job-details-jobs-unified-top-card__primary-description-container span.tvm__text--low-emphasis",
+                                    ".jobs-unified-top-card__bullet",
+                                    ".topcard__flavor--bullet"
+                                ]);
+                                return { title, company, location };
+                            }"""
+                        )
+                        return (
+                            (meta.get("title") or "").strip(),
+                            (meta.get("company") or "").strip(),
+                            (meta.get("location") or "").strip(),
+                        )
+                    except Exception:
+                        return "", "", ""
+
                 try:
-                    span_locator = page.locator("main div[data-display-contents='true'] p span[aria-hidden='true']")
-                    for idx, card in enumerate(raw_cards):
+                    for card in raw_cards:
                         if time.time() - linkedin_start > 180:
                             print("  ⏱️ [LinkedIn] Discovery time cap reached (180s). Moving on.")
                             break
                         try:
-                            title_raw = card.get("titleRaw", "")
-                            if not title_raw or any(k in title_raw.lower() for k in ["results", "filter", "how promoted", "alumni", "connection", "posted "]):
+                            title, company, location = _parse_linkedin_card_metadata(card)
+                            if not title or _is_linkedin_noise_text(title):
                                 continue
-
-                            lines = card.get("lines") or []
-                            raw_title = lines[0].split("\n")[0].strip() if len(lines) > 0 else title_raw
-                            title = re.sub(r"\(Verified job\)", "", raw_title).strip()
-                            company = lines[1].strip() if len(lines) > 1 else "LinkedIn Company"
-                            location = lines[2].strip() if len(lines) > 2 else "India"
 
                             card_raw_text = card.get("cardText", "")
                             if any(c_msg in card_raw_text for c_msg in ["no longer accepting applications", "applications are closed", "job is closed"]):
@@ -1010,22 +1181,30 @@ class JobDiscoveryEngine:
                             if re.search(r"\bgo\s+(?:developer|engineer|backend|programmer)\b", title_lower) or re.search(r"\b(?:backend|software)\s+engineer\s+-\s+go\b", title_lower):
                                 continue
 
-                            href_attr = card.get("href", "")
-                            data_id = card.get("dataId", "")
-                            m = re.search(r"(?:currentJobId=|/jobs/view/|jobPosting:)(\d+)", f"{href_attr} {data_id}") or re.search(r"\b(\d{8,12})\b", f"{href_attr} {data_id}")
-                            job_id_num = m.group(1) if m else ""
+                            job_id_num = _extract_linkedin_job_id(card.get("href", ""), card.get("dataId", ""))
 
                             clicked_card = False
                             if not job_id_num:
                                 try:
-                                    span_locator.nth(idx).click(timeout=3000)
-                                    page.wait_for_timeout(800)
-                                    clicked_card = True
+                                    prev_job_id = _extract_linkedin_job_id(page.url)
+                                    card_idx = card.get("cardIdx")
+                                    click_target = page.locator(
+                                        f"[data-applier-card-idx='{card_idx}'] a, [data-applier-card-idx='{card_idx}']"
+                                    ).first
+                                    click_target.click(timeout=3000)
+                                    # Wait for currentJobId in URL to actually change (never reuse stale ID)
+                                    for _ in range(5):
+                                        page.wait_for_timeout(500)
+                                        if "/jobs/search" not in page.url:
+                                            break
+                                        cand_id = _extract_linkedin_job_id(page.url)
+                                        if cand_id and cand_id != prev_job_id:
+                                            job_id_num = cand_id
+                                            clicked_card = True
+                                            break
                                     if "/jobs/search" not in page.url:
                                         print("  ⚠️ [LinkedIn] Main page navigated away from search results. Stopping LinkedIn loop cleanly.")
                                         break
-                                    m_url = re.search(r"(?:currentJobId=|/jobs/view/)(\d+)", page.url)
-                                    job_id_num = m_url.group(1) if m_url else ""
                                 except Exception:
                                     continue
 
@@ -1060,6 +1239,13 @@ class JobDiscoveryEngine:
                                         if len(p_txt) > 80:
                                             desc_text = p_txt
                                             jd_extracted = True
+                                            d_title, d_comp, d_loc = _extract_detail_metadata(page)
+                                            if d_title and not _is_linkedin_noise_text(d_title):
+                                                title = re.sub(r"\(Verified job\)", "", d_title, flags=re.IGNORECASE).strip()
+                                            if d_comp and not _is_linkedin_noise_text(d_comp):
+                                                company = d_comp
+                                            if d_loc and not _is_linkedin_noise_text(d_loc):
+                                                location = d_loc
                                 except Exception:
                                     pass
 
@@ -1083,6 +1269,15 @@ class JobDiscoveryEngine:
                                                 continue
                                     except Exception:
                                         pass
+
+                                    # Reconcile authoritative title/company/location from detail page
+                                    d_title, d_comp, d_loc = _extract_detail_metadata(d_page)
+                                    if d_title and not _is_linkedin_noise_text(d_title):
+                                        title = re.sub(r"\(Verified job\)", "", d_title, flags=re.IGNORECASE).strip()
+                                    if d_comp and not _is_linkedin_noise_text(d_comp):
+                                        company = d_comp
+                                    if d_loc and not _is_linkedin_noise_text(d_loc):
+                                        location = d_loc
 
                                     # Expand 'See more' if present
                                     try:
@@ -1109,6 +1304,12 @@ class JobDiscoveryEngine:
                                                 jd_extracted = True
                                 except Exception:
                                     pass
+
+                            # Re-check known status after authoritative title/company reconciliation
+                            reconciled_id = hashlib.sha256(f"linkedin:{title}:{company}".encode()).hexdigest()[:16]
+                            if is_known_job(reconciled_id, clean_url):
+                                known_count_linkedin += 1
+                                continue
 
                             unexplored_linkedin.append({
                                 "platform": "linkedin",

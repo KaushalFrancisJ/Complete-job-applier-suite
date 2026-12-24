@@ -162,6 +162,40 @@ class TestUnifiedSuite(unittest.TestCase):
             self.assertEqual(reloaded.records["j2"].status, "FILTERED_OUT")
             self.assertEqual(reloaded.records["j3"].status, "APPLIED")
 
+    def test_linkedin_card_parser_filters_noise_and_extracts_id(self) -> None:
+        from src.legacy_bridge import import_legacy
+
+        legacy_disc = import_legacy("src.discovery")
+        self.assertTrue(legacy_disc._is_linkedin_noise_text("45 school alumni work here"))
+        self.assertTrue(legacy_disc._is_linkedin_noise_text("Posted 54 minutes ago"))
+        self.assertFalse(legacy_disc._is_linkedin_noise_text("Applied AI Engineer II"))
+
+        self.assertEqual(
+            legacy_disc._extract_linkedin_job_id("/jobs/view/4504698812/?trk=abc", ""),
+            "4504698812",
+        )
+        self.assertEqual(
+            legacy_disc._extract_linkedin_job_id("", "urn:li:fsd_jobPosting:4504974387"),
+            "4504974387",
+        )
+
+        # Noise lines like alumni / posted ago must not become title or company
+        title, company, location = legacy_disc._parse_linkedin_card_metadata(
+            {
+                "titleRaw": "45 school alumni work here",
+                "lines": [
+                    "45 school alumni work here",
+                    "Posted 54 minutes ago",
+                    "Applied AI Engineer II (Verified job)",
+                    "Deloitte",
+                    "Hyderabad, Telangana, India",
+                ],
+            }
+        )
+        self.assertEqual(title, "Applied AI Engineer II")
+        self.assertEqual(company, "Deloitte")
+        self.assertEqual(location, "Hyderabad, Telangana, India")
+
 
 if __name__ == "__main__":
     unittest.main()
